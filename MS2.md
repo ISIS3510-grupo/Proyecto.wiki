@@ -9,7 +9,7 @@
 
 **Objective:** To understand how a student attends tutoring sessions, resolves academic questions, and finds study groups.
 
-### Context Questions
+### Questions
 
 **1. Do you study at Universidad de los Andes?**  
 Purpose: To confirm that the interviewee belongs to the target user group.
@@ -20,7 +20,6 @@ Purpose: To understand the interviewee’s academic profile.
 **3. Do you attend tutoring sessions or office hours?**  
 Purpose: To determine whether the interviewee has direct experience with the problem.
 
-### Experience Questions
 
 **4. How often do you attend tutoring sessions or need a study group?**  
 Purpose: To understand how frequently the interviewee experiences the problem.
@@ -46,7 +45,6 @@ Purpose: To determine whether the tutoring session addressed the interviewee’s
 **11. How did you feel about the experience?**  
 Purpose: To identify emotions associated with the problem.
 
-### Follow-up Questions
 
 **12. Has this happened to you more than once?**  
 Purpose: To determine whether the situation is recurring.
@@ -65,7 +63,7 @@ Purpose: To identify relevant information not covered before.
 
 **Objective:** To understand how a person decides what activity to do with their partner or family when they want to go out but do not know what to do.
 
-### Context Questions
+### Questions
 
 **1. How old are you?**  
 Purpose: To better understand the interviewee’s profile.
@@ -75,8 +73,6 @@ Purpose: To determine whether the interviewee regularly makes plans with a partn
 
 **3. Do you usually have difficulties deciding what to do when you go out?**  
 Purpose: To determine whether the interviewee has experienced the problem.
-
-### Experience Questions
 
 **4. What do you usually do when you want to go out with your family or partner but do not know what to do?**  
 Purpose: To understand the interviewee’s current process for finding plans.
@@ -93,7 +89,6 @@ Purpose: To understand the alternatives used when the interviewee cannot easily 
 **8. How did you feel during the process?**  
 Purpose: To identify the emotions associated with searching for and choosing a plan.
 
-### Follow-up Questions
 
 **9. Has this happened to you more than once?**  
 Purpose: To determine whether the problem occurs frequently.
