@@ -1,4 +1,16 @@
 ### 1. Selected Problems
+Problem 1: (Sofia and Alex) 
+Office hours and tutoring sessions are often overcrowded, leaving many questions unresolved. It is also difficult to find a study group.
+
+Problem 2: (Emilio and Daniel)
+The process of finding a lost item through the lost and found service is inefficient, with long waiting times and a lack of certainty about whether the item has been found.
+
+Problem 3: (Camilo and Alex) 
+It is difficult to find plans or activities within a specific area along with relevant information such as reviews, costs, schedules, and location.
+
+Problem 4: (Jhostin, Emilio and Sofia)
+Students buy university supplies and stop using them once the semester ends, which leads to waste them. Meanwhile, new students have to buy new supplies instead of reusing those that are no longer needed.
+
 ### 2. Interviews Structure
 Docs/links
 ### 3. Audio/Trasncripts and Summary
