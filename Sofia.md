@@ -236,11 +236,15 @@ Just, yeah, just let me know. Thank you so much. Let me know.
 
 ***
 # Summary of the interview:
-## Interview #1: https://github.com/user-attachments/assets/9ffb840f-1713-4e2d-a965-334b6913b358
-## Interview #2: https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
+## Interview #1:
+https://github.com/user-attachments/assets/9ffb840f-1713-4e2d-a965-334b6913b358
+## Interview #2:
+https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 ***
 
 # What-How-Why
 ## Interview #1:
+<img width="659" height="1031" alt="image" src="https://github.com/user-attachments/assets/e510654a-e22e-48d4-a166-bb79724d4fa2" />
+
 ## Interview #2:
 <img width="838" height="997" alt="image" src="https://github.com/user-attachments/assets/d4761afe-0dae-4691-a35f-ab9cdcbce150" />
