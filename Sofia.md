@@ -85,6 +85,7 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 ***
 # Transcription of the interview 1:
 ## Evidence of the interview:
+<img width="1194" height="352" alt="image" src="https://github.com/user-attachments/assets/c67778c6-13ff-449e-a134-7d3fdcbc855b" />
 
 # Transcription of the interview 2:
 ## Evidence of the interview:
