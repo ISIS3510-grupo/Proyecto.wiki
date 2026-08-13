@@ -86,6 +86,80 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 # Transcription of the interview 1:
 ## Evidence of the interview:
 <img width="1194" height="352" alt="image" src="https://github.com/user-attachments/assets/c67778c6-13ff-449e-a134-7d3fdcbc855b" />
++So, hello, good morning Alejandra, how are you? Fine, and you? Fine, thank you. Thank you for your time for this little interview. I want you to tell me if you agree with this meeting being recorded so we can have the audio.
+
+-Yes, I agree. 
+
++Okay, so I'm going to tell you why we're doing this interview. With my group, we identified like some issues in university like that we want to kind of analyze and propose like a solution and we would like you to know your experience as a student and, yeah, your perspective, your point of view.
+So, I'm going to explain you like really fast the problem we identified and then we're going to start with the questions. Do you agree? 
+
+-Yes. 
+
++Okay, so in university, we're both in Los Andes, you know, we identified that students face barriers to solving an academic question outside the class. Yes, we have like office hours, they are scheduled, but at the same time, maybe, but at the same time, there may be other classes or some people can attend those specific like schedules, so maybe it's logistically complicated that all students can attend to office hours.
+Also, before an exam or an important deadline, the sessions are like full, so there is not like enough time to solve all the questions because most of the times it's like one assistant or one teacher and that teacher can also have other classes of the same topic, but other topics as well. So, that's what like one situation, but also, on the other hand, it is difficult to find a study group with complementary abilities to have like a balanced collaborative group with a similar level like peer-to-peer. 
+So, I don't know, like, have that happened to you? Maybe when you try to attend a tutoring session, what is your experience usually, like regarding time availability or personalized attention, which factors it depends on, like time of the semester, like deadlines? Tell me. 
+
+-Okay, first, regarding when I've been tutoring, so usually when I tutor, it's difficult because I can't find a specific time that works for everyone, so what I usually do is like I send out Google Forms so people can vote what is the best time for them, but that doesn't work, that doesn't always work because what you say, like the availability of the person, of the people, but then. 
+On the other hand, when I go to the tutoring sessions, like when I need help, it's usually when, as you said, like when we are on the hardest week of the semester and eight week or 16, most of the times my questions doesn't, my questions don't get resolved because the amount of people that's on the sessions, so what I usually do is I try to go earlier so I can find the professor or the person helping, so I can say my questions really fast or then at the end of the session, but it's, it really depends I think. 
+
++Okay, so like, the way you contact your professors is like email or it is like more efficient if you just arrive to their office and see if they have any time or since you said like most of the times you are in the tutoring session, it's full because of the moment, the time of the semester.
+Have you ever tried to contact like or solve any doubt with an email only, or like not assisting to the tutoring session just by email? 
+
+-Not really, I think like email sometimes it's not the best way because not everyone checks their email every day, so maybe I need the answer for the question right now and then the exam is the next day, so it depends when it's the exam. If I don't have any hurry, I email, but if I need the answer right away, I prefer to go to the professor or the tutor session. 
+
++Okay, so you maybe think this dynamic of tutoring sessions discourages students from taking advantage of these spaces because, I mean, these spaces are designed like after class in addition to class, you know, so it's like a really good opportunity to go and really solve any doubt, but maybe what you tell me that it's full, you have to be really early or really late and it has to be like really quickly. Do you think that discourages the students from taking, from assisting?
+
+-Yeah, sometimes because, you know, everyone has the availability and all the time to spend on the sessions because sometimes they have other classes and they say like, wait, I don't have time for this, I prefer don't going and then they fall behind in class. It usually happens to me too when I have a lot of things, I say like I'd rather spend time in my home trying to figure it out than losing my time there.
+
++Okay, so it happened like more than once to you that you went to the tutoring session but at the end you said like you felt like you lost your time, you didn't solve any doubt.
+
+-Yeah, sometimes, not every time because when it's the first weeks of the semester that is not really an issue, but yeah, like at the latest week it is. 
+
++Okay, so that's for like tutoring sessions with professors or monitors, but when the other scenario, when you're in a group, study group with your classmates or with your friends, like how do you choose that? Do you choose your friends to be your study group usually? Because sometimes, like in our case, we hadn't like never shared a class, so sometimes it's like that those factors influence the way you choose your study groups.
+
+-I do usually pick the friends which I'm taking the class to, that I know that they are gonna know something, like I know they are studying because either way I'm losing my time with people that doesn't pay attention to the class or don't really care about it, so we try, we usually speak in the WhatsApp group, like who has the time and we get together to study what we have to, but I'm not really the best person for studying in groups because I think I really get distracted but when it's a really important topic or a topic that I don't know a lot about, I do prefer trying to get with someone that does know something about it. 
+
++Okay, so you had like looked for support in university groups like, I don't know, Pentagono, Prisma? 
+
+-Yes, when I was taking physics, I went all the time to Prisma for help because I didn't really know how to do the exercises. They were really nice about it and they can help you through it, so yes, I usually use those.
+
++Okay, so in terms of these study groups with support like Prisma, Pentagono, what is the most frustrating thing about assisting to these spaces?  Yeah, they work, as you told me, they're nice but I don't know, sometimes maybe there was like, that happened something that frustrated you, that didn't like you or that really affects your process of like understanding or doing a homework. 
+
+-Okay, what usually happened to me is that I had to schedule all the sessions like at the beginning of the week because then if I didn't, then I wouldn't have it. I like, I wouldn't have find the time in which it works for me and it works for them, so I had to schedule everything earlier in the week in order to work later.
+So, I think that was the most frustrating thing and also sometimes there were students that weren't as prepared as I wish or weren't as experienced in one topic and it was like, okay, you can teach me that other thing but then I have to come again to understand that other thing.
+
++Okay, so it happened to you sometimes that the tutor was not, like, was not correct, like he made a mistake and he didn't knew he was making a mistake?
+
+-Not really, like it was a mistake, just that they don't, they didn't knew as much as the topic as I wish they did, so I had to reschedule with someone else that was like, as experienced, but they usually told you, like, I don't really know about this one, we can check with the professor or we can do this. They give you alternatives, so that's good because they try to help you either way.
+
++Okay, great. So, well, in terms of the organization you just mentioned, like you have to eschedule, like, everything weekly. I know because I attended to these spaces that maybe sometimes there is, like, a limit of sessions you can schedule and at least for me, sometimes I needed more than the ones that I was allowed to schedule, so I don't know, maybe that happened to you? Would you, like, you, what do you think about it? Do you think it's fair or, because, I mean, if I know, if I have to go, like, five times in one day, I'm really taking the opportunity from someone that has not even go once and I already go, like, four or three, so this distribution of schedules and this, like, limits of, like, they, the limits they established, like, what do you think about it?
+
+-It happened to me that I needed more time, so what I usually did was that I scheduled some sessions and then I told a friend to schedule others and we went together, but I think it's a good thing because sometimes we can take the chance from others and it help, but it also happens that then these spaces are not used if the other people don't take them, so I think a good alternative will be that you have a time to schedule with a limit, like, with a limit amount of sessions, but then at some point of the day, if anyone hasn't taken the space, you could take it even though you already had your limit.
+I think that's a good alternative because sometimes the spaces get lost because not everyone needs help or not everybody asks for it. 
+
++Okay, and, like, this suggestion you made, like, this alternative you propose, is there any other, like, I don't know, in terms of choosing your tutor, being able to assist in big groups, like, not only, because I know maybe I'm wrong, but at Prisma you can only go, like, two or three people max, so, I don't know, there's, like, another suggestion you have in your experience that you think, like, will really improve the experience and will encourage, like, students to assist to these spaces? 
+
+-I like the idea of that I'm able to choose my tutor because as I went a lot to Prisma, for example, I already knew the tutors and knew who was best for me, like, with whom I had the best direction and I really understand their teaching method. I think that's a good idea, but as large groups, I think that is not as good because sometimes you get, like, you're hanging out with your friends and then you're not really studying and you're not paying attention, so you're making the tutor lose their time, so, yeah, I don't think that's good.
+I think two, three people tops, it's, I mean, you can take it from there. 
+
++Okay, so, to, like, to close, maybe, as you said, like, when you go with your friends, you end up, like, hanging out and not, really studying, so, like, that's, like, one scenario, but if there is, like, the possibility of assisting with people that, like, they're not specifically your friends, maybe they are your classmates or from other sections of the same subject, but, like, they're also in your, like, confused in the same points of the homework or the same topic of the exam, so, would you like to be, like, in a group of a tutoring group with people you don't know, like, but, like, with you, like, you share your doubts and the course, the subject? 
+
+-Yeah, I think, yeah, I would like that because sometimes people ask questions that I've never even thought about, but they also help me, so, I think it would be a good idea and also maybe with those persons, with those people that are taking the same class as me, they can have knowledge about topics that I don't, so, yeah, I think it's a good idea and also it works for networking within the class, so, yeah, I think it's good. 
+
++Okay, and you think, like, in this point of your, like, of your career and semester in university, it's, like, useful? 
+
+-Um, maybe not. I think it will be useful at the first semesters, but at this point, I already have, has, like, I really like the way that I study and I've been through a lot of different methods to get where I am, so, not really. Maybe the group studies, yeah, but going to the tutoring sessions and all that, I already, like, like the way I study and it works for me, so, maybe not. Maybe it's more useful for the people that are beginning, so, they try to find ways to study that works for them.
+
++Okay, okay, thank you so much. Like, like a short summary of your answers, you do attend to these tutoring sessions with professors, they are useful, but the biggest, like, issue is the quantity of people and you, if you arrive, like, in order to solve your ideas, you have to be really early or really late at the end of the session and it has to be, like, really fast because, like, the waiting list is, like, a lot. 
+Um, you organized your group, um, your study groups with your friends, but you choose your friends since, in order to know, in order to, like, have a result, a good result if your friend, um, pay attentions and it's, like, fully interested in class, you, like, you study with them, but in the other case, well, no, and these spaces university provide, like, a Prisma, Pentágono, CUpitalier, and all that kind of, like, spaces and, like, additional spaces to solve doubts, you do support and attending to them, but, um, there are, like, some restrictions that you will, like, need to change, like, um, maybe choosing your tutor, being able to be, um, in little groups, not, like, five friends, uh, in the same, like, tutoring session, but, um, also the last thing we talked about was to go to a tutoring session, but, uh, with a lot of people, not your friends, but people of your same section or, like, are giving, are, like, studying the same subject and that, like, you don't know each other, but you have the opportunity to be in group and solving ideas in these spaces, correct? 
+Like, we, um, like, I said everything we discussed, right? 
+
+-Yes, yes, that's about it.
+
++Okay, thank you so much for your time. It really helped a lot. 
+
+-Thank you.
+ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
 
 # Transcription of the interview 2:
 ## Evidence of the interview:
