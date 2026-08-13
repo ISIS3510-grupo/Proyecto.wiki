@@ -15,6 +15,7 @@ Students buy university supplies and stop using them once the semester ends, whi
 Docs/links
 ### 3. Audio/Trasncripts and Summary
 Docs/links
+Problem 2 Interview by Emilio Zea: Transcript [text](https://uniandes-my.sharepoint.com/:w:/g/personal/e_zea_uniandes_edu_co/IQB9Pfv1iLdOTIPyRFixWnn0AdBoSHjYSaVB6VFbdOjOh_c?e=JeclHy)
 ### 4. How - What - Why Situations
 Docs/links
 ### 5. Journey Maps
