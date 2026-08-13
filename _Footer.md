@@ -17,7 +17,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 
 
 ## Flutter Developers
-* [] Alex Pérez - 
-* [] Camilo - 
-* [] Daniel Rivera - 
+* Alex Pérez - 
+* Camilo - 
+* Daniel Rivera - 
 
