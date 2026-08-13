@@ -8,7 +8,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 | :--- | :--- | :--- |
 | **Sprint 1** | [MS1](#) \| [MS2](#) \| [MS3](#) \| [MS4](#) | 🟡 En Progreso |
 
-## 👥 Indivual Pages of the Group Memebers
+## 👥 Individual Pages of the Group Members
  
 ## Dart Developers
 * Sofia Losada - 202221008
