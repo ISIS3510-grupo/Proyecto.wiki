@@ -165,3 +165,17 @@ Finally we explored the broader motivations for participating in a circular reso
 ***
 
 # What-How-Why
+<html>
+<body>
+<!--StartFragment-->
+Situation | WHAT | HOW | WHY
+-- | -- | -- | --
+1 | Andres Felipe keeps advanced calculators and physical textbooks (physics, chemistry, biology) at his father's home, despite having graduated and no longer using them. | He stores them passively (in the basement or librarie) and become obsolete rather than actively attempting to sell, list, or give them away. | He doesn’t have a quick, low-effort, and reliable platform/medium within the university ecosystem; the friction of setting up informal sales outweighs the perceived effort required to clear out the items
+2 | He draws a firm line between materials he is willing to give away and those he insists on keeping indefinitely. | He filters items by their alignment with his degree and his interests: he keeps all computer science and software engineering texts, but is ready to give away with humanities, basic science, and general coursework materials. | He evaluates utility through long-term professional identity; non-core subject resources lose all functional value immediately after the course ends, shifting from valuable assets to physical clutter.
+3 | Despite the availability of free pirated PDFs, he prefers acquiring used, original physical textbooks for required classes. | He verifies that physical copies match the exact course specifications, ensuring problem sets, page numbers, and editions align perfectly with the syllabus. | He values academic certainty and legal peace of mind; pirated digital files often suffer from missing pages, formatting bugs, or outdated editions that cause academic friction. Used physical books deliver exact syllabus compliance at an affordable price.
+4 | He eagerly offers to join, test, and advocate for a student-led resource-sharing initiative on campus. | He volunteers as a beta tester for early prototypes and proactively connects the team with a university professor specializing in tech-driven circular projects. | His primary drive is not purely financial; he is motivated by personal ethics, environmental sustainability, and a desire to foster a collaborative culture that reduces waste across the university community.
+
+
+<!-- notionvc: 9801905e-ef5c-4cf4-a89f-9ba78effb4f2 --><!--EndFragment-->
+</body>
+</html>
