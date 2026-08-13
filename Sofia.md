@@ -83,6 +83,9 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 ## Evidence of the interview:
 <img width="1919" height="547" alt="image" src="https://github.com/user-attachments/assets/df0b7f67-008c-4e91-8804-4ca43569b002" />
 
+
+
+
 +Hi, good afternoon. How are you, Pipe? 
 
 -Hello, Sofia. Good, good. You know, cold. Bogota is pretty cold these days. 
