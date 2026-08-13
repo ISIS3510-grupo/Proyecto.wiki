@@ -20,5 +20,3 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 * Alex Pérez - 
 * Camilo - 
 * Daniel Rivera - 
-
-
