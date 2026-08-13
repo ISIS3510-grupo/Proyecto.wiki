@@ -78,8 +78,10 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 
 
 ***
+# Transcription of the interview 1:
+## Evidence of the interview:
 
-# Transcription of the interview:
+# Transcription of the interview 2:
 ## Evidence of the interview:
 <img width="1919" height="547" alt="image" src="https://github.com/user-attachments/assets/df0b7f67-008c-4e91-8804-4ca43569b002" />
 
@@ -150,6 +152,8 @@ Just, yeah, just let me know. Thank you so much. Let me know.
 
 
  Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
+
+
 ***
 # Summary of the interview:
 
