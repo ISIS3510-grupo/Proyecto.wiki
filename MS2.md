@@ -1,3 +1,4 @@
+
 ### 1. Selected Problems
 Problem 1: (Sofia and Alex) 
 The students at Los Andes University face barriers to solving academic questions outside the class. On one hand, the office hours scheduled are at the same time as other classes, so it is logistically complicated that all the students can attend office hours. Before an exam or an important deadline, the session is full so there is no time to solve all the questions. On the other hand, it is difficult to find a study group with complementary abilities to have a balanced collaborative group with a similar level. 
