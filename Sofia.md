@@ -153,19 +153,10 @@ Just, yeah, just let me know. Thank you so much. Let me know.
 ***
 # Summary of the interview:
 
-https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
-
-The discussion started with an exploration of the interviewee's profile and his personal relationship with unused course materials.  Andres Felipe Losada shared that after completing his master's degree, he left behind numerous specialized tools and general coursework textbooks (physics, chemistry, biology, and advanced calculators) that are currently taking up space. While he retains books directly tied to his computer science career, he recognized that non-core course materials become obsolete immediately after the semester ends. He concluded that students naturally accumulate unwanted physical resources, making them prime candidates for redistribution to lower-level students who need cheaper alternatives.
-
-When I asked if he had ever actively tried to sell, lend, or give away his past materials, Andres Felipe noted that he had passed some items to his brother but had never formally attempted to sell or list them. His experience with resource sharing was primarily as a borrower—lending a high school literature book and renting a geography textbook for a university course. He concluded that while students are generally willing to borrow or rent second-hand resources to save money on non-core subjects, formal channels for selling or transferring these items remain underutilized or non-existent.
-
-Then the conversation turned to the trade-offs between physical texts, e-books, and digital subscriptions (such as O'Reilly). Andres Felipe highlighted that digital resources offer essential searchability (Ctrl+F) and convenience, which fits naturally into technical workflows. However, he emphasized that physical textbooks provide a superior reading experience and eliminate the interface friction or high subscription costs of specialized platforms. He concluded that while digital access is highly practical for software-focused work, physical books retain a strong, distinct value for general coursework when made affordable.
-
-Addressing the idea of a universal digital repository versus physical sharing, Andres Felipe pointed out the widespread prevalence of pirated PDFs among university students due to cost and accessibility. However, he noted that illicit downloads frequently suffer from edition mismatches, missing pages, and poor quality. He concluded that physical book transfers offer a safer, legal alternative that guarantees students get the exact required editions while avoiding copyright grey areas.
-
-Finally we explored the broader motivations for participating in a circular resource network. Andres Felipe expressed strong alignment with circular economy principles, stating that keeping materials in use reduces paper consumption, prevents waste, and lowers financial burdens across the student body. He concluded that students are driven not only by monetary return, but by a sense of environmental responsibility and community ethics, making them highly receptive to joining a structured peer-to-peer reuse initiative.
+## Interview #2: https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 
 ***
 
 # What-How-Why
+## Interview #2:
 <img width="838" height="997" alt="image" src="https://github.com/user-attachments/assets/d4761afe-0dae-4691-a35f-ab9cdcbce150" />
