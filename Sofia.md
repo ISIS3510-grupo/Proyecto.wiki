@@ -16,7 +16,7 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 
         - Context: explanation of the problematic (4mn) 
 
-        - Goal: What information do we need and why are we doing the interview. (2mn) 
+        - Goal: Why are we doing the interview. (2mn) 
 
         - Can I record our conversation? 
 
@@ -28,7 +28,7 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 
     3). Guide questions: (3mn - 7mn/question) [These questions are a guide, they have the goal to open the discussion]
 
-       1. When you try to attend a tutoring session, what is your experience usually like regarding time availability and personalized attention? It depends on the week we are in? Is it during the whole semester the same? 
+       1. When you try to attend a tutoring session, what is your experience usually like regarding time availability and personalized attention? It depends on the week we are in? Is it during the whole semester the same?
 
        2. How do you usually organize or find study groups when you need to review a demanding subject? 
 
@@ -62,12 +62,13 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
     3). Guide questions: 3-7mn / question [These questions are a guide, they have the goal to open the discussion]
 
          1. Have you tried to sell, lend, or give away academic materials you no longer use, what was the process and what difficulties did you encounter? 
+            Purpose: Knowing if the interviewed has a previous experience with the dynamic of selling second-handed material. In case he have know his experience, motivations, difficulties, results.
 
          2. When you need a resource for a specific semester, have you considered buying it secondhand from another student? Why or why not? 
+            Purpose: Knowing if he has a bias using secondhand material and in that case which one and why.  If he have would he do it again.
 
-         3. What factors influence your decision when it comes to keeping or getting rid of academic materials you no longer need? 
-
-         4. Typically, how did you acquire your academic supplies or materials at the start of a new term (buying new, using second-hand, or borrowing them)? 
+         3. Typically, how did you acquire your academic supplies or materials at the start of a new term (buying new, using second-hand, or borrowing them)? 
+            Purpose: Developing a profile of a user. His motivations in order to identify characteristics of possible users or ways to convinced new users. 
 
     4). Conclusion 
 
@@ -157,3 +158,7 @@ Then the conversation turned to the trade-offs between physical texts, e-books, 
 Addressing the idea of a universal digital repository versus physical sharing, Andres Felipe pointed out the widespread prevalence of pirated PDFs among university students due to cost and accessibility. However, he noted that illicit downloads frequently suffer from edition mismatches, missing pages, and poor quality. He concluded that physical book transfers offer a safer, legal alternative that guarantees students get the exact required editions while avoiding copyright grey areas.
 
 Finally we explored the broader motivations for participating in a circular resource network. Andres Felipe expressed strong alignment with circular economy principles, stating that keeping materials in use reduces paper consumption, prevents waste, and lowers financial burdens across the student body. He concluded that students are driven not only by monetary return, but by a sense of environmental responsibility and community ethics, making them highly receptive to joining a structured peer-to-peer reuse initiative.
+
+***
+
+# What-How-Why
