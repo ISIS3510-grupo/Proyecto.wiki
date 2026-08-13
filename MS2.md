@@ -1,15 +1,15 @@
 ### 1. Selected Problems
 Problem 1: (Sofia and Alex) 
-Office hours and tutoring sessions are often overcrowded, leaving many questions unresolved. It is also difficult to find a study group.
+The students at Los Andes University face barriers to solving academic questions outside the class. On one hand, the office hours scheduled are at the same time as other classes, so it is logistically complicated that all the students can attend office hours. Before an exam or an important deadline, the session is full so there is no time to solve all the questions. On the other hand, it is difficult to find a study group with complementary abilities to have a balanced collaborative group with a similar level. 
 
 Problem 2: (Emilio and Daniel)
-The process of finding a lost item through the lost and found service is inefficient, with long waiting times and a lack of certainty about whether the item has been found.
+Students at Los Andes University have difficulties when trying to recover a lost item. The process can take a long time, and students do not always know if their item has been found or where it is. This creates uncertainty and makes the lost and found process inefficient.
 
 Problem 3: (Camilo and Alex) 
-It is difficult to find plans or activities within a specific area along with relevant information such as reviews, costs, schedules, and location.
+People often have difficulties finding plans or activities in a specific area. The information about places, such as reviews, prices, schedules, and location, is usually spread across different platforms. Also, the options they find do not always match what they want or where they are.
 
 Problem 4: (Jhostin, Emilio and Sofia)
-Students buy university supplies and stop using them once the semester ends, which leads to waste them. Meanwhile, new students have to buy new supplies instead of reusing those that are no longer needed.
+There is an inefficient cycle regarding the consumption of academic resources (books, physical tools, and licenses): advanced students accumulate costly materials that become obsolete at the end of the semester, while students in earlier semesters incur high financial costs by purchasing new materials, due to the lack of an efficient channel for transfer or reuse within the university community.
 
 ### 2. Interviews Structure
 ### 3. Audio/Trasncripts and Summary
