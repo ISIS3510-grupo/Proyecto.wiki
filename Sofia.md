@@ -152,6 +152,9 @@ Just, yeah, just let me know. Thank you so much. Let me know.
  Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
 ***
 # Summary of the interview:
+
+https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
+
 The discussion started with an exploration of the interviewee's profile and his personal relationship with unused course materials.  Andres Felipe Losada shared that after completing his master's degree, he left behind numerous specialized tools and general coursework textbooks (physics, chemistry, biology, and advanced calculators) that are currently taking up space. While he retains books directly tied to his computer science career, he recognized that non-core course materials become obsolete immediately after the semester ends. He concluded that students naturally accumulate unwanted physical resources, making them prime candidates for redistribution to lower-level students who need cheaper alternatives.
 
 When I asked if he had ever actively tried to sell, lend, or give away his past materials, Andres Felipe noted that he had passed some items to his brother but had never formally attempted to sell or list them. His experience with resource sharing was primarily as a borrower—lending a high school literature book and renting a geography textbook for a university course. He concluded that while students are generally willing to borrow or rent second-hand resources to save money on non-core subjects, formal channels for selling or transferring these items remain underutilized or non-existent.
