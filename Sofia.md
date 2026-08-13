@@ -30,13 +30,18 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 
        1. When you try to attend a tutoring session, what is your experience usually like regarding time availability and personalized attention? It depends on the week we are in? Is it during the whole semester the same?
 
+          Purpose: Know the experience of an student (Alejandra) in different moments of the semester.
        2. How do you usually organize or find study groups when you need to review a demanding subject? 
+          Purpose: Knowing if she is the type of student that likes to study in group (why or why not) Knowing how does she choses her groups. Knowing under what conditions she prefers study groups or not. 
 
-       3. What is the most frustrating thing about studying in a group or seeking academic support at university? 
+       3. What is the most frustrating thing about studying in a group or seeking academic support at university?
+          Purpose: Knowing her experience when she attends to spaces like Prisma, Cupitaller, Pentagono as well as her group studies. Problems she had, opportunities of improvement that she identified. 
 
-       4. Had ever occurred to you that at the end of a tutoring session you feel the same (lost your time) didn't solve any doubt  
+       4. Had ever occurred to you that at the end of a tutoring session you feel the same (lost your time) didn't solve any doubt
+          Purpose: Knowing her feeling after a tutoring session, regarding how good she felt her question was answered and how clear was the topic at the topic at the end. 
 
-       5. You think this dynamic discourages students from taking advantage of these spaces 
+       5. You think this dynamic discourages students from taking advantage of these spaces
+          Purpose: How she thought the perspective/ experience of students is affected by the way the office hours are designed/proposed.
 
     4). Conclusion (2mn) 
 
