@@ -11,13 +11,13 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 ## 👥 Indivual Pages of the Group Memebers
  
 ## Dart Developers
-* [] Sofia Losada
-* [Página de Miembro 2] Jhostin Sanchez
-* [Página de Miembro 3] Emilio Zea
+* Sofia Losada - 202221008
+* Jhostin Sanchez -
+* Emilio Zea -
 
 
 ## Flutter Developers
-* [] Alex Pérez
-* [] Camilo 
-* [] Daniel Rivera
+* [] Alex Pérez - 
+* [] Camilo - 
+* [] Daniel Rivera - 
 
