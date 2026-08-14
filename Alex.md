@@ -1,6 +1,6 @@
 # Identifying Problems - Activity Description
-<img width="530" height="657" alt="image" src="" />
-<img width="532" height="662" alt="" src="" />
+<img width="275" height="499" alt="Image" src="https://github.com/user-attachments/assets/3246431b-9398-4f7f-b64e-8e73088c8ebc" />
+<img width="286" height="457" alt="Image" src="https://github.com/user-attachments/assets/83b055f0-9f6a-4ed2-beb9-acd43af2b28c" />
 
 
 
