@@ -30,8 +30,15 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 * Problem 3: 
 * Problem 4:[Sofia interview structure 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-2 )
 ### 4. Summary
+* Problem 1:
+* Problem 2:
+* Problem 3:
+* Problem 4:
 ### 5. How - What - Why Situations
-Docs/links
+* Problem 1:
+* Problem 2:
+* Problem 3:
+* Problem 4:
 ### 6. Journey Maps
 ### 7. Brainstorm
 ### 8. Solution/Low fidelity prototipe
