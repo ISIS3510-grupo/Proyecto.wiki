@@ -29,13 +29,13 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 * Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#transcription-of-the-interview-1)
 * Problem 2: (Interview by Emilio Zea) [Transcript Interview](https://uniandes-my.sharepoint.com/:w:/g/personal/e_zea_uniandes_edu_co/IQB9Pfv1iLdOTIPyRFixWnn0AdBoSHjYSaVB6VFbdOjOh_c?e=JeclHy), [Video of the Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/e_zea_uniandes_edu_co/IQBLzcRcCwDNTazLitc5rZCNAdoEwHncgwxzcp_Dykg0mW4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=F24R8n), [Interview Summary](https://uniandes-my.sharepoint.com/:w:/g/personal/e_zea_uniandes_edu_co/IQClRq6t8w9iS4POwPQtIRsGAe0q0jYPCRx8v3KyrL23wHQ?e=G8ZFy3)
 * Problem 3: 
-* Problem 4:[Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-2 )
+* Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-2 )
 ***
 ### 4. Interview Summary
-* Problem 1:[Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-1)
+* Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-1)
 * Problem 2:
 * Problem 3:
-* Problem 4:
+* Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-problem-4)
 ***
 ### 5. How - What - Why Situations
 * Problem 1:
