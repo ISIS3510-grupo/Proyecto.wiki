@@ -63,10 +63,12 @@ Understand how people search for and choose plans, either with their family or t
 
 ### Interview 1 – Family and Couple Plans
 
+<img width="1320" height="586" alt="Image" src="https://github.com/user-attachments/assets/ea1c42dd-568e-4a48-8466-d01db88d1ed1" />
+
 **Interviewees:** Ferley Puerto and Ana Luisa  
 **Date:** August 11, 2026  
 **Ages:** 45 and 46  
-**Recording:** iPhone – Voice Memos
+**Recording:** iPhone – Voice Notes
 
 Interview transcript
 
@@ -124,10 +126,12 @@ Entrevistados: A ti, hijo.
 
 ### Interview 2 – Couple Plans
 
+<img width="1320" height="598" alt="Image" src="https://github.com/user-attachments/assets/84b22024-94f6-4f96-a787-9f78e60156fe" />
+
 **Interviewee:** Samuel Puerto  
 **Date:** August 11, 2026  
 **Age:** 16  
-**Recording:** iPhone – Voice Memos
+**Recording:** iPhone – Voice Notes
 
 Interview transcript
 
