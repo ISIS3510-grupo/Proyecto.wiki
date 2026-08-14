@@ -51,6 +51,8 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 
 ***
 ### 8. Brainstorm
+* [Problem 2](url)
+* [Problem 4]()
 ***
 ### 9. Solution/Low fidelity prototipe
 
