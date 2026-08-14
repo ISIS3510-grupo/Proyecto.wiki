@@ -1,7 +1,7 @@
 # Identifying Problems - Activity Description
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4aea4259-3cf5-47ab-a46f-5ea1a215813f" width="45%">
-  <img src="https://github.com/user-attachments/assets/f93f8748-dec3-4d6d-a7c3-09579dd81617" width="45%">
+  <img src="https://github.com/user-attachments/assets/4aea4259-3cf5-47ab-a46f-5ea1a215813f" width="340" />
+  <img src="https://github.com/user-attachments/assets/f93f8748-dec3-4d6d-a7c3-09579dd81617" width="340" />
 </p>
 
 ***
