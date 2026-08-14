@@ -6,7 +6,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 
 | Sprint | Microsprints| Status |
 | :--- | :--- | :--- |
-| **Sprint 1** | [MS1](#) \| [MS2](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS2) \|🟡 in progress|
+| **Sprint 1** | [MS1](#) \| [MS2](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS2) \||🟡 in progress|
 
 ## 👥 Individual Pages of the Group Members
  
