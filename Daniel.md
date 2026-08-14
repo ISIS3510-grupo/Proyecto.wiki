@@ -13,9 +13,189 @@
 ***
 # Summary of the interview:
 ## Interview #1:
+Daniel: Antes de empezar esta entrevista, ¿me da usted permiso para grabar esta reunión?
+
+Salomé: Sí.
+
+Daniel: Muchísimas gracias. Antes que nada, mi nombre es Daniel Rivera, pertenezco a la carrera de Ingeniería de Sistemas y ahora mismo estoy investigando una problemática que está en la universidad y que se relaciona —bueno, se centra— en los objetos perdidos.
+¿Usted cómo se llama?
+
+Salomé: Hola, mi nombre es Mariana Salomé Hernández.
+
+Daniel: Mucho gusto, Salomé. ¿Qué carrera estudia?
+
+Salomé: Soy de Diseño y de Ingeniería de Sistemas.
+
+Daniel: ¿En qué semestre va?
+
+Salomé: Noveno.
+
+Daniel: Noveno, listo. Bueno, voy a comenzar con estas preguntas relacionadas con los objetos perdidos.
+¿Usted conoce el lugar de los objetos perdidos de la universidad?
+
+Salomé: Sí, se encuentra, creo, en el quinto piso del ML.
+
+Daniel: Listo. Entonces, la primera pregunta que le voy a hacer es: ¿qué objeto has perdido y cómo te diste cuenta de que lo habías perdido?
+
+Salomé: Bueno, he perdido dos cosas. Una fue un cargador. Fue hace ya un tiempo y me di cuenta porque no lo encontraba en la maleta. Recordando, lo había usado en la cafetería central.
+Lo busqué en Objetos Perdidos y no estaba. Lo tenían en la cafetería y allí me lo pasaron.
+Lo otro fue un carné, pero ese sí lo perdí por fuera.
+
+Daniel: ¿Ese carné no llegó a Objetos Perdidos?
+
+Salomé: No.
+
+Daniel: ¿Cómo supiste que debías acudir al área de Objetos Perdidos de la universidad? ¿Cómo te enteraste de que existía esa área?
+
+Salomé: Porque, en mi primer semestre, durante la inducción, me dijeron los… ¿monitores se llaman? No me acuerdo cómo se llaman, pero eran las personas que hacían la guía.
+También, en redes sociales, en La Cabra Chismosa y en Confesandes, decían mucho sobre el lugar para buscar objetos.
+
+Daniel: Listo. Cuando fuiste esa vez a buscar tu cargador en Objetos Perdidos, ¿cómo fue el proceso para averiguar si tu objeto se encontraba allí?
+
+Salomé: Primero fui… No me acuerdo bien. Me tocó buscar a qué horas abrían y fui. Le pregunté a la persona que estaba encargada. Me preguntó cuál era el cargador y yo le di la descripción, pero no lo encontraba.
+Me dijo que pasara otro día o que fuera a buscarlo a la cafetería. Fui a la cafetería, pregunté y lo tenían allí.
+
+Daniel: Cuando te dijeron que no lo tenían, ¿te pidieron alguna información para contactarte o no?
+
+Salomé: Que yo recuerde, no.
+
+Daniel: ¿Tú sabes cómo es el proceso de comprobación cuando recuperas un objeto?
+
+Salomé: No.
+
+Daniel: No, listo. Entonces, ¿no recibiste ningún tipo de aviso o notificación sobre los objetos? ¿No te dijeron nada?
+
+Salomé: Que yo recuerde, no. Igual, el mismo día encontré el cargador porque fui a buscarlo a la cafetería central.
+
+Daniel: En el proceso de buscar tu objeto, ¿cuál fue la parte más difícil o confusa?
+
+Salomé: Ninguna. No sé… No, creo que ninguna. De lo que yo recuerdo, solo fue ir a Objetos Perdidos, me dieron unas instrucciones, las seguí y ya.
+
+Daniel: Fue simple, ¿no?
+
+Salomé: Sí.
+
+Daniel: ¿A ti te gustaría recibir notificaciones? Digamos que algún día se te pierde un objeto y, de repente, en algún lugar aparece una notificación con los objetos que se perdieron ese día. ¿Eso te facilitaría encontrarlo?
+
+Salomé: No estoy segura, porque normalmente soy muy organizada con mis objetos y por eso casi no he perdido objetos en la universidad.
+También, uno de los problemas de publicar los objetos perdidos —por lo que dicen en Confesandes— es que la gente se puede aprovechar de eso. Por eso es que en Confesandes no publican los objetos que se pierden, así manden la confesión.
+
+Daniel: Ah. Entonces, ¿ha habido casos en los que se han robado objetos perdidos?
+
+Salomé: Pues, hace unos años, por ahí dos o tres. Me acuerdo de que, cuando estaba iniciando los primeros semestres, hubo una confesión que contaba que alguien había perdido la billetera y le sacaron la plata.
+Sí encontraron la billetera en Objetos Perdidos, pero ya no tenía la plata.
+
+Daniel: Ah, listo.
+
+Salomé: Y por eso mismo, según lo que yo recuerdo, las redes sociales evitaban publicar los objetos perdidos, para impedir que la gente se aprovechara.
+
+Daniel: Tú me dijiste que no sabes cómo es el proceso que se utiliza para los objetos perdidos en la universidad, como para buscarlos y todo eso.
+
+Salomé: No, porque casi no he perdido objetos.
+
+Daniel: Si quisieras cambiar algo de ese proceso o añadir algo que te funcionara a ti o que les funcionara a los estudiantes, ¿qué sería?
+
+Salomé: No sé, porque no conozco bien el proceso.
+
+Daniel: Pero tú dijiste que no hacen notificaciones porque la gente puede aprovecharse. ¿Qué podrían hacer diferente para avisarle al estudiante que su objeto está allí o que hay nuevos objetos perdidos?
+
+Salomé: Siento que es complejo porque, de igual manera… ¿cómo decirlo? Esa es la razón por la que las personas que manejaban las redes sociales no publicaban los objetos.
+También es complejo saber de quién es un objeto. Por ejemplo, un cargador, porque uno no le coloca el nombre. O, por ejemplo, un botilito.
+Sé que los botilitos, cada treinta días, también creo que los botan porque empiezan a generar bacterias o algo así. O no recolectan botilitos, ya no me acuerdo.
+Pero es muy complejo saber de quién es un objeto y anunciarlo también es complejo. Depende del objeto, tal vez. Tal vez funcionaría dependiendo del objeto, porque una billetera, un cargador o un celular se los pueden robar, pero un botilito, por ejemplo, no.
+
+Daniel: Entiendo, entiendo. Muchas gracias por tu tiempo, Salomé. Es de mucha ayuda que hayas aceptado esta entrevista.
+
+Salomé: De nada, Daniel. Muchas gracias.
 
 ## Interview #2:
+Transcripción de entrevista – Proceso de recuperación de objetos perdidos
 
+Daniel: Entonces, antes de empezar, ¿me permites grabar esta entrevista?
+
+Alex: Sí, claro, claro.
+
+Daniel: Listo. Antes que nada, me presento. Mi nombre es Daniel Rivera, pertenezco a la carrera de Ingeniería de Sistemas y ahora mismo estoy haciendo esta entrevista con el propósito de averiguar sobre una problemática que se centra en el proceso de devolución de objetos perdidos. Entonces, me gustaría hacerte unas preguntas antes de iniciar. ¿Cómo te llamas?
+
+Alex: Hola, Daniel. Mucho gusto. Yo soy Alex Pérez.
+
+Daniel: Ok, mucho gusto, Alex. ¿Tú eres estudiante acá de la universidad?
+
+Alex: Sí, sí. Yo estudio en la universidad. Voy en séptimo semestre, también de Sistemas.
+
+Daniel: ¿También eres de Sistemas?
+
+Alex: Sí, sí. Soy de Sistemas.
+
+Daniel: Y tú, durante tu estancia aquí en los siete semestres, ¿has tenido complicaciones o, bueno, has perdido objetos aquí en la universidad?
+
+Alex: Sí.
+
+Daniel: Aquí vamos a comenzar de una vez con la entrevista. ¿Qué objeto perdiste y cómo te diste cuenta de que lo habías perdido?
+
+Alex: Pues, realmente se me perdió un Apple Pencil. Sí, se me perdió en dos ocasiones diferentes. La primera vez sí me di cuenta de que se me perdió. El tema es que no sé si me dieron el mismo que había perdido o el de otra persona. Y la segunda vez sí se me perdió; o sea, fui allá y no estaba.
+
+Daniel: Para la primera vez que perdiste tu Apple Pencil, ¿qué fue lo primero que hiciste para intentar encontrarlo?
+
+Alex: Lo primero que hice para intentar encontrarlo fue simplemente dirigirme al quinto piso del ML, a la ventanilla, para ver si mi lápiz estaba ahí.
+
+Daniel: ¿No fuiste primero a revisar en el lugar donde lo habías dejado la última vez? ¿Fuiste directamente a objetos perdidos?
+
+Alex: Ah, no. Sí, claro, sí, claro. Fui a revisar porque… fui a revisar, pero no. Efectivamente, no estaba ahí.
+
+Daniel: ¿Cómo fue el proceso para evaluar si tu objeto se encontraba en objetos perdidos?
+
+Alex: Pues, básicamente… lo que te digo. Fui al quinto piso del ML, fui donde la muchacha de la ventanilla de objetos perdidos. Le pregunté si había un Apple Pencil que había dejado en el bloque B, en el segundo piso del bloque B. Y nada, ella me mostró una serie de Apple Pencil que había ahí y yo cogí el que más se parecía al mío. Lógicamente, tuve que dejar mi firma y mi código, y lo cogí porque se parecía al mío y pensé que era mío. Pero no sé si era el mío realmente.
+
+Daniel: ¿Eso fue para la primera o la segunda vez?
+
+Alex: Esa fue para la primera vez.
+
+Daniel: ¿Y la segunda? ¿No fuiste o no lo encontraste?
+
+Alex: Para la segunda vez, me acuerdo de que yo no me di cuenta de que lo había perdido hasta que llegué a la casa. Entonces, al siguiente día fui a objetos perdidos. Pero de la primera vez había aprendido que tenía que marcar el lápiz, entonces esa vez lo marqué. Sí, ya lo tenía marcado.
+Entonces, cuando fui a objetos perdidos, fui a buscar el Apple Pencil con la marca que le había puesto. Hice el mismo proceso, pero cuando estaba allá me di cuenta de que el Apple Pencil no estaba. Y, pues, en efecto sí se había perdido y no lo recuperé después.
+
+Daniel: Ok. ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo cuando fuiste a buscarlo?
+
+Alex: No, realmente eso fue casi hace dos años. No me acuerdo muy bien del proceso, pero recuerdo que la muchacha me preguntó si estaba marcado o una cosa así, en ambas oportunidades. En la primera, lógicamente, le dije que no estaba marcado.
+Sí le dije cómo era el Apple Pencil, de qué generación era. Obviamente, pues, le dije que era un Apple Pencil, le mostré el iPad y nada. Básicamente yo le dije: “No, este es”. Ella me hizo firmar, dar el código y me lo entregó.
+
+Daniel: Durante ese proceso, cuando lo perdiste, ¿hubo algún momento en el que no supieras dónde estaba el lugar de objetos perdidos o tuviste que preguntarle a alguien para averiguar dónde buscar?
+
+Alex: En ese momento ya sabía, pero sabía porque antes había acompañado a un compañero a reclamar, creo, un botilito que se le había perdido. Entonces ya sabía dónde quedaba.
+
+Daniel: En ese proceso de recuperación, a ver si te puedes acordar de hace dos años, ¿hubo alguna parte difícil, confusa o demorada?
+
+Alex: Pues, realmente no es que haya sido confuso. De pronto, lo difícil es que, no sé, al ir yo al siguiente día, de pronto la persona que lo cogió o la persona que lo fue a llevar a objetos perdidos no lo haya llevado en ese momento.
+Es lo que me podría parecer difícil, pero realmente no hallo una complicación en ir y mirar si el objeto está ahí.
+Acordándome un poquito, me pasó también que tenía que estar pendiente del horario de atención de ellos porque, si no estoy mal, tienen dos horarios, como de 8 a 12 o de 2 a 5, más o menos. Y yo, hace dos años, en la mañana no iba a la universidad y en la tarde tenía clase. Entonces me acuerdo de que me tocó salirme de una clase para ir a buscar mi lapicera.
+
+Daniel: Ok, listo. Si pudieras cambiar una sola cosa en ese proceso de recuperación de objetos perdidos de la universidad, para facilitarte la experiencia a ti y a otros estudiantes, ¿qué cambiarías?
+
+Alex: Si pudiera cambiar alguna cosa… ¿qué podría hacer? No, la verdad, es difícil decirte, pero sí sería chévere buscar una… no sé, puede ser…
+
+Daniel: Te puedo interrumpir un momento. Algo que me comentaste es que tú, cuando fuiste a buscar tu Apple Pencil alguna vez, la persona que quizá lo había encontrado no había ido a entregarlo aún, ¿cierto?
+
+Alex: Pues eso supongo yo. No sé.
+
+Daniel: Eso supones tú, pero en otros casos puede haber sido así. Entonces, quizás algo que te notificara que han encontrado tu objeto o algo, como una aplicación.
+
+Alex: No, realmente no. Pero eso que dices sí, eso sí se podría hacer. No sé, como un método donde digan qué objeto se perdió o, no sé, un objeto que uno pueda afuera de los edificios escribir como: “No, se me perdió tal objeto. Si alguien lo encontró, por favor…”.
+
+Daniel: ¿Unas notificaciones de qué objetos se perdieron?
+
+Alex: Sí, también. Sí, podría ser también. O yo también poder decir como… escribir afuera, en mi caso del bloque B, que me acuerdo de que ahí perdí mi Apple Pencil. Escribir como al otro día que no lo encontré: “Objeto perdido. Ayer se me quedó un Apple Pencil”. Y que la gente pase por ahí, lo revise y, si alguien lo encontró, pues que lo deje en objetos perdidos. No sé, algo así.
+
+Daniel: Ah, listo. Ok, ok. Ayudar a los estudiantes para recuperarlo también.
+
+Alex: Sí, podría ser, sí.
+
+Daniel: Pues esas serían todas las preguntas que tendría para ti. Muchas gracias por tu tiempo, Alex.
+
+Alex: Ok, Daniel. Espero te haya servido la información.
+
+Daniel: Me ayudó bastante, gracias.
 ***
 
 # What-How-Why
