@@ -19,7 +19,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 * Problem 4: Jhostin and Sofia
 ***
 ### 2. Interviews Structure
-* Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-problem-1)
+* Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-problem-1) [Alex](url)
 * Problem 2:
 * Problem 3:
 * Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-problem-4)
