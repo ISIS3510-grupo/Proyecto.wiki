@@ -1,8 +1,7 @@
 # Identifying Problems - Activity Description
 <p align="center">
-  <img src="<img width="342" height="956" alt="Captura de pantalla 2026-08-14 044313" src="https://github.com/user-attachments/assets/4aea4259-3cf5-47ab-a46f-5ea1a215813f" />" width="45%">
-  <img src="<img width="352" height="961" alt="Captura de pantalla 2026-08-14 044335" src="https://github.com/user-attachments/assets/f93f8748-dec3-4d6d-a7c3-09579dd81617" />
-" width="45%">
+  <img src="https://github.com/user-attachments/assets/4aea4259-3cf5-47ab-a46f-5ea1a215813f" width="45%">
+  <img src="https://github.com/user-attachments/assets/f93f8748-dec3-4d6d-a7c3-09579dd81617" width="45%">
 </p>
 
 ***
