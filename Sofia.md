@@ -10,7 +10,7 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 ***
 # Structure of the Interviews
 
-## Interview Structure #1 
+## Interview Structure Problem #1 
 
     1). Introduction (6mn):  
 
@@ -49,7 +49,7 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 
         - Thank you for your time. It helped a lot! 
 
-## Interview Structure #2
+## Interview Structure Problem #4
     1). Introduction:  
 
         - Context: explanation of the problematic (4mn) 
