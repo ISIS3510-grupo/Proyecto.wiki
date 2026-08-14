@@ -83,7 +83,7 @@ Problem 4:There is an inefficient cycle regarding the consumption of academic re
 
 
 ***
-# Transcription of the interview 1:
+# Transcription of the interview Problem #1:
 ## Evidence of the interview:
 <img width="1194" height="352" alt="image" src="https://github.com/user-attachments/assets/c67778c6-13ff-449e-a134-7d3fdcbc855b" />
 +So, hello, good morning Alejandra, how are you? Fine, and you? Fine, thank you. Thank you for your time for this little interview. I want you to tell me if you agree with this meeting being recorded so we can have the audio.
@@ -161,7 +161,7 @@ Like, we, um, like, I said everything we discussed, right?
 -Thank you.
  Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
 
-# Transcription of the interview 2:
+# Transcription of the interview Problem #4:
 ## Evidence of the interview:
 <img width="1919" height="547" alt="image" src="https://github.com/user-attachments/assets/df0b7f67-008c-4e91-8804-4ca43569b002" />
 
@@ -236,15 +236,15 @@ Just, yeah, just let me know. Thank you so much. Let me know.
 
 ***
 # Summary of the interview:
-## Interview #1:
+## Interview Problem #1:
 https://github.com/user-attachments/assets/9ffb840f-1713-4e2d-a965-334b6913b358
-## Interview #2:
+## Interview Problem #4:
 https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 ***
 
 # What-How-Why
-## Interview #1:
+## Interview Problem #1:
 <img width="659" height="1031" alt="image" src="https://github.com/user-attachments/assets/e510654a-e22e-48d4-a166-bb79724d4fa2" />
 
-## Interview #2:
+## Interview Problem #4:
 <img width="838" height="997" alt="image" src="https://github.com/user-attachments/assets/d4761afe-0dae-4691-a35f-ab9cdcbce150" />
