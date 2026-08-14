@@ -13,7 +13,7 @@
 <img width="643" height="82" alt="image" src="https://github.com/user-attachments/assets/432045a2-bfa9-407d-97c3-269e6063857d" />
 
 # Deliverable 
-<img width="1192" height="1024" alt="image" src="https://github.com/user-attachments/assets/0a651093-f33c-4df8-b18a-31a5cf2279b6" />
+<img width="1878" height="49" alt="image" src="https://github.com/user-attachments/assets/195ec8a6-338e-448f-96a5-6db8db85a4cf" />
 
 ## Kotlin Developers Team:
 * Alex Pérez - 
