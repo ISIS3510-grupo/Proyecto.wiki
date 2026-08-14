@@ -5,14 +5,6 @@
 
 ***
 # Transcription of the interview 1:
-
-
-# Transcription of the interview 2:
-
-
-***
-# Summary of the interview:
-## Interview #1:
 Transcripción de entrevista – Proceso de recuperación de objetos perdidos
 Daniel: Antes de empezar esta entrevista, ¿me da usted permiso para grabar esta reunión?
 
@@ -109,7 +101,7 @@ Daniel: Entiendo, entiendo. Muchas gracias por tu tiempo, Salomé. Es de mucha a
 
 Salomé: De nada, Daniel. Muchas gracias.
 
-## Interview #2:
+# Transcription of the interview 2:
 Transcripción de entrevista – Proceso de recuperación de objetos perdidos
 
 Daniel: Entonces, antes de empezar, ¿me permites grabar esta entrevista?
@@ -197,6 +189,13 @@ Daniel: Pues esas serían todas las preguntas que tendría para ti. Muchas graci
 Alex: Ok, Daniel. Espero te haya servido la información.
 
 Daniel: Me ayudó bastante, gracias.
+
+***
+# Summary of the interview:
+## Interview #1:
+
+## Interview #2:
+
 ***
 
 # What-How-Why
