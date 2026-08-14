@@ -43,6 +43,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 * Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-problem-4-1)
 ***
 ### 6. Group Summary 
+
 ***
 ### 7. Journey Maps
 ***
