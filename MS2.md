@@ -32,7 +32,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 * Problem 4:[Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-2 )
 ***
 ### 4. Interview Summary
-* Problem 1:[Sofia]()
+* Problem 1:[Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-1)
 * Problem 2:
 * Problem 3:
 * Problem 4:
