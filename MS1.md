@@ -21,9 +21,9 @@
 * Camilo - 
 
 ## Selected App 
-* ### App Name:
-* ### Description:
-* ### Evidence of criteria accomplishment:
+* App Name:
+* Description:
+* Evidence of criteria accomplishment:
 # Deliverable: 
 
 
