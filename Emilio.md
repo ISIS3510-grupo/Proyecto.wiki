@@ -26,4 +26,4 @@ Problem 2: The students at Los Andes University who lose personal belongings on 
 ***
 
 # What-How-Why
-[How, What andd Why Situations](https://uniandes-my.sharepoint.com/:w:/r/personal/e_zea_uniandes_edu_co/Documents/What,How%20and%20Why.docx?d=w4100b0cbc052482d86cf4aec76664baf&csf=1&web=1&e=h653PG)
+[How, What and Why Situations](https://uniandes-my.sharepoint.com/:w:/r/personal/e_zea_uniandes_edu_co/Documents/What,How%20and%20Why.docx?d=w4100b0cbc052482d86cf4aec76664baf&csf=1&web=1&e=h653PG)
