@@ -219,8 +219,21 @@ Samuel: De nada hermanito.
 
 ***
 # Summary of the interview:
+Interview 1 – Family Plans
 
-[Interview Summary P3](link)
+The first interview was with Ferley and Ana Luisa, a couple who usually make plans both as a family and as a couple. They normally go out on weekends, but sometimes they also make plans during the week.
+
+When they do not know what to do, they usually look for ideas on TikTok. However, they have had some bad experiences because the places or activities shown on social media are not always the same in real life. They usually look at reviews, recommendations, food, and information about the place before deciding.
+
+One of their main problems is that family members can have different opinions about what plan to choose. Because of this, they often prefer going to places they already know. They also trust recommendations from friends or family because they feel that these recommendations are more reliable than social media.
+
+Interview 2 – Couple Plans
+
+The second interview was with Samuel, a 16-year-old who usually makes plans with his partner. They go out approximately every two weeks. Sometimes they do not know what to do, so they search for different places and activities.
+
+Samuel mainly uses Google Maps because he can see photos, reviews, and information about restaurants and other places. When choosing a plan, he looks for a place with good ratings and something fun to do as a couple.
+
+However, he has also had a bad experience with a restaurant that did not offer what was advertised. Because of this, he also considers recommendations from family and friends important when choosing a plan.
 
 ***
 
