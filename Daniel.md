@@ -199,6 +199,15 @@ Daniel: Me ayudó bastante, gracias.
 ## Interview #1:
 
 ## Interview #2:
+I interviewed Alex Pérez, a seventh-semester Systems Engineering student. I asked him if he had lost any objects during his time at the university, and he told me that he had two experiences related to losing Apple Pencils.
+
+The first time he lost one, he went back to the last place where he remembered leaving it. Since he could not find it, he went to the fifth floor of the ML building, where the Lost and Found office is located, to check if his Apple Pencil had arrived there. He asked about his Pencil and gave information about where and when he had lost it. After that, the person in charge showed him several Apple Pencils that they had stored. Alex chose the one that looked most similar to his, although he was not completely sure that it was actually his Pencil.
+
+The second time, he did not realize that he had lost his Apple Pencil until he got home. The next day, he went back to the Lost and Found office. This time, after his previous experience, he had marked his Pencil so he could identify it and avoid confusion. He followed a similar process, explaining where and when he had lost it. However, when they checked the Apple Pencils they had available, Alex’s Pencil was not there. In the end, he was not able to recover it.
+
+In general, Alex considers that the process of recovering a lost item is not complicated. The student goes to the office, asks about the object, and provides some details to help identify it. However, some difficulties appeared during his experience. One of them is that when there are several identical or very similar objects, it can be difficult to confirm which one really belongs to each person. Also, if the object has not arrived at the office yet, the student does not have a clear way to know if it has already been found or if they need to come back another day.
+
+Alex also mentioned that the office schedule can sometimes be inconvenient. On one occasion, he had to leave a class in order to go look for his item. Finally, during the conversation, the idea of having some kind of mechanism to report lost or found items came up, which could help students know if their object may have been found and where to look for it.
 
 ***
 
