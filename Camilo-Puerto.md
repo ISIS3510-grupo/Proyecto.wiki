@@ -68,7 +68,7 @@ Understand how people search for and choose plans, either with their family or t
 **Ages:** 45 and 46  
 **Recording:** iPhone – Voice Memos
 
-> Full interview transcript
+Interview transcript
 
 Camilo: Hola, mi nombre es Camilo Puerto y estoy realizando una entrevista para una actividad de la universidad. La idea es conocer cómo es la experiencia de ustedes cuando quieren buscar algún plan para hacer en pareja o en familia. Cabe resaltar que no hay respuestas correctas o incorrectas; simplemente quiero conocer su experiencia y cómo lo hacen normalmente. ¿Está bien si grabo el audio de esta entrevista para utilizarlo únicamente en la actividad?
 
@@ -129,7 +129,7 @@ Entrevistados: A ti, hijo.
 **Age:** 16  
 **Recording:** iPhone – Voice Memos
 
-> Full interview transcript
+Interview transcript
 
 Camilo: Hola, mi nombre es Camilo Puerto y esta es la segunda entrevista que voy a realizar. Esta vez entrevistaré a mi hermano. Por favor, preséntate.
 
