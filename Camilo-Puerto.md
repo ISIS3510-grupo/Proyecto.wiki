@@ -1,5 +1,8 @@
 # Identifying Problems
 
+<img width="262" height="676" alt="Image" src="https://github.com/user-attachments/assets/2a115b7e-e32c-4d89-8675-659d2702dcc2" />
+<img width="266" height="641" alt="Image" src="https://github.com/user-attachments/assets/aafb14a0-85c7-47dd-a9fa-8dad7ffd1ee8" />
+
 ## 1. Assigned Problem
 
 **Problem 3:**  
