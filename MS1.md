@@ -12,7 +12,7 @@ App Report Description - Selecting an App
 <img width="358" height="150" alt="image" src="https://github.com/user-attachments/assets/ee673da8-6a96-420a-a411-6cb80c13656d" />
 <img width="643" height="82" alt="image" src="https://github.com/user-attachments/assets/432045a2-bfa9-407d-97c3-269e6063857d" />
 
-* ### Evidence of deliverable: 
+*### Evidence of deliverable: 
 <img width="1192" height="1024" alt="image" src="https://github.com/user-attachments/assets/0a651093-f33c-4df8-b18a-31a5cf2279b6" />
 
 ## Kotlin Developers Team:
