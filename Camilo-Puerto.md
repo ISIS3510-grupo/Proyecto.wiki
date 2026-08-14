@@ -226,4 +226,101 @@ Samuel: De nada hermanito.
 
 # What-How-Why
 
-[How, What and Why Situations P3](link)
+Entrevista 1 – What, How, Why
+
+Situación 1 – Búsqueda de un plan cuando no saben qué hacer
+
+-	What 
+Cuando la familia quiere salir, no siempre tiene definido qué actividad realizar o qué lugar visitar.
+
+-	How 
+Buscan diferentes alternativas, principalmente utilizando TikTok para encontrar lugares o actividades que puedan realizar en familia o en pareja.
+
+-	Why
+Porque necesitan conocer nuevas opciones que puedan ajustarse a lo que quieren hacer y que sean interesantes para los integrantes de la familia.
+
+
+Situación 2 – Diferentes opiniones al escoger un plan
+
+-	What 
+Cuando deben escoger un plan, pueden surgir diferentes opiniones entre los integrantes de la familia, ya que no todos tienen los mismos gustos.
+
+-	How 
+Comparan las opciones y, cuando no tienen suficiente información sobre las actividades disponibles o no logran ponerse de acuerdo, muchas veces terminan escogiendo un lugar que ya conocen.
+
+-	Why 
+Porque elegir un sitio conocido les da mayor seguridad de que podrán encontrar algo que sea adecuado para la familia y evita arriesgarse con una opción sobre la que tienen poca información.
+
+
+Situación 3 – Desconfianza en la información encontrada en redes sociales
+
+-	What 
+La familia encuentra lugares y actividades atractivas en redes sociales, pero no siempre puede saber si la información mostrada representa realmente la experiencia del lugar.
+
+-	How 
+Además de observar las publicaciones, revisan comentarios, recomendaciones e imágenes para intentar determinar si el lugar realmente es una buena opción.
+
+-	Why 
+Porque han tenido experiencias en las que las imágenes, comentarios o publicaciones encontradas en redes sociales no correspondían con lo que encontraron al llegar al lugar. También consideran que parte del contenido puede tener fines promocionales.
+
+
+Situación 4 – Buscar recomendaciones después de una mala experiencia
+
+-	What 
+La familia ha visitado lugares encontrados en redes sociales que finalmente no cumplen con sus expectativas.
+
+-	How 
+Después de tener malas experiencias, prefieren preguntar a personas que ya hayan visitado el sitio o regresar a lugares que conocen y en los que anteriormente tuvieron una buena experiencia.
+
+-	Why
+Porque una recomendación basada en una experiencia real les genera mayor confianza y disminuye el riesgo de gastar tiempo y dinero en un lugar que no corresponda con lo que esperaban.
+
+Entrevista 2 – What, How, Why
+
+Situación 1 – No tener un plan definido al salir en pareja
+
+-	What 
+Samuel y su pareja no siempre tienen claro qué actividad realizar cuando deciden salir.
+
+-	How 
+Buscan algún lugar que les parezca interesante y, en algunas ocasiones, deciden qué hacer cuando ya se encuentran en el sitio. Por ejemplo, en su visita al centro comercial La Colina terminaron escogiendo ir al cine después de considerar las opciones que encontraron allí.
+
+-	Why 
+Porque no siempre tienen un plan establecido previamente y toman la decisión dependiendo de las opciones disponibles y de lo que ambos quieran hacer en ese momento.
+
+
+Situación 2 – Buscar información sobre lugares en Google Maps
+
+-	What 
+Cuando Samuel quiere encontrar un lugar para realizar un plan con su pareja, busca información antes de tomar una decisión.
+
+-	How 
+Utiliza principalmente Google Maps, donde observa fotografías de los lugares y consulta las reseñas publicadas por otros usuarios.
+
+-	Why
+Porque las fotografías y experiencias de otras personas le permiten tener una idea de cómo es el lugar antes de decidir si puede ser una buena opción para visitar con su pareja.
+
+
+Situación 3 – Evaluar si un lugar es adecuado para un plan en pareja
+
+-	What
+Samuel compara las características de un lugar antes de decidir si quiere visitarlo.
+
+-	How 
+Se fija principalmente en que el sitio tenga buenas valoraciones, parezca agradable y sea interesante para realizar una actividad en pareja.
+
+-	Why 
+Porque busca escoger un lugar que pueda ofrecerles una buena experiencia y que sea apropiado para compartir tiempo con su pareja.
+
+
+Situación 4 – Descartar un lugar que no cumple con lo anunciado
+
+-	What
+Samuel ha encontrado planes que inicialmente parecen interesantes, pero que finalmente no cumplen con lo que se promociona.
+
+
+-	How 
+En una ocasión eligieron un restaurante donde supuestamente podían preparar su propia pizza. Sin embargo, la experiencia no correspondió con lo anunciado y terminaron decepcionados con el lugar.
+
+-	Why 
+Porque la información disponible antes de realizar el plan puede generar expectativas que después no corresponden con la experiencia real. Por esta razón, Samuel también considera importante consultar recomendaciones de familiares o amigos antes de escoger ciertos lugares.
