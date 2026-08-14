@@ -12,12 +12,12 @@ App Report Description - Selecting an App
 <img width="358" height="150" alt="image" src="https://github.com/user-attachments/assets/ee673da8-6a96-420a-a411-6cb80c13656d" />
 <img width="643" height="82" alt="image" src="https://github.com/user-attachments/assets/432045a2-bfa9-407d-97c3-269e6063857d" />
 *Evidence of deliverable:
-<img width="1192" height="1024" alt="image" src="https://github.com/user-attachments/assets/d77bd6fb-5b1e-484a-895e-bf6b57b39471" />
+<img width="987" height="998" alt="image" src="https://github.com/user-attachments/assets/d77bd6fb-5b1e-484a-895e-bf6b57b39471" />
 
 
 ## Kotlin Developers Team:
 * Alex Pérez - 
-* Daniel Rincon -
+* Daniel Rivera -
 * Camilo - 
 
 #### Selected App 
