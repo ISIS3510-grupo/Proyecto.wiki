@@ -197,6 +197,17 @@ Daniel: Me ayudó bastante, gracias.
 ***
 # Summary of the interview:
 ## Interview #1:
+I interviewed Mariana Salomé Hernández, a ninth-semester Design and Systems Engineering student. Salomé told us that she had lost two items: a charger inside the university and her student ID card, although she lost the ID card outside the university, so it never reached the Lost and Found office.
+
+The charger was lost a long time ago. Salomé realized that it was not in her backpack and remembered that she had used it in the central cafeteria. She first decided to go to the Lost and Found office to check if someone had taken it there. Before going, she had to check the office hours. When she arrived, she described the charger and explained where she had lost it, but the item was not there. The person in charge suggested that she come back another day or check directly at the cafeteria. Salomé went to the cafeteria and finally found her charger there.
+
+In general, Salomé remembers the process as simple. The student asks about the object, gives a description and some information about where it was lost, and the person in charge checks if they have something that matches. If the object is not there, they can give some instructions about what to do or where to look. In her case, she does not remember being asked for any contact information in case the charger appeared later.
+
+During the interview, we also talked about the possibility of notifying students when lost items are found. Salomé said that she was not completely sure that publicly posting found items would be a good idea. From what she remembers about platforms like Confesandes, they avoided sharing too much information about lost objects because someone could take advantage of it and try to claim an item that was not actually theirs. She even remembered a case where a wallet was found at the Lost and Found office, but the money inside was already gone.
+
+Salomé also explained that identifying the real owner can be difficult, especially with common objects that usually do not have the owner’s name, such as chargers or bottles. Because of this, she thinks that notifying people about found items can also be complicated and may depend on the type of object. Some items may require more care when sharing information, because giving too many details could make it easier for someone else to claim them.
+
+Overall, her experience shows that asking about a lost item can be a simple process, but the object does not always reach the Lost and Found office immediately. It also shows another difficulty: how to let students know that an item was found without sharing so much information that someone else could pretend to be the owner.
 
 ## Interview #2:
 I interviewed Alex Pérez, a seventh-semester Systems Engineering student. I asked him if he had lost any objects during his time at the university, and he told me that he had two experiences related to losing Apple Pencils.
