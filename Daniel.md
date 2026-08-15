@@ -7,6 +7,68 @@
 ***
 # Structure of the Interview
 
+## Interview Structure – Problem #2: Lost and Found
+
+### 1. Introduction
+
+- Brief presentation of the interviewer.
+- Explain the context and purpose of the interview.
+- Ask for permission to record the conversation.
+
+### 2. Profile of the Interviewee
+
+**Question:** What is your name?  
+**Purpose:** Identify the interviewee.
+
+**Question:** What program are you studying and what semester are you in?  
+**Purpose:** Understand the interviewee's academic profile and experience at the university.
+
+### 3. Guide Questions
+
+*These questions were prepared before the interviews and were used as a guide. During the interviews, some questions could be adapted depending on the interviewee's answers.*
+
+**1. What object did you lose and how did you realize that you had lost it?**  
+**Purpose:** Understand the context in which the object was lost and how the student became aware of the situation.
+
+**2. What was the first thing you did to try to find it?**  
+**Purpose:** Understand the student's first reaction and the alternatives they use when they lose an object.
+
+**3. How did you know that you should go to the university's Lost and Found office?**  
+**Purpose:** Understand how students learn about the Lost and Found service and where they should go.
+
+**4. How was the process of finding out if your object was at the Lost and Found office?**  
+**Purpose:** Understand the steps students follow to check if their lost object has been found.
+
+**5. Approximately how much time passed from when you lost the object until you recovered it?**  
+**Purpose:** Understand how much time the current recovery process may take.
+
+**6. Once you knew your object was at Lost and Found, how was the process of retrieving it and how long did it take?**  
+**Purpose:** Understand the retrieval process once the object has reached the office.
+
+**7. What information or verification did they ask for to prove that the object belonged to you?**  
+**Purpose:** Understand how ownership of lost objects is currently verified.
+
+**8. Did you receive any notification that your object had been found, or did you have to look for it yourself?**  
+**Purpose:** Understand how students currently receive information about their lost objects and whether they have to actively search for updates.
+
+**9. During the process, was there any moment when you did not know where your object was, who to ask, or what you had to do to recover it?**  
+**Purpose:** Identify moments of uncertainty or lack of information during the process.
+
+**10. What was the most difficult, confusing, or time-consuming part of the process?**  
+**Purpose:** Identify the main pain points experienced by students during the recovery process.
+
+**11. Was there anything about the process that you found easy or that you think worked well?**  
+**Purpose:** Identify positive aspects of the current process that should be preserved.
+
+**12. If you could change one thing about the university's Lost and Found process to make the experience easier for other students, what would you change?**  
+**Purpose:** Identify opportunities for improvement based on the student's experience.
+
+### 4. Conclusion
+
+- Briefly recap the main points discussed during the interview.
+- Ask if the interviewee wants to add anything else about their experience.
+- Thank the interviewee for their time.
+
 ***
 # Assigned Problem
 Problem 2: The students at Los Andes University who lose personal belongings on campus often need to physically visit the Lost and Found office without knowing whether their item has already been recovered. The current process also provides limited ways to report lost items, receive updates, and securely verify the identity of the person claiming an item. This creates unnecessary trips, uncertainty, and inefficient record keeping for both students and university staff.
