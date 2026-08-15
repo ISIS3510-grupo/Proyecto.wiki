@@ -414,6 +414,13 @@ The closing hypothetical was phrased as *"would something like that work for you
 # What-How-Why
 ## Interview #2:
 
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/what-how-why-1.png" width="900" />
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/what-how-why-2.png" width="900" />
+
+<details>
+<summary>Text version of the What-How-Why table</summary>
+
 | WHAT (observed action) | HOW (the way it is done) | WHY (inferred motivation / need) |
 |---|---|---|
 | Keeps a book he no longer needs at home instead of selling it, and repeats this until three accumulate | Passively, by default, after a failed attempt to figure out where to sell | The cost of finding a channel is higher than the value of the item; with no obvious destination, storing is the path of least resistance |
@@ -427,3 +434,5 @@ The closing hypothetical was phrased as *"would something like that work for you
 | Declares he would sell to a student from another university | Openly, correcting the premise of the question | His need is a larger pool of verified buyers; the university boundary protects him only insofar as it certifies that the other party is a student |
 | Prices the book at 30% below what he originally paid | Arbitrarily, with no reference point available | He needs an anchor to feel the price is fair, and in the absence of a market he invents one |
 | Raises the risk of a listing surviving its own sale | Analytically, when invited to ask his own question | He anticipates that trust in a marketplace depends on its listings being true, not merely on its users being verified |
+
+</details>
