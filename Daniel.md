@@ -14,8 +14,8 @@
 | Question | Purpose |
 |---|---|
 | Brief introduction of the interviewer. | Provide information about who is conducting the interview. |
-| Explanation of the problema and objective. | Inform the interviewee about the general purpose of the interview. |
-| Permission to record interview | Obtainaning permission to record the conversation. |
+| Explanation of the problem and objective. | Inform the interviewee about the general purpose of the interview. |
+| Permission to record the interview. | Obtain permission to record the conversation. |
 
 ### 2. Profile of the Interviewee
 
@@ -30,24 +30,24 @@
 | Question | Purpose |
 |---|---|
 | ¿Qué objeto perdiste y cómo te diste cuenta de que lo habías perdido? | Understand the context in which the item was lost and how the student realized it was missing. |
-| ¿Qué fue lo primero que hiciste para intentar encontrarlo? | Understand the first reaction of the stuedent and the alternatives used to search for the item. |
-| ¿Cómo supiste que debías acudir al área de objetos perdidos de la universidad? | Understand how the stuedent learn about the Lost and Found service and where was situated. |
-| ¿Cómo fue el proceso para averiguar si tu objeto se encontraba en objetos perdidos? | Understand the steps tha lead the student to check if the lost item had been found. |
-| ¿Cuánto tiempo pasó aproximadamente desde que perdiste el objeto hasta que lograste recuperarlo? | To Estimate the current recovery process|
-| Una vez supiste que tu objeto estaba en objetos perdidos, ¿cómo fue el proceso para reclamarlo y cuánto tiempo te tomó? | Understand the process tha the student follows once the item is at the Lost and Found office. |
-| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | To know how the staff members confirm the owners lost item identity . |
+| ¿Qué fue lo primero que hiciste para intentar encontrarlo? | Understand the first reaction of the student and the alternatives used to search for the item. |
+| ¿Cómo supiste que debías acudir al área de objetos perdidos de la universidad? | Understand how the student learned about the Lost and Found service and where it was located. |
+| ¿Cómo fue el proceso para averiguar si tu objeto se encontraba en objetos perdidos? | Understand the steps that led the student to check if the lost item had been found. |
+| ¿Cuánto tiempo pasó aproximadamente desde que perdiste el objeto hasta que lograste recuperarlo? | Estimate the duration of the current recovery process. |
+| Una vez supiste que tu objeto estaba en objetos perdidos, ¿cómo fue el proceso para reclamarlo y cuánto tiempo te tomó? | Understand the process that the student follows once the item is at the Lost and Found office. |
+| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | Understand how staff members confirm the identity of the lost item's owner. |
 | ¿Recibiste algún tipo de aviso o notificación de que tu objeto había sido encontrado, o tuviste que buscarlo por tu cuenta? | Understand how students currently receive information about their lost items. |
 | Durante el proceso, ¿hubo algún momento en el que no supieras dónde estaba tu objeto, a quién preguntar o qué debías hacer para recuperarlo? | Identify moments of uncertainty or lack of information during the process. |
-| ¿Cuál fue la parte más difícil, confusa o demorada de todo el proceso? | Identify a crucial problema that affects the recovery process. |
+| ¿Cuál fue la parte más difícil, confusa o demorada de todo el proceso? | Identify a crucial problem that affects the recovery process. |
 | ¿Hubo algo del proceso que te pareciera fácil o que consideres que funcionó bien? | Identify positive aspects of the current process that should be preserved. |
-| Si pudieras cambiar una sola cosa del proceso de Objetos Perdidos de la universidad para facilitarle la experiencia a otros estudiantes, ¿qué cambiarías? | To know the ideas of improvement of the students|
+| Si pudieras cambiar una sola cosa del proceso de Objetos Perdidos de la universidad para facilitarle la experiencia a otros estudiantes, ¿qué cambiarías? | Understand the students' ideas for improvement. |
 
 ### 4. Conclusion
 
 | Action | Purpose |
 |---|---|
-| Close the interview | Confirm that the information obtained was understood correctly. |
-| Thanks the Student for their time and participation. | Close the interview. |
+| Close the interview. | Confirm that the information obtained was understood correctly. |
+| Thank the student for their time and participation. | Close the interview. |
 
 ***
 # Assigned Problem
