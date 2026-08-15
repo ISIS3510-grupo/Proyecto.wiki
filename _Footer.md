@@ -10,7 +10,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 
 ## 👥 Individual Pages of the Group Members
  
-## Dart Developers
+## Flutter/Dart Developers
 * Sofia Losada - 202221008
 * Jhostin Sanchez - 202214064
 * Emilio Zea -202221744
