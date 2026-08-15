@@ -11,11 +11,11 @@
 
 ### 1. Introduction
 
-| Question / Action | Purpose |
+| Question | Purpose |
 |---|---|
-| Brief introduction of the interviewer. | Provide context about who is conducting the interview. |
-| Briefly explain the problem and the objective of the interview. | Inform the interviewee about the general purpose of the conversation. |
-| ¿Me das permiso para grabar esta entrevista? | Obtain permission to record the conversation. |
+| Brief introduction of the interviewer. | Provide information about who is conducting the interview. |
+| Explanation of the problema and objective. | Inform the interviewee about the general purpose of the interview. |
+| Permission to record interview | Obtainaning permission to record the conversation. |
 
 ### 2. Profile of the Interviewee
 
@@ -23,32 +23,31 @@
 |---|---|
 | ¿Cómo te llamas? | Identify the interviewee. |
 | ¿Qué carrera estudias? | Understand the interviewee's academic profile. |
-| ¿En qué semestre estás? | Understand the interviewee's level of experience at the university. |
+| ¿En qué semestre estás? | Understand the interviewee's level of experience. |
 
 ### 3. Guide Questions
 
 | Question | Purpose |
 |---|---|
 | ¿Qué objeto perdiste y cómo te diste cuenta de que lo habías perdido? | Understand the context in which the item was lost and how the student realized it was missing. |
-| ¿Qué fue lo primero que hiciste para intentar encontrarlo? | Understand the student's first reaction and the alternatives used to search for the item. |
-| ¿Cómo supiste que debías acudir al área de Objetos Perdidos de la universidad? | Understand how students learn about the Lost and Found service and where to go. |
-| ¿Cómo fue el proceso para averiguar si tu objeto se encontraba en Objetos Perdidos? | Understand the steps followed to check if the lost item had been found. |
-| ¿Cuánto tiempo pasó aproximadamente desde que perdiste el objeto hasta que lograste recuperarlo? | Estimate how long the current recovery process may take. |
-| Una vez supiste que tu objeto estaba en Objetos Perdidos, ¿cómo fue el proceso para reclamarlo y cuánto tiempo te tomó? | Understand the retrieval process once the item is at the Lost and Found office. |
-| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | Understand how ownership of lost items is currently verified. |
-| ¿Recibiste algún tipo de aviso o notificación de que tu objeto había sido encontrado, o tuviste que buscarlo por tu cuenta? | Understand how students currently receive information about their lost items and whether they need to search for updates themselves. |
+| ¿Qué fue lo primero que hiciste para intentar encontrarlo? | Understand the first reaction of the stuedent and the alternatives used to search for the item. |
+| ¿Cómo supiste que debías acudir al área de objetos perdidos de la universidad? | Understand how the stuedent learn about the Lost and Found service and where was situated. |
+| ¿Cómo fue el proceso para averiguar si tu objeto se encontraba en objetos perdidos? | Understand the steps tha lead the student to check if the lost item had been found. |
+| ¿Cuánto tiempo pasó aproximadamente desde que perdiste el objeto hasta que lograste recuperarlo? | To Estimate the current recovery process|
+| Una vez supiste que tu objeto estaba en objetos perdidos, ¿cómo fue el proceso para reclamarlo y cuánto tiempo te tomó? | Understand the process tha the student follows once the item is at the Lost and Found office. |
+| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | To know how the staff members confirm the owners lost item identity . |
+| ¿Recibiste algún tipo de aviso o notificación de que tu objeto había sido encontrado, o tuviste que buscarlo por tu cuenta? | Understand how students currently receive information about their lost items. |
 | Durante el proceso, ¿hubo algún momento en el que no supieras dónde estaba tu objeto, a quién preguntar o qué debías hacer para recuperarlo? | Identify moments of uncertainty or lack of information during the process. |
-| ¿Cuál fue la parte más difícil, confusa o demorada de todo el proceso? | Identify the main pain points experienced during the recovery process. |
+| ¿Cuál fue la parte más difícil, confusa o demorada de todo el proceso? | Identify a crucial problema that affects the recovery process. |
 | ¿Hubo algo del proceso que te pareciera fácil o que consideres que funcionó bien? | Identify positive aspects of the current process that should be preserved. |
-| Si pudieras cambiar una sola cosa del proceso de Objetos Perdidos de la universidad para facilitarle la experiencia a otros estudiantes, ¿qué cambiarías? | Identify opportunities for improvement based on the interviewee's experience. |
+| Si pudieras cambiar una sola cosa del proceso de Objetos Perdidos de la universidad para facilitarle la experiencia a otros estudiantes, ¿qué cambiarías? | To know the ideas of improvement of the students|
 
 ### 4. Conclusion
 
 | Question / Action | Purpose |
 |---|---|
-| Briefly summarize the main points mentioned during the interview. | Confirm that the information obtained was understood correctly. |
-| ¿Hay algo más que consideres importante sobre tu experiencia con Objetos Perdidos? | Allow the interviewee to mention relevant information that was not covered by the previous questions. |
-| Thank the interviewee for their time and participation. | Properly close the interview. |
+| Close the interview | Confirm that the information obtained was understood correctly. |
+| Thank the interviewee for their time and participation. | Close the interview. |
 
 ***
 # Assigned Problem
