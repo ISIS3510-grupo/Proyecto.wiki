@@ -16,7 +16,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 * Emilio Zea -202221744
 
 
-## Flutter Developers
+## Kotlin Developers
 * Alex Pérez - 202123321
 * Camilo - 202211362
 * Daniel Rivera - 202123493
