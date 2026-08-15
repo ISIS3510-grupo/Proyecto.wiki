@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/996dfddc-e633-428a-accd-1475fa988a3d
 
 ### 7. Journey Maps
 * [Problem 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Journey-Map#problem-2)
-* [Problem 4](https://github.com/ISIS3510-grupo/Proyecto/wiki/Journey-Map)
+* [Problem 4](https://github.com/ISIS3510-grupo/Proyecto/wiki/Journey-Map#problem-4)
 
 ***
 ### 8. Brainstorm
