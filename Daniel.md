@@ -44,10 +44,10 @@
 
 ### 4. Conclusion
 
-| Question / Action | Purpose |
+| Action | Purpose |
 |---|---|
 | Close the interview | Confirm that the information obtained was understood correctly. |
-| Thank the interviewee for their time and participation. | Close the interview. |
+| Thanks the Student for their time and participation. | Close the interview. |
 
 ***
 # Assigned Problem
