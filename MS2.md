@@ -56,3 +56,4 @@ https://github.com/user-attachments/assets/996dfddc-e633-428a-accd-1475fa988a3d
 * [Problem 4](https://github.com/ISIS3510-grupo/Proyecto/wiki/Brainstorm#brainstorm-for-problem-4)
 ***
 ### 9. Solution/Low fidelity prototipe
+* [Video of the low fidelity prototype](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_sanchezm12_uniandes_edu_co/IQAxeRya6JdGSalW_ox1R35UAdm0WXwzCLi70RG7TXn5LzE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=FL1VOW)
