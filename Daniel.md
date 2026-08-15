@@ -229,6 +229,15 @@ Alex also mentioned that the office schedule can sometimes be inconvenient. On o
 # What-How-Why
 ## Interview #1:
 
+### Interview - Mariana Salomé Hernández
+
+| Situation | Fragment | What? | How? | Why? |
+|---|---|---|---|---|
+| **1** | “Me preguntó cuál era el cargador y yo le di la descripción, pero no lo encontraba. Me dijo que pasara otro día o que fuera a buscarlo a la cafetería. Fui a la cafetería, pregunté y lo tenían allí.” | Salomé goes to the Lost and Found office looking for her charger, which she had lost earlier that day. | She gives a brief description of the charger, but they cannot find it. They then suggest that she come back another day or look for it in the cafeteria. | Since the charger was lost that same day, it may still have been in the cafeteria. There can be a delay between the moment someone finds an object and the moment it reaches the Lost and Found office. |
+| **2** | “También, uno de los problemas de publicar los objetos perdidos —por lo que dicen en Confesandes— es que la gente se puede aprovechar de eso.” | Salomé considers that publishing information about lost objects on social media can be risky. | Some people may use that information to their advantage and try to claim a lost item even if it does not belong to them. | Salomé explains that situations like this have happened before through other media, especially with valuable objects such as wallets. |
+| **3** | “También es complejo saber de quién es un objeto. Por ejemplo, un cargador, porque uno no le coloca el nombre... Depende del objeto, tal vez. Tal vez funcionaría dependiendo del objeto, porque una billetera, un cargador o un celular se los pueden robar, pero un botilito, por ejemplo, no.” | Salomé comments that it can be difficult to know who the real owner of a lost object is. | There are many similar objects, such as chargers or bottles. If they do not have a name, mark, or any clear identification, it can be difficult to tell who they belong to. | Because common objects may look very similar and usually do not have enough information to identify their owner. Also, some types of objects can be more risky to announce publicly because another person could try to claim them. |
+| **4** | “Me tocó buscar a qué horas abrían y fui.” | Salomé wants to go to the Lost and Found office to look for her charger. | Before going, she has to search for the office hours to know when she can visit. | Because the Lost and Found office has specific opening hours, students need to check the schedule before going in person. |
+
 ## Interview #2:
 
 ### Interview - Alex Pérez
