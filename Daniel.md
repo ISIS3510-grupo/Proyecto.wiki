@@ -9,7 +9,7 @@
 ***
 # Structure of the Interview
 
-## Interview Structure – Problem #2: Lost and Found
+## Interview Structure – Problem #2
 
 ### 1. Introduction
 
