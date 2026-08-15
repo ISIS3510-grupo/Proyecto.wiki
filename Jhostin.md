@@ -38,7 +38,6 @@ Neither interviewee should be a member of the project group.
 
         - Goal: why are we doing the interview and what we will do with the answers (1mn)
 
-        - Can I record our conversation? (consent must be captured inside the recording)
 
     2). Profile of the interviewee (1mn):
 
@@ -85,7 +84,6 @@ Neither interviewee should be a member of the project group.
 
         - Goal: why are we doing the interview (1mn)
 
-        - Can I record our conversation?
 
     2). Profile of the interviewee (1mn):
 
