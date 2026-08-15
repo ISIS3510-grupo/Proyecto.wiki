@@ -11,63 +11,44 @@
 
 ### 1. Introduction
 
-- Brief presentation of the interviewer.
-- Explain the context and purpose of the interview.
-- Ask for permission to record the conversation.
+| Question / Action | Purpose |
+|---|---|
+| Brief introduction of the interviewer. | Provide context about who is conducting the interview. |
+| Briefly explain the problem and the objective of the interview. | Inform the interviewee about the general purpose of the conversation. |
+| ¿Me das permiso para grabar esta entrevista? | Obtain permission to record the conversation. |
 
 ### 2. Profile of the Interviewee
 
-**Question:** What is your name?  
-**Purpose:** Identify the interviewee.
-
-**Question:** What program are you studying and what semester are you in?  
-**Purpose:** Understand the interviewee's academic profile and experience at the university.
+| Question | Purpose |
+|---|---|
+| ¿Cómo te llamas? | Identify the interviewee. |
+| ¿Qué carrera estudias? | Understand the interviewee's academic profile. |
+| ¿En qué semestre estás? | Understand the interviewee's level of experience at the university. |
 
 ### 3. Guide Questions
 
-*These questions were prepared before the interviews and were used as a guide. During the interviews, some questions could be adapted depending on the interviewee's answers.*
-
-**1. What object did you lose and how did you realize that you had lost it?**  
-**Purpose:** Understand the context in which the object was lost and how the student became aware of the situation.
-
-**2. What was the first thing you did to try to find it?**  
-**Purpose:** Understand the student's first reaction and the alternatives they use when they lose an object.
-
-**3. How did you know that you should go to the university's Lost and Found office?**  
-**Purpose:** Understand how students learn about the Lost and Found service and where they should go.
-
-**4. How was the process of finding out if your object was at the Lost and Found office?**  
-**Purpose:** Understand the steps students follow to check if their lost object has been found.
-
-**5. Approximately how much time passed from when you lost the object until you recovered it?**  
-**Purpose:** Understand how much time the current recovery process may take.
-
-**6. Once you knew your object was at Lost and Found, how was the process of retrieving it and how long did it take?**  
-**Purpose:** Understand the retrieval process once the object has reached the office.
-
-**7. What information or verification did they ask for to prove that the object belonged to you?**  
-**Purpose:** Understand how ownership of lost objects is currently verified.
-
-**8. Did you receive any notification that your object had been found, or did you have to look for it yourself?**  
-**Purpose:** Understand how students currently receive information about their lost objects and whether they have to actively search for updates.
-
-**9. During the process, was there any moment when you did not know where your object was, who to ask, or what you had to do to recover it?**  
-**Purpose:** Identify moments of uncertainty or lack of information during the process.
-
-**10. What was the most difficult, confusing, or time-consuming part of the process?**  
-**Purpose:** Identify the main pain points experienced by students during the recovery process.
-
-**11. Was there anything about the process that you found easy or that you think worked well?**  
-**Purpose:** Identify positive aspects of the current process that should be preserved.
-
-**12. If you could change one thing about the university's Lost and Found process to make the experience easier for other students, what would you change?**  
-**Purpose:** Identify opportunities for improvement based on the student's experience.
+| Question | Purpose |
+|---|---|
+| ¿Qué objeto perdiste y cómo te diste cuenta de que lo habías perdido? | Understand the context in which the item was lost and how the student realized it was missing. |
+| ¿Qué fue lo primero que hiciste para intentar encontrarlo? | Understand the student's first reaction and the alternatives used to search for the item. |
+| ¿Cómo supiste que debías acudir al área de Objetos Perdidos de la universidad? | Understand how students learn about the Lost and Found service and where to go. |
+| ¿Cómo fue el proceso para averiguar si tu objeto se encontraba en Objetos Perdidos? | Understand the steps followed to check if the lost item had been found. |
+| ¿Cuánto tiempo pasó aproximadamente desde que perdiste el objeto hasta que lograste recuperarlo? | Estimate how long the current recovery process may take. |
+| Una vez supiste que tu objeto estaba en Objetos Perdidos, ¿cómo fue el proceso para reclamarlo y cuánto tiempo te tomó? | Understand the retrieval process once the item is at the Lost and Found office. |
+| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | Understand how ownership of lost items is currently verified. |
+| ¿Recibiste algún tipo de aviso o notificación de que tu objeto había sido encontrado, o tuviste que buscarlo por tu cuenta? | Understand how students currently receive information about their lost items and whether they need to search for updates themselves. |
+| Durante el proceso, ¿hubo algún momento en el que no supieras dónde estaba tu objeto, a quién preguntar o qué debías hacer para recuperarlo? | Identify moments of uncertainty or lack of information during the process. |
+| ¿Cuál fue la parte más difícil, confusa o demorada de todo el proceso? | Identify the main pain points experienced during the recovery process. |
+| ¿Hubo algo del proceso que te pareciera fácil o que consideres que funcionó bien? | Identify positive aspects of the current process that should be preserved. |
+| Si pudieras cambiar una sola cosa del proceso de Objetos Perdidos de la universidad para facilitarle la experiencia a otros estudiantes, ¿qué cambiarías? | Identify opportunities for improvement based on the interviewee's experience. |
 
 ### 4. Conclusion
 
-- Briefly recap the main points discussed during the interview.
-- Ask if the interviewee wants to add anything else about their experience.
-- Thank the interviewee for their time.
+| Question / Action | Purpose |
+|---|---|
+| Briefly summarize the main points mentioned during the interview. | Confirm that the information obtained was understood correctly. |
+| ¿Hay algo más que consideres importante sobre tu experiencia con Objetos Perdidos? | Allow the interviewee to mention relevant information that was not covered by the previous questions. |
+| Thank the interviewee for their time and participation. | Properly close the interview. |
 
 ***
 # Assigned Problem
