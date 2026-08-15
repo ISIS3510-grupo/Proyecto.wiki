@@ -1,7 +1,5 @@
 # Identifying Problems - Activity Description
 
-As part of the "Problems 202620" Padlet activity, every student had to review the problems proposed by the class and react to them: a blue post to support or complement an idea, or a purple post to argue against it. I participated in the "Bartering / marketplace" section with a blue post, supporting the idea with a real case I know first hand: a friend who sold his used textbooks through WhatsApp groups and Instagram stories and had to keep reposting them because the posts kept getting buried.
-
 <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/identifying-problems-jhostin.png" width="480" />
 
 ***
