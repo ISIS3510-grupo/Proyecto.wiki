@@ -44,6 +44,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 ***
 ### 6. Group Summary 
 
+
 ***
 ### 7. Journey Maps
 * [Problem 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Journey-Map#problem-2)
