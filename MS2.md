@@ -20,7 +20,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 ***
 ### 2. Interviews Structure
 * Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-problem-1),  [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#structure-of-the-interview)
-* Problem 2: [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#structure-of-the-interview), [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#structure-of-the-interview)
+* Problem 2: [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#structure-of-the-interview), [Daniel-Interview 1](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#structure-of-the-interview), [Daniel-Interview 2] (https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#transcription-of-the-interview-2)
 * Problem 3: [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#structure-of-the-interview), [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#2-interview-structure)
 * Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-structure-problem-4), [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#structure-of-the-interviews)
 ***
