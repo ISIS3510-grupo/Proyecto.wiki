@@ -12,7 +12,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
  
 ## Dart Developers
 * Sofia Losada - 202221008
-* Jhostin Sanchez -
+* Jhostin Sanchez - 202214064
 * Emilio Zea -202221744
 
 
