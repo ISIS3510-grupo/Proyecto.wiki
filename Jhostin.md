@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/identifying-problems-jhostin.png" width="480" />
 
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/identifying-problems-jhostin-2.png" width="480" />
+
 ***
 # Assigned Problem
 
