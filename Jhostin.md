@@ -316,10 +316,6 @@ Then, on this wiki page: paste the full transcript under *Transcription of the i
 | Low fidelity prototype | Trust signals (Structure #2 Q5–Q6), campus logistics (Q9), and the reposting cost (Q2–Q4) |
 
 ***
-# Transcription of the interview 1:
-## Evidence of the interview:
-
-***
 # Transcription of the interview 2:
 ## Evidence of the interview:
 
@@ -372,8 +368,6 @@ Then, on this wiki page: paste the full transcript under *Transcription of the i
 
 ***
 # Summary of the interview:
-## Interview #1:
-
 ## Interview #2:
 
 I interviewed Marco. He is a last-semester Computer Science student at Universidad de los Andes. He was a good fit for this topic because he actually went through the whole process of selling second-hand material: he took a language track that required three different textbooks and bought all of them brand new, even though buying them new was never a requirement. When he finished the first of those courses he already wanted to get rid of that book, but he did not know how or where to sell it, so he just kept it at his house, and he repeated that until three books had accumulated at home.
@@ -408,8 +402,6 @@ The closing hypothetical was phrased as *"would something like that work for you
 
 ***
 # What-How-Why
-## Interview #1:
-
 ## Interview #2:
 
 | WHAT (observed action) | HOW (the way it is done) | WHY (inferred motivation / need) |
