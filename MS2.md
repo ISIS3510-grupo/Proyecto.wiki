@@ -38,8 +38,8 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 ***
 ### 5. How - What - Why Situations
 * Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-problem-1-1), [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#what-how-why)
-* Problem 2:[Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#what-how-why)
-* Problem 3:[Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#what-how-why), [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#what-how-why)
+* Problem 2: [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#what-how-why), [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#what-how-why)
+* Problem 3: [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#what-how-why), [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#what-how-why)
 * Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-problem-4-1)
 ***
 ### 6. Group Summary 
