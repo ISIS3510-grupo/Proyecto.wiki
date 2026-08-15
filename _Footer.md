@@ -13,7 +13,7 @@ Repository for Documentation of the Project. Select a Sprint to see the delivera
 ## Dart Developers
 * Sofia Losada - 202221008
 * Jhostin Sanchez -
-* Emilio Zea -
+* Emilio Zea -202221744
 
 
 ## Flutter Developers
