@@ -279,35 +279,6 @@ Rules applied to every question of both guides:
 **Trap to avoid, documented in our own material.** In the group's interview #2, the question *"maybe you think that it would be better to digitalize all kinds of books and support a big repository with all PDFs and everyone has access to it, no one has to pay?"* already contains the answer, and the interviewee simply followed along. Compare it with what the same person said spontaneously, that he owns three calculators sitting in a box and books stored at his father's place. The second one is data; the first one is a courtesy.
 
 ***
-# Logistics and recording checklist
-
-**Before**
-- [ ] Consent asked in the invitation message and again on the recording.
-- [ ] Guide open in a second window; camera on; notifications silenced.
-- [ ] Recording started **before** the greeting.
-
-**During**
-- [ ] Write down exact phrases, not paraphrases. Quotes are what survive into the report.
-- [ ] Mark the timestamp of anything that sounds like a real complaint.
-
-**After (same day)**
-- [ ] Export the recording and run it through TurboScribe (same tool as the rest of the group).
-- [ ] Take a screenshot of the call as evidence of the interview.
-- [ ] Write, while it is fresh: 5 literal quotes · 3 things that surprised you · 1 thing that contradicted our hypothesis.
-
-**File naming and storage**
-
-Upload to the university OneDrive, in a shared folder `ISIS3510 / MS2 / Problem4 /`, with sharing set to *anyone in the organisation with the link*:
-
-```
-MS2_P4_Interview2_<IntervieweeFirstName>_2026-08-DD.mp4     ← video/audio
-MS2_P4_Interview2_<IntervieweeFirstName>_2026-08-DD.docx    ← transcript
-MS2_P4_Interview2_<IntervieweeFirstName>_summary.docx       ← summary
-```
-
-Then, on this wiki page: paste the full transcript under *Transcription of the interview*, drag the screenshot into the GitHub editor so it uploads as an attachment (the same way it is done on Sofia's page), and add the OneDrive links next to it, the format already used in `MS2` for Emilio's interview.
-
-***
 # What each interview feeds in MS2
 
 | MS2 deliverable | Comes from |
