@@ -5,7 +5,7 @@
 </p>
 
 ***
-# Structure of the Interviews
+# Structure of the Interview
 
 ***
 # Assigned Problem
