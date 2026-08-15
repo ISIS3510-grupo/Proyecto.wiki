@@ -319,7 +319,15 @@ Then, on this wiki page: paste the full transcript under *Transcription of the i
 
 **Full recording of the interview (video call):** [Watch on OneDrive](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_sanchezm12_uniandes_edu_co/IQB_VXFI5wKZTbtEPR8eB11aAVErWlNjxHf1ALJXQWYEo4k?e=Qdk4md)
 
-*Note: the platform records one speaker at a time, so the video shows whoever is talking at each moment.*
+*Note: the platform records one speaker at a time, so the video shows whoever is talking at each moment. The name of the current speaker is visible on screen in both frames below.*
+
+**Interviewer (Jhostin Aleck Sanchez Mora):**
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/evidence-interviewer-jhostin.jpg" width="720" />
+
+**Interviewee (Marco Ramirez):**
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/evidence-interviewee-marco.jpg" width="720" />
 
 **Interviewee:** Marco, last-semester Computer Science student, Universidad de los Andes.
 **Profile:** Seller. Sold three second-hand textbooks from his language course through Instagram stories and WhatsApp groups.
