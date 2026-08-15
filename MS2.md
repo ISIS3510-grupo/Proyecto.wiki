@@ -51,7 +51,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 
 ***
 ### 8. Brainstorm
-* [Problem 2](url)
+* [Problem 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Brainstorm#brainstorm-for-problem-2)
 * [Problem 4](https://github.com/ISIS3510-grupo/Proyecto/wiki/Brainstorm)
 ***
 ### 9. Solution/Low fidelity prototipe
