@@ -26,7 +26,7 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 ***
 ### 3. Audio/Transcripts 
 * Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#transcription-of-the-interview-problem-1)
-* Problem 2: [Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/e_zea_uniandes_edu_co/IQB9Pfv1iLdOTIPyRFixWnn0AdBoSHjYSaVB6VFbdOjOh_c?e=JeclHy),
+* Problem 2: [Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/e_zea_uniandes_edu_co/IQB9Pfv1iLdOTIPyRFixWnn0AdBoSHjYSaVB6VFbdOjOh_c?e=JeclHy), [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#transcription-of-the-interview-1)
 * Problem 3: [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#evidence-of-the-interview), [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#evidence-of-the-interview)
 * Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#transcription-of-the-interview-problem-4 )
 ***
