@@ -56,7 +56,8 @@
 Problem 2: The students at Los Andes University who lose personal belongings on campus often need to physically visit the Lost and Found office without knowing whether their item has already been recovered. The current process also provides limited ways to report lost items, receive updates, and securely verify the identity of the person claiming an item. This creates unnecessary trips, uncertainty, and inefficient record keeping for both students and university staff.
 
 ***
-# Transcription of the interview 1:
+# Transcription of interviews:
+## Transcription of the interview 1:
 Transcripción de entrevista – Proceso de recuperación de objetos perdidos
 
 Daniel: Antes de empezar esta entrevista, ¿me da usted permiso para grabar esta reunión?
@@ -154,7 +155,7 @@ Daniel: Entiendo, entiendo. Muchas gracias por tu tiempo, Salomé. Es de mucha a
 
 Salomé: De nada, Daniel. Muchas gracias.
 
-# Transcription of the interview 2:
+## Transcription of the interview 2:
 Transcripción de entrevista – Proceso de recuperación de objetos perdidos
 
 Daniel: Entonces, antes de empezar, ¿me permites grabar esta entrevista?
