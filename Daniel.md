@@ -37,8 +37,8 @@
 | ¿Cómo fue el proceso para averiguar si tu objeto se encontraba en objetos perdidos? | Understand the steps that led the student to check if the lost item had been found. |
 | ¿Cuánto tiempo pasó aproximadamente desde que perdiste el objeto hasta que lograste recuperarlo? | Estimate the duration of the current recovery process. |
 | Una vez supiste que tu objeto estaba en objetos perdidos, ¿cómo fue el proceso para reclamarlo y cuánto tiempo te tomó? | Understand the process that the student follows once the item is at the Lost and Found office. |
-| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | Understand how staff members confirm the identity of the lost item's owner. |
-| ¿Recibiste algún tipo de aviso o notificación de que tu objeto había sido encontrado, o tuviste que buscarlo por tu cuenta? | Understand how students currently receive information about their lost items. |
+| ¿Qué información o comprobación te pidieron para demostrar que el objeto era tuyo? | How the staff members confirm the identity of the lost item's owner. |
+| ¿Recibiste algún tipo de aviso o notificación de que tu objeto había sido encontrado, o tuviste que buscarlo por tu cuenta? | How students currently receive information about their lost items. |
 | Durante el proceso, ¿hubo algún momento en el que no supieras dónde estaba tu objeto, a quién preguntar o qué debías hacer para recuperarlo? | Identify moments of uncertainty or lack of information during the process. |
 | ¿Cuál fue la parte más difícil, confusa o demorada de todo el proceso? | Identify a crucial problem that affects the recovery process. |
 | ¿Hubo algo del proceso que te pareciera fácil o que consideres que funcionó bien? | Identify positive aspects of the current process that should be preserved. |
