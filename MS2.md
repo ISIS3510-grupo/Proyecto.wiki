@@ -32,8 +32,8 @@ There is an inefficient cycle regarding the consumption of academic resources (b
 ***
 ### 4. Interview Summary
 * Problem 1: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-problem-1), [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#summary-of-the-interview)
-* Problem 2: [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#evidence-of-the-interview)
-* Problem 3:[Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#summary-of-the-interview), [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#summary-of-the-interview)
+* Problem 2: [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#evidence-of-the-interview), [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#summary-of-the-interview)
+* Problem 3: [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#summary-of-the-interview), [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#summary-of-the-interview)
 * Problem 4: [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#interview-problem-4)
 ***
 ### 5. How - What - Why Situations
