@@ -33,3 +33,9 @@ Problem 3: People often have difficulties finding plans or activities in a speci
 # What-How-Why
 [How, What and Why Situations P1](https://uniandes-my.sharepoint.com/:w:/g/personal/a_perezp_uniandes_edu_co/IQBbAiEFhS4WTKws06ifQKg8AZk6p1GRuV4z8_MHEsXXkKk)
 [How, What and Why Situations P3](https://uniandes-my.sharepoint.com/:w:/g/personal/a_perezp_uniandes_edu_co/IQCwOOmjRqU-S6AjmeLbKPaqATks95VTtGqvNN6595hBJBg)
+
+
+***
+
+# Emphaty Map
+<img width="1520" height="680" alt="Image" src="https://github.com/user-attachments/assets/aae1b9dd-9d5c-4bbb-9d12-d7249911630a" />
