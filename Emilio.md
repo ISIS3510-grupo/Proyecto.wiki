@@ -29,5 +29,6 @@ Problem 2: The students at Los Andes University who lose personal belongings on 
 [How, What and Why Situations](https://uniandes-my.sharepoint.com/:w:/r/personal/e_zea_uniandes_edu_co/Documents/What,How%20and%20Why.docx?d=w4100b0cbc052482d86cf4aec76664baf&csf=1&web=1&e=h653PG)
 
 # Empathy Maps
-<img width="702" height="834" alt="Empathy map Template_2026-08-19_16-58-06_page-0001" src="https://github.com/user-attachments/assets/cdafc797-af62-4b0a-ab12-ba41f94249c5" />
+
+<img width="652" height="852" alt="Empathy map Template_2026-08-19_19-59-21_page-0001" src="https://github.com/user-attachments/assets/eeb0384d-958c-4075-88d9-5cfc3aea77f9" />
 
