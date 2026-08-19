@@ -253,5 +253,5 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 ***
 
 ## Empathy Map 
-<img width="924" height="920" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/5ff9151b-4c27-4fe3-b815-12ae73786136" />
+<img width="924" height="920" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/88f49aaf-295c-4947-bb97-3256c2b1ef9b" />
 
