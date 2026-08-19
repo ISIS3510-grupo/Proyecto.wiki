@@ -248,3 +248,7 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 
 ## Interview Problem #4:
 <img width="838" height="997" alt="image" src="https://github.com/user-attachments/assets/d4761afe-0dae-4691-a35f-ab9cdcbce150" />
+
+##Empathy Map 
+<img width="924" height="920" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/5ff9151b-4c27-4fe3-b815-12ae73786136" />
+
