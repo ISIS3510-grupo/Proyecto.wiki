@@ -296,3 +296,4 @@ Alex also mentioned that the office schedule can sometimes be inconvenient. On o
 | **4** | “Y nada, ella me mostró una serie de Apple Pencil que había ahí y yo cogí el que más se parecía al mío. Lógicamente, tuve que dejar mi firma y mi código, y lo cogí porque se parecía al mío y pensé que era mío. Pero no sé si era el mío realmente.” | Alex tries to recover his Apple Pencil from the Lost and Found office. | He is shown several similar Apple Pencils and has to choose the one that looks most like his, without being completely sure that it actually belongs to him. | When several objects are identical or very similar and do not have a clear identification, it can be difficult to verify who the real owner is. |
 
 ## Empathy Maps
+<img src="https://github.com/user-attachments/assets/6d60f2b2-4232-46cc-9265-c666393d8bf3" width="800" />
