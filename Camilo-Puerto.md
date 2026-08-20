@@ -316,3 +316,8 @@ Samuel had an experience with a restaurant where they were supposed to make thei
 
 **Why:**  
 The information available before the visit can create expectations that are different from the real experience.
+
+***
+
+# Emphaty Map
+<img width="802" height="634" alt="Image" src="https://github.com/user-attachments/assets/b703d6a5-94dd-4d51-87e3-6a11139ad650" />
