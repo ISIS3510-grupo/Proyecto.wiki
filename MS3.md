@@ -3,7 +3,7 @@
 ## Solution Description
 ## Empathy Maps
 
-* [Camilo](<img width="802" height="634" alt="Image" src="https://github.com/user-attachments/assets/b703d6a5-94dd-4d51-87e3-6a11139ad650" />)
+* [Camilo]()
 * [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#emphaty-map)
 * [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#empathy-map)
 * [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#empathy-maps)
