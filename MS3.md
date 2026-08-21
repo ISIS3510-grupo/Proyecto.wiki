@@ -124,4 +124,4 @@ The system could use private characteristics provided by the user when reporting
 
 ## Personas
 * [Student who lost an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#persona)
-* [Student who found an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#persona)
+* [Student who found an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#student-who-found-an-item)
