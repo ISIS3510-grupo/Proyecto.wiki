@@ -36,7 +36,7 @@ Problem 2: The students at Los Andes University who lose personal belongings on 
 
 # Persona:
 ## Student who lost an item
-<img width="1000" height="950" alt="Persona1" src="https://github.com/user-attachments/assets/7d896efc-e394-4c40-b0ae-04962277be53" />4
+<<img width="1000" height="950" alt="Persona_2 drawio" src="https://github.com/user-attachments/assets/441558c7-3564-447a-af1c-097c6713b936" />
 
 ***
 ## Student who found an item
