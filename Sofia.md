@@ -286,7 +286,7 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 ***
  
 ## Transcription of the Interview 
-+ Hola María, ¿cómo estás? 
++Hola María, ¿cómo estás? 
 
 -Hola, buenos días. 
 
