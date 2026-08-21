@@ -277,11 +277,11 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 
 5.Conclusion 
 
-   -Short Summary of answers (3mn) 
+   - Short Summary of answers (3mn) 
 
-   -Confirm that the interview was authorized to be audio recorded (5s) 
+   - Confirm that the interview was authorized to be audio recorded (5s) 
 
-   -Thank you for you time! 
+   - Thank you for you time! 
 
 ***
  
