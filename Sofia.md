@@ -286,6 +286,138 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 ***
  
 ## Transcription of the Interview 
++ Hola María, ¿cómo estás? 
+
+- Hola, buenos días. 
+
++ Puedo grabar para hacerte una entrevista sobre objetos perdidos en la Universidad de Los Andes. 
+
+- Sí, claro.
+
++ Bueno, entonces te voy a comentar un poco de la problemática y la idea es que respondamos unas preguntas muy cortas para saber tu perspectiva. Identificamos como problemática que no hay un puente de comunicación, no sabemos cuál es el puente de comunicación en la universidad para objetos perdidos. Entonces muchas veces uno pierde un objeto como estudiante, no sabe qué hay detrás para ir a recuperar ese objeto a la oficina oficial de objetos perdidos y cuando uno llega a esa oficina, en la experiencia que hemos recopilado, te sacan una caja y es como cuál es el tuyo, después de responder unas preguntas sobre las características.
+Entonces queríamos saber, desde tu perspectiva, cómo es y nos puedes contar cuál es tu trabajo, qué rol desempeñas, más o menos en qué lugar de la universidad.
+ 
+- Bueno, mi cargo es de tipo asistencial en el sistema de bibliotecas y usualmente estudio en la biblioteca general del edificio M.L. 
++ Ok, entonces, ¿cuántos años llevas trabajando en la universidad? Dos años. Ok, y ¿cuántas veces por semana reportas un objeto perdido? Usualmente al menos una vez al día.
+
+- Al día, ok. Pero eso depende de varias cosas, porque la biblioteca está abierta desde las 7 de la mañana hasta las 9 de la noche. A veces o nos encontramos objetos o un estudiante o algún usuario de la biblioteca lo reporta.
+Entonces nosotros al menos intentamos identificar en qué zona de la biblioteca se perdió y tenemos como una especie de bitácora donde registramos los elementos perdidos. Esperamos un tiempo, puede ser a veces una hora, si llega alguna persona a preguntar por ese objeto perdido.
+Si en el momento no aparece o a veces se deja hasta ya el cierre de la biblioteca para hacer esa entrega al personal de seguridad. De igual forma en la bitácora nosotros registramos si aparece el usuario, colocamos los datos de la persona a la que se le entregó ese elemento o se especifica que se entregó al personal de seguridad.
+
++ Ok. ¿Y esta bitácora es digital? ¿Es un Excel? 
+
+-Sí, es un Excel que es la que todos en el sistema de biblioteca registramos, tanto en las salas, digamos como en la biblioteca general que está por salas, es decir cada piso es una sala, estamos en las satélites. En caso en que sí se acerca un usuario a preguntarnos, nosotros podemos responderle de pronto si en Humanidades se entregó cierto objeto que puede ser parecido al que tú perdiste y a quién se entregó, para que ella sepa si se encontró o no.
+
++Ok, y se entrega, o sea lo reportan a ti en el escritorio y esperan el tiempo que me dices que es una hora. Aproximadamente. Ah, porque también está la particularidad de que los estudiantes suelen dejar las cosas e irse por un café, a clase, a recoger algo.
+
+-Entonces cuando ocurren esos casos en los que si se demoran mucho tiempo en regresar por sus cosas, el personal de seguridad es quien los recoge, no nosotros. Entonces ustedes reportan, lleva aquí una maleta con un computador 5 horas, o cuánto tiempo más o menos. Más de media hora.
+Además porque también influye en las reservas de las salas. Entonces si ya lleva 15 minutos esos elementos y hay un usuario que necesita utilizar las salas que reservó, llamamos a seguridad para que recoja los elementos. 
+
++Ok, y ese procedimiento de comunicación es a cualquier persona de seguridad o hay como un departamento específico en seguridad que se encarga de recoger los elementos abandonados? 
+
+- Pues lo que hacemos es llamar a la central de seguridad, que la extensión es 3555.Nosotros hacemos el reporte y ya ellos se encargan de llevar a la fe o de mandar a una persona. 
+
++ Ok, no saben si es como de un departamento específico o es el que esté. 
+
+- Exacto, a veces si son maletas creo que es un supervisor. Pero ellos ya lo confirmarán, porque no sabemos cómo. 
+
++ Entonces acá llega alguien de seguridad y como que hola vengo a recoger la maleta que reportaron.
+
+- Sí, nosotros intentamos darle la mayor información que se pueda donde se perdieron o donde se encontraban esos elementos.Y ya. 
+
++ ¿Y con las cámaras de seguridad no hay como que lleguen a la biblioteca sin que ustedes lo reporten? Como nada más llegan, como vimos por la cámara de seguridad una maleta que lleva tres horas ahí. 
+
+- No, en el momento creo que no. Lo que ellos hacen de pronto es un seguimiento de hacer rondas y ellos a veces como que identifican que esta maleta lleva mucho rato ahí. 
+
++ ¿Pero ahí el procedimiento es no hablar con ustedes antes como ay vimos que hay una maleta no sé qué vamos a ver que si ya si tiene dueño si no o si te comentaron algo?
+
+- A veces nos comentan y decimos como ok esperemos tal vez esa persona justo cuando pasaron estaba en el baño o algo así. Pero como nosotros no tenemos acceso a las cámaras entonces no sabemos de cómo.
+
++ ¿Entonces no hay un procedimiento como tal estandarizado de ustedes para reportarlo? Sí. ¿Pero si lo identifican para reportarlo a ustedes? 
+
+- No. O lo desconectamos.
+
++ ¿Entonces reportan el objeto y ya es como no saben si el personal de seguridad lo tiene en algún lado y después va a la oficina o si directamente va a la oficina? 
+
+- No, no sabemos. 
+
++ Ok entonces si alguien llega a preguntar como ay yo dejé mi no sé computador hace 6 horas cargando no sé qué ya no está ¿dónde está? 
+
+- A nosotros les indicamos que pues es un centro igual personal de seguridad y que pues debe ir en todo caso a objetos encontrados. Ok.
+Si ya objetos encontrados dice que no ha llegado lo mejor es que se dirija a seguridad. Directamente. 
+
++ Entonces el canal es bueno lo pierden lo reportan ustedes dicen reportamos no hay manera de saber si a menos que el elemento esté marcado o no si es del estudiante realmente o no es como ah pues se perdió algo que igual a lo que tú estás reportando pero no sabemos si es el tuyo.
+
+- Exacto. Ok. A menos por ejemplo ocurre con un carnet. 
+
++ Ah bueno.
+
+- Si ya es distinto cuando dejan los carnets nosotros sí enviamos un correo como tienes hasta la medianoche hasta las 9 de la noche que hagamos cierre para reclamarlo si no pues se va a entregar al personal de seguridad. 
+
++ Ok. No me queda claro si cuando reportan cuando reportan a seguridad es entregan los elementos hasta el final del día o si es como van pasando o cada tanto tiempo. 
+
+- Sea de ambas formas.
+
+[Aqui hubo un corte de la entrevista, porque llegó alguien a preguntar algo]
+
++ Ok. Entonces es como oficialmente toca sí o sí al cierre de las bibliotecas a las 9 de la noche hacer ese reporte y ya mandarlo con seguridad.
+
+- Sí a veces es la verdad es muy raro que se quede algo en el día y al otro día o al menos a primera hora si se llega a quedar lo primero que hacemos es entregar eso.
+
++ Ok. Entonces si nadie lo reclama durante el día pero a mi punto es durante el día ¿ustedes lo tienen aquí en el escritorio? 
+
+- No siempre se puede dar pero digamos esos elementos que son tan importantes como una billetera, una maleta, un computador si procuramos que si no llega en un momento prudente pues sí es mejor entregarlo a seguridad. O a veces llamamos y pues si se demora y justo no ha llegado pero llega la persona a recorrer la computadora. 
+
++ Ok.Entonces el contacto es por radio, por correo, por extensión.
+
+- Por extensión. 
+
++ Ok. Y si lo que me mencionas del tiempo de llegada ¿no hay un tiempo como estandarizado? Como usualmente son 15 o te dicen como en el protocolo en máximo 15 minutos una persona, máximo una hora una persona de seguridad va a llegar a recorrer el objeto.
+
+- Pues es que a veces no se demora pero pues creo que también depende mucho de cómo ellos cubren sus turnos, de qué tasa tenga la persona que pueda. 
+
++ Y te dicen un estimado de tiempo o es como ok ya mandamos a alguien. 
+
+- Sí, ya mandamos a alguien por lo general.
+
++ Ok. Pero esas cosas que son, esos elementos que si son de mucho valor pues sí. Tienen más prioridad.
+
+- Sí. 
++ ¿Esa prioridad es arbitraria o es como que en la planilla está una casilla que dice prioridad alta billetera o media lápiz? 
+
+- Pues todo lo reportamos. 
+
++ ¿Igual?
+
+- Sí.
+
++ Ok. 
+
+- Sí, sí, sí, todo lo reportamos. A excepción de elementos personales como pasa en el centro deportivo que si tú pierdes no sé, una camiseta. Pues eso queda. Ah, eso queda ahí.
+
++ Es verdad, hay una cosa, hay como ni siquiera, o sea es como una pared donde está cosas perdidas de la pared. 
+
+- Sí. De allá solamente. A veces también dejan cosas abandonadas como tipo cosméticos y demás. Eso pues creo que personal de seguridad o al menos sujetos en control no lo reciben.
+
++ Ah, ok. Ok. Bueno, entonces como para resumir todo lo que hablamos hay un procedimiento en donde ustedes identifican un objeto perdido en cualquiera de las bibliotecas.
+Y el procedimiento es lo identifican, reportan vía teléfono, pues extensión y cuando se comunican quedan en mandar a alguien, más no especifican tal persona o de tal como subgrupo de seguridad o en tanto tiempo. Entonces en esa ventana de tiempo el estudiante puede volver a la biblioteca a preguntar si está ese objeto y ese objeto estaría aún en la biblioteca. 
+A veces se puede, a veces no. Y hay una planilla en donde registran todos los objetos perdidos que durante el día no se como reclamaron, que se encontraron más no se reclamaron.
+
+- Sí, o si no se reclame se especifica a quién se encontró o a quién se reentregó. 
+
++ Ok. Tal persona lo reportó y tal persona lo recogió en la planilla. Ok. Esa planilla es un Excel Y está compartido en todas las bibliotecas.
+
+- Ok. 
+
++ Sí, no, eso sería todo. Muchas gracias.
+¿Autorizas tu audio para esta entrevista? Para que sea utilizado en este proyecto que te comento de la universidad. 
+
+- ¿Como fines de investigación? 
+
++ Sí, como fines de investigación. Muchas gracias.
+Muchas gracias. Gracias.
+ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
+
 ## Summary of the Interview 
 
 ## Journey Map
