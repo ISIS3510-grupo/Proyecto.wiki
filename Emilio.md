@@ -32,3 +32,7 @@ Problem 2: The students at Los Andes University who lose personal belongings on 
 
 <img width="652" height="852" alt="Empathy map Template_2026-08-19_19-59-21_page-0001" src="https://github.com/user-attachments/assets/eeb0384d-958c-4075-88d9-5cfc3aea77f9" />
 
+#Persona:
+
+<img width="1329" height="1237" alt="Persona1" src="https://github.com/user-attachments/assets/7d896efc-e394-4c40-b0ae-04962277be53" />
+
