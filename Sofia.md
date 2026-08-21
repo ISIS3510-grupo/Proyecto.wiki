@@ -251,6 +251,44 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 
 
 ***
+## Final Problem
+## Interview Structure
+1. Introduction: 
+     - Context of the analyzed situation at the University (5mn) 
+     - Goal: Why we are interested in the interviewer's experience/perspective (2mn) 
+
+2. Profile of the interviewee 
+     - Role/Job (7s) 
+     - Time of experience (10s) 
+
+3. Guide questions: (3-4mn/question) 
+
+    1. ¿Cuántas veces por semana en promedio reportan objetos perdidos en la biblioteca? 
+    Purpose: Knowing how frequently this happens since the library is a place frequently visited by students. 
+
+    2. ¿Hay algún procedimiento estándar para reportar los objetos perdidos?  
+    Purpose: Knowing how they communicate (email, phone call, WhatsApp), if there is a specific security division for lost items and how they register the items, to understand the procedure. 
+
+    3. ¿Después de cuánto tiempo se considera perdido un objeto? 
+    Purpose: Knowing if there is a time window for students to get back a lost item before it goes to the office. 
+
+    4. ¿Que hacen cuando una persona vuelve a la biblioteca a buscar algo, lo redirigen a algún lado?  
+    Purpose: Knowing if there is are connected with the process after they give the item to security 
+
+5.Conclusion 
+
+   -Short Summary of answers (3mn) 
+
+   -Confirm that the interview was authorized to be audio recorded (5s) 
+
+   -Thank you for you time! 
+
+***
+ 
+## Transcription of the Interview 
+## Summary of the Interview 
+
+## Journey Map
 
 ## Empathy Map 
 <img width="924" height="920" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/88f49aaf-295c-4947-bb97-3256c2b1ef9b" />
