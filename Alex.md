@@ -38,4 +38,4 @@ Problem 3: People often have difficulties finding plans or activities in a speci
 ***
 
 # Emphaty Map
-<img width="1520" height="680" alt="Image" src="https://github.com/user-attachments/assets/aae1b9dd-9d5c-4bbb-9d12-d7249911630a" />
+<img width="1520" height="680" alt="Image" src="https://github.com/user-attachments/assets/eb10c9d4-7466-4af2-a1c5-90fa6e2e0683" />
