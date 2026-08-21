@@ -27,6 +27,34 @@ The solutions were derived from the situations and opportunities identified in o
 | Similar objects can make it difficult to identify the real owner. | Use private information to verify ownership. | **Private Verification Questions** |
 | Some objects have unique identification numbers. | Use existing identifiers to confirm ownership. | **Serial Number Verification** |
 
+## 4. Smart Features
+
+Some of the proposed solutions can include smart features to improve the efficiency of the process.
+
+### Automatic Matching
+
+The system could compare lost and found reports based on characteristics such as location, date, object type, and description.
+
+### Match Notifications
+
+When the system identifies a possible match, it could automatically notify the student who reported the item as lost.
+
+### Image Recognition
+
+A future version could allow students to upload a photo of the lost item and use image recognition to identify visually similar found items.
+
+### Smart Ownership Verification
+
+The system could use private characteristics provided by the user when reporting the item to help determine whether a claim is legitimate.
+
+## 5. Evidence
+
+1. **Problem / Current Alternative** — This shows the main problems identified in the current Lost and Found process and the alternatives students currently use. [View the evidence](https://github.com/ISIS3510-grupo/Proyecto/wiki/Brainstorm#brainstorm-for-problem-2)
+
+2. **Journey Map** — This shows the main stages, feelings, needs, and opportunities for improvement during the Lost and Found process. [View the evidence](https://github.com/ISIS3510-grupo/Proyecto/wiki/Journey-Map#problem-2)
+
+3. **Brainstorming and Classification** — This shows the new solution ideas generated during MS3 and their classification according to the brainstorming process.
+
 ## Problem description and decision
 ## Solution Description
 ## Empathy Maps
