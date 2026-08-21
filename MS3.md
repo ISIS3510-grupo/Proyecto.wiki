@@ -107,6 +107,8 @@ The system could use private characteristics provided by the user when reporting
 
 3. **Brainstorming and Classification** — This shows the new solution ideas generated during MS3 and their classification according to the brainstorming process.
 
+<img width="828" height="469" alt="Image" src="https://github.com/user-attachments/assets/7e2fff9e-d487-4fac-8143-1ff4d99a4ccb" />
+
 ## Problem description and decision
 ## Solution Description
 ## Empathy Maps
