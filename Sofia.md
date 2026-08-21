@@ -416,8 +416,10 @@ A veces se puede, a veces no. Y hay una planilla en donde registran todos los ob
 -¿Como fines de investigación? 
 
 +Sí, como fines de investigación. Muchas gracias.
-Muchas gracias. Gracias.
- Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
+
+-Muchas gracias. Gracias.
+
+Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [Go Unlimited](https://turboscribe.ai/subscribed?ref=docx_export_upsell) to remove this message.
 
 ## Summary of the Interview 
 
