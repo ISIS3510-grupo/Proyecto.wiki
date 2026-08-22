@@ -130,6 +130,7 @@ secure way to verify ownership.
 * [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#empathy-map)
 * [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#empathy-map)
 * [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#maria---library-assistant)
+* [Prospect User](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#prospect-user) This empathy Map was made by the whole team
 
 
 
