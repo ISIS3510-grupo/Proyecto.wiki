@@ -29,55 +29,7 @@ The solutions were derived from the situations and opportunities identified in o
 
 ## 3. Generated Solutions
 
-During the brainstorming process, we generated the following ideas and organized them into four categories according to their feasibility and potential impact.
-
-### 3.1 Rational
-
-#### Digital Lost Item Report
-
-Students can report a lost item without going to the Lost and Found office. They can provide information such as the type of item, location, date, and main characteristics.
-
-#### Found Items Catalog
-
-Students can check a catalog of found items before visiting the Lost and Found office.
-
-#### Item Status Tracking
-
-Students can check the status of their report, such as reported, found, or ready to pick up.
-
-### 3.2 Darling
-
-#### QR Reporting Points
-
-QR codes placed in different university buildings allow students to quickly access the lost-item reporting form from the location where the item was lost.
-
-#### Campus Lost-Item Map
-
-Students can visualize where an item was reported lost or where a found item was registered on campus.
-
-#### Match Notifications
-
-Students receive a notification when a newly registered found item has characteristics similar to an item they previously reported as lost.
-
-### 3.3 Long Shot
-
-#### Automatic Matching
-
-The system can compare lost-item reports with found-item records using information such as location, date, object type, and description.
-
-#### Serial Number Verification
-
-When available, the serial number of an item can be used as an additional way to verify ownership.
-
-### 3.4 Likely to Delight
-
-#### “I Saw This Item”
-
-Students can report that they saw an item that was previously reported as lost, providing additional information that could help locate it.
-
-#### Private Verification Questions
-
-The system can use private characteristics of the item to verify that the person claiming it is the real owner.
+<img width="1050" height="850" alt="Generated_Solutions drawio" src="https://github.com/user-attachments/assets/7bf554de-35bc-46f9-8298-53f2c90fb9d7" />
 
 ## 4. Smart Features
 
