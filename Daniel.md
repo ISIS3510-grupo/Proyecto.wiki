@@ -300,4 +300,5 @@ Alex also mentioned that the office schedule can sometimes be inconvenient. On o
 <img src="https://github.com/user-attachments/assets/6d60f2b2-4232-46cc-9265-c666393d8bf3" width="800" />
 
 ### Prospect User
-<img width="1600" height="1200" alt="WhatsApp Image 2026-08-21 at 11 37 38 PM" src="https://github.com/user-attachments/assets/55feb748-b8be-42ef-a787-1fc4b5c9522d" width="800" />
+<img src="https://github.com/user-attachments/assets/55feb748-b8be-42ef-a787-1fc4b5c9522d" width="800" />
+
