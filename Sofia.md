@@ -440,4 +440,5 @@ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [G
 
 
 ## Persona
-<img width="1504" height="1257" alt="Diagrama en blanco(2)" src="https://github.com/user-attachments/assets/ed0c1da8-c8e3-432f-8136-2926fe11ca41" />
+
+<img width="1394" height="1309" alt="Diagrama en blanco(3)" src="https://github.com/user-attachments/assets/c138d23a-0747-43f8-9c4e-b6ce4fcb5875" />
