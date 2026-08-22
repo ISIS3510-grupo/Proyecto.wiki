@@ -16,15 +16,18 @@
 <img width="1878" height="49" alt="image" src="https://github.com/user-attachments/assets/195ec8a6-338e-448f-96a5-6db8db85a4cf" />
 
 ## Kotlin Developers Team:
-* Alex Pérez - 
+* Alex Pérez - 202123321
 * Daniel Rivera -
-* Camilo - 
+* Camilo Puerto - 202211362
 
 ## Selected App 
-* App Name:
-* Description:
-* Evidence of criteria accomplishment:
-# Deliverable: 
+* App Name: My Notes
+* Description: MyNotes is an open-source Android note-taking application that allows users to create, edit, organize, and delete notes. It supports features such as adding images and URLs to notes and customizing note colors. The application is developed in Kotlin and uses Android technologies such as Room, ViewModel, LiveData, and the MVVM architecture.
+* ### Evidence of criteria accomplishment: 
+<img width="341" height="102" alt="Image" src="https://github.com/user-attachments/assets/b7f6032f-f223-4fd7-9f8f-eddcb88a8634" />
+<img width="385" height="44" alt="Image" src="https://github.com/user-attachments/assets/db8758ee-5623-4070-bd57-ac4cc95d90f5" />
 
+# Deliverable 
+<img width="1273" height="21" alt="Image" src="https://github.com/user-attachments/assets/1dffdbc8-9184-4fb3-b047-5092b2124832" />
 
 
