@@ -242,3 +242,11 @@ The closing hypothetical ("would something like that work for you?") produced ag
 | Raises the risk of a listing surviving its own sale | Analytically, when invited to ask his own question | He anticipates that trust in a marketplace depends on its listings being true, not merely on its users being verified |
 
 </details>
+
+***
+
+## Empathy Map
+
+Based on Daniel's interview with Mariana Salomé Hernández (see [Daniel's page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#interview-mariana-salom%C3%A9-hern%C3%A1ndez)).
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/EmpathyMap-Salome-Jhostin.png" width="800" />
