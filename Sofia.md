@@ -435,4 +435,9 @@ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [G
 # Maria - Library Assistant
 <img width="854" height="888" alt="image" src="https://github.com/user-attachments/assets/aa0c5b88-8841-46a3-9986-a9c815cdb57e" />
 
+***
 
+
+
+## Persona
+<img width="1504" height="1257" alt="Diagrama en blanco(2)" src="https://github.com/user-attachments/assets/ed0c1da8-c8e3-432f-8136-2926fe11ca41" />
