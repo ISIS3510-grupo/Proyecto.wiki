@@ -138,3 +138,4 @@ secure way to verify ownership.
 ## Personas
 * [Student who lost an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#persona)
 * [Student who found an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#student-who-found-an-item)
+* [Staff-Library Assistant that finds an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#persona)
