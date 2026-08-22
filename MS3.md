@@ -129,6 +129,7 @@ secure way to verify ownership.
 * [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#empathy-maps)
 * [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#empathy-map)
 * [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#empathy-map)
+* [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#maria---library-assistant)
 
 
 
