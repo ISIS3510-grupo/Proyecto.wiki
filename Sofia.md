@@ -428,4 +428,6 @@ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [G
 
 ## Empathy Map 
 <img width="924" height="920" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/88f49aaf-295c-4947-bb97-3256c2b1ef9b" />
+<img width="854" height="888" alt="image" src="https://github.com/user-attachments/assets/aa0c5b88-8841-46a3-9986-a9c815cdb57e" />
+
 
