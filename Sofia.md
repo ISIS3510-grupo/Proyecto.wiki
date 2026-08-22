@@ -427,9 +427,9 @@ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [G
 <img width="1920" height="1080" alt="Blue Purple and Green Modern User Journey Whiteboard" src="https://github.com/user-attachments/assets/7ba10697-8f8c-4c08-bcea-47abfc62a1aa" />
 
 ## Empathy Map 
-# Alex - Student
+# ## Alex - Student
 <img width="924" height="920" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/88f49aaf-295c-4947-bb97-3256c2b1ef9b" />
-# Maria - Library Assistant
+# ## Maria - Library Assistant
 <img width="854" height="888" alt="image" src="https://github.com/user-attachments/assets/aa0c5b88-8841-46a3-9986-a9c815cdb57e" />
 
 
