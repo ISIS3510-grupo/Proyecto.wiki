@@ -423,6 +423,8 @@ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [G
 
 ## Summary of the Interview 
 
+https://github.com/user-attachments/assets/9b732faf-2b40-4aaa-8944-519605aa1e7f
+
 ## Journey Map
 <img width="1920" height="1080" alt="Blue Purple and Green Modern User Journey Whiteboard" src="https://github.com/user-attachments/assets/7ba10697-8f8c-4c08-bcea-47abfc62a1aa" />
 
