@@ -21,13 +21,13 @@
 * Camilo Puerto - 202211362
 
 ## Selected App 
-* App Name: My Notes
-* Description: MyNotes is an open-source Android note-taking application that allows users to create, edit, organize, and delete notes. It supports features such as adding images and URLs to notes and customizing note colors. The application is developed in Kotlin and uses Android technologies such as Room, ViewModel, LiveData, and the MVVM architecture.
+* App Name: Fossify Notes
+* Description: Fossify Notes is an open-source Android note-taking application designed to help users quickly create, edit, and organize notes. It supports features such as text notes, checklists, automatic saving, customizable note colors, and home-screen widgets. The application is developed in Kotlin and focuses on providing a simple, lightweight, and privacy-friendly note-taking experience.
 * ### Evidence of criteria accomplishment: 
-<img width="341" height="102" alt="Image" src="https://github.com/user-attachments/assets/b7f6032f-f223-4fd7-9f8f-eddcb88a8634" />
-<img width="385" height="44" alt="Image" src="https://github.com/user-attachments/assets/db8758ee-5623-4070-bd57-ac4cc95d90f5" />
+<img width="309" height="71" alt="Image" src="https://github.com/user-attachments/assets/c7b3511e-c894-4d23-a8d2-ef6019938e70" />
+<img width="493" height="43" alt="Image" src="https://github.com/user-attachments/assets/93ad0474-9578-462c-b957-3d2655bca28e" />
 
 # Deliverable 
-<img width="1273" height="21" alt="Image" src="https://github.com/user-attachments/assets/1dffdbc8-9184-4fb3-b047-5092b2124832" />
+<img width="1243" height="26" alt="Image" src="https://github.com/user-attachments/assets/23a7d745-0f6a-4b06-9e7c-e096e389fff1" />
 
 
