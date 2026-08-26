@@ -13,8 +13,7 @@ Our solution is a mobile app that allows students to report, search, and track l
 ## 3. PAS x 12
 
 ## 4. Context Canvas
-<img width="2398" height="1269" alt="ContectCanvaMS4G43 drawio" src="https://github.com/user-attachments/assets/8ce31cf1-1936-47b6-a452-d059bffee1a1" />
-
+[text](<img width="2159" height="1143" alt="ContectCanvaMS4G43" src="https://github.com/user-attachments/assets/8692bf2f-733d-475a-9e59-da1420731e51" />)
 
 ## 5. 10 Business Questions
 
