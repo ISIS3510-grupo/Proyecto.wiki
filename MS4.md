@@ -11,9 +11,10 @@ Our solution is a mobile app that allows students to report, search, and track l
 ## 2. Analytics Persona
 
 ## 3. PAS x 12
+<img width="2398" height="1269" alt="ContectCanvaMS4G43 drawio" src="https://github.com/user-attachments/assets/3f45b9fb-6b87-4750-9ff3-8350a918526e" />
+
 
 ## 4. Context Canvas
-![alt](<img width="2159" height="1143" alt="ContectCanvaMS4G43" src="https://github.com/user-attachments/assets/8692bf2f-733d-475a-9e59-da1420731e51" />)
 
 ## 5. 10 Business Questions
 
