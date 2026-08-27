@@ -17,7 +17,7 @@
 
 ## Kotlin Developers Team:
 * Alex Pérez - 202123321
-* Daniel Rivera -
+* Daniel Rivera - 202123493
 * Camilo Puerto - 202211362
 
 ## Selected App 
