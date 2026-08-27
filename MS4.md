@@ -37,7 +37,7 @@ Our solution is a mobile app that allows students to report, search, and track l
 
 - What types of unclaimed items at the end of the semester could be reused or recycled?
 
-### Type * — Types 2 and 3
+### Type * (Types 2 and 3)
 
 - What information provided by the student generates the most accurate matches and should be prioritized in the report?
 
