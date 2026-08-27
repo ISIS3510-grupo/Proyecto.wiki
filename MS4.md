@@ -15,7 +15,30 @@ Our solution is a mobile app that allows students to report, search, and track l
 ## 4. Context Canvas
 <img src="https://github.com/user-attachments/assets/3f45b9fb-6b87-4750-9ff3-8350a918526e" width="950" />
 
-
 ## 5. 10 Business Questions
+### Type 1
+
+- What is the average response time of the app when searching for possible matches between lost and found item reports?
+
+### Type 2
+
+- How many possible matches are found for a student's lost-item report?
+- What is the current status of a student's lost-item report?
+- Based on previous reports, what is the estimated recovery probability for an item with the reported characteristics?
+- How much time has passed since the student's lost-item report was submitted?
+
+### Type 3
+
+- Which app features are used most frequently by students?
+- What percentage of students review a possible match after receiving a notification?
+- How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not?
+
+### Type 4
+
+- What types of unclaimed items at the end of the semester could be reused or recycled?
+
+### Type * — Types 2 and 3
+
+- What information provided by the student generates the most accurate matches and should be prioritized in the report?
 
 ## 6. VD Map
