@@ -115,9 +115,9 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 ### Type 2
 
 - How many possible matches are found for a student's lost-item report?
-- What is the current status of a student's lost-item report?
+- At which stage of the process (reported, found, ready to pick up, claimed) do reports get stuck the most?
 - Based on previous reports, what is the estimated recovery probability for an item with the reported characteristics?
-- How much time has passed since the student's lost-item report was submitted?
+- How long does a report take on average to move from "reported" to "found", and how does this vary by item category?
 
 ### Type 3
 
