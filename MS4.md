@@ -10,7 +10,7 @@ Our solution is a mobile app that allows students to report, search, and track l
 
 ## 2. Analytics Persona
 
-<img width="607" height="653" alt="Image" src="https://github.com/user-attachments/assets/b021986f-19ae-4600-a4cc-450b5e7d50c0" />
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/MS4-AnalyticsPersona.png" width="760" />
 
 ## 3. PAS x 12
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -134,3 +134,9 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 - What information provided by the student generates the most accurate matches and should be prioritized in the report?
 
 ## 6. VD Map
+
+The map is read from each data source outwards: **data source → aggregated information → visualization → business question**. Cloud colors follow the question types defined in Section 5.
+
+All three data sources are obtainable through the proposed solution. Two aggregations combine information from more than one source: the notification-review rate (App Usage & Notifications DB + Matching Engine Logs) and both the recovery-probability and field-completeness analyses (Reports DB + Matching Engine Logs).
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/MS4-VDMap.png" width="1000" />
