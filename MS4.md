@@ -10,6 +10,8 @@ Our solution is a mobile app that allows students to report, search, and track l
 
 ## 2. Analytics Persona
 
+<img width="607" height="653" alt="Image" src="https://github.com/user-attachments/assets/b021986f-19ae-4600-a4cc-450b5e7d50c0" />
+
 ## 3. PAS x 12
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
