@@ -10,30 +10,6 @@
 
 ## 2. PAS x 12
 
-### PAS 1
-
-### PAS 2
-
-### PAS 3
-
-### PAS 4
-
-### PAS 5
-
-### PAS 6
-
-### PAS 7
-
-### PAS 8
-
-### PAS 9
-
-### PAS 10
-
-### PAS 11
-
-### PAS 12
-
 ## 3. Context Canvas
 
 ## 4. Personas
@@ -72,52 +48,4 @@
 
 ## 8. Functional Scenarios
 
-### Functional Scenario 1
-
-### Functional Scenario 2
-
-### Functional Scenario 3
-
-### Functional Scenario 4
-
-### Functional Scenario 5
-
-### Functional Scenario 6
-
-### Functional Scenario 7
-
-### Functional Scenario 8
-
-### Functional Scenario 9
-
-### Functional Scenario 10
-
-### Functional Scenario 11
-
-### Functional Scenario 12
-
 ## 9. Quality Scenarios
-
-### Quality Scenario 1
-
-### Quality Scenario 2
-
-### Quality Scenario 3
-
-### Quality Scenario 4
-
-### Quality Scenario 5
-
-### Quality Scenario 6
-
-### Quality Scenario 7
-
-### Quality Scenario 8
-
-### Quality Scenario 9
-
-### Quality Scenario 10
-
-### Quality Scenario 11
-
-### Quality Scenario 12
