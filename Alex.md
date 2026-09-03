@@ -270,4 +270,4 @@ Overall, the interview showed that the main problem is the difficulty of finding
 ***
 
 # Emphaty Map
-<img width="1520" height="680" alt="Image" src="https://github.com/user-attachments/assets/eb10c9d4-7466-4af2-a1c5-90fa6e2e0683" />
+<img width="624" height="920" alt="Image" src="https://github.com/user-attachments/assets/ff943fb8-bf30-407a-a976-86214d3e53fd" />
