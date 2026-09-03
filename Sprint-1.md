@@ -2,7 +2,42 @@
 
 ### Problem Description
 
+The students at Los Andes University who lose personal belongings on campus often
+need to physically visit the Lost and Found office without knowing whether their
+item has already been recovered. The process also offers limited ways to report
+items, receive updates, and verify ownership securely. This creates unnecessary
+trips, uncertainty, and inefficient record keeping.
+
+This problem was confirmed as our final one for the semester based on the
+interviews and Journey Map (see [Journey Map](https://github.com/ISIS3510-grupo/Proyecto/wiki/Journey-Map#problem-2)),
+which showed repeated visits to the office, no status visibility, and no reliable
+way to verify ownership.
+
 ### Solution Description
+
+Our solution is a mobile app that lets students report, search, and track lost
+and found items on campus, without needing to visit the Lost and Found office
+for every step.
+
+The app will let a student:
+1. Report a lost item digitally with its type, location, date, and distinguishing
+   details, avoiding an initial in-person visit.
+2. Browse a catalog of found items registered by the office or by other students,
+   to check remotely if their item has turned up.
+3. Track the status of their report (reported, found, ready to pick up) instead
+   of visiting repeatedly.
+4. Receive a notification when a found item matches something they reported
+   lost, closing the loop automatically.
+
+To make the process more efficient, the app will include smart features such as
+automatic matching of lost and found reports (by location, date, object type,
+and description) and, in a later iteration, image recognition to compare
+photos. Ownership will be verified through private questions provided by the
+student who reports the item, adding security beyond a simple description match.
+
+This solution responds directly to the pain points found in our interviews and
+Journey Map: unnecessary trips, uncertainty about an item's status, and no
+secure way to verify ownership.
 
 ### Revenue Model
 
@@ -10,39 +45,149 @@
 
 ## 2. PAS x 12
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/emili/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/emili/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl64
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl65
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Persona | Problem | Alternative | Solution
+-- | -- | -- | --
+Nicolas Martinez – Student who lost an item | He   does not know if his lost item has already arrived at the Lost Items Office,   so he may waste time going several times. | He   goes physically to the office and asks if the item has arrived. If it is not   there, he returns another day. | Allow   students to check the status of their report and receive a notification when   a possible match is found.
+Nicolas Martinez – Student who lost an item | He   has no easy way to report a lost item immediately after noticing that it is   missing. | He   asks friends, retraces his steps, and later explains what happened when he   visits the Lost Items Office. | Allow   students to create a digital lost-item report with the item type,   description, location, date, and time.
+Nicolas Martinez – Student who lost an item | He   cannot easily know if one of the objects already found by the University   could be his. | He   visits the office and describes the object so an employee can manually search   for a similar item. | Provide   a catalog of found items with general information so he can check possible   matches before going to the office.
+Nicolas Martinez – Student who lost an item | Similar   items can make it difficult to prove that a specific object really belongs to   him. | He   answers questions about the color, brand, model, or location where the object   was lost. | Use   private characteristics and verification questions to help confirm ownership   before the item is returned.
+Santiago Ramirez – Student who finds an item | He   may find an item but not know what he should do with it or who should receive   it. | He   asks another student or employee, takes it to security, or leaves it with a   nearby university service. | Provide   a clear found-item reporting process with instructions about what to do and   where the item should be delivered.
+Santiago Ramirez – Student who finds an item | Taking   a found object to the correct office may require a detour and interfere with   his classes or other activities. | He   keeps the object until he has time to deliver it or gives it to the first   university employee he finds. | Show   authorized or convenient drop-off locations where he can safely deliver the   found item.
+Santiago Ramirez – Student who finds an item | He   may forget useful details about where and when the object was found. | He   explains what he remembers when he eventually gives the object to someone. | Allow   him to immediately register the location, approximate time, description, and   optional photo from his phone.
+Santiago Ramirez – Student who finds an item | After   delivering an object, he may not know if it was correctly registered in the   Lost Items system. | He   simply leaves the object with an employee and assumes that the rest of the   process will be completed. | Provide   a confirmation that the found item was successfully registered and received   by the corresponding service.
+Maria Gonzalez – Library Assistant | Found   items may arrive with incomplete information, making them more difficult to   identify later. | She   records whatever information the person provides using the current manual   process. | Use   a standardized digital form with required fields such as category, location,   date, time, and description.
+Maria Gonzalez – Library Assistant | Searching   for a specific object among many stored items can take time, especially when   several objects look similar. | She   manually checks stored items and existing records based on the description   given by the student. | Provide   a searchable inventory with filters such as item category, date, location,   and characteristics.
+Maria Gonzalez – Library Assistant | It   can be difficult to determine whether the person asking for an item is really   its owner. | She   asks the student to describe the object and manually compares the answers   with the available information. | Show   private verification information so she can compare it with the student's   answers before returning the item.
+Maria Gonzalez – Library Assistant | There   may be little traceability about what happens to an item after it is   received, transferred, or claimed. | She   depends on manual records or communication with other employees to know what   happened to the item. | Keep   a digital history showing when the item was registered, transferred, matched,   claimed, and who received it.
+
+
+
+</body>
+
+</html>
+
 ## 3. Context Canvas
+
+<img src="https://github.com/user-attachments/assets/3f45b9fb-6b87-4750-9ff3-8350a918526e" width="950" />
 
 ## 4. Personas
 
-### 4.1 Prospective Persona 1
+### 4.1 Prospective Personas 1
 
-### 4.2 Prospective Persona 2
+* [Student who lost an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#persona)
+* [Student who found an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#student-who-found-an-item)
+* [Staff-Library Assistant that finds an item](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#persona)
 
-### 4.3 Prospective Persona 3
+### 4.2 Analytics Persona
 
-### 4.4 Analytics Persona
+* [Lost and Found Item Coordinator](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS4#2-analytics-persona)
 
 ## 5. Empathy Maps
 
-### 5.1 Empathy Map 1
-
-### 5.2 Empathy Map 2
-
-### 5.3 Empathy Map 3
-
-### 5.4 Empathy Map 4
+* [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#emphaty-map)
+* [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#emphaty-map)
+* [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#empathy-map)
+* [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#empathy-maps)
+* [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#empathy-map)
+* [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#empathy-map)
+* [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#maria---library-assistant)
+* [Prospect User](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#prospect-user) This empathy Map was made by the whole team
 
 ## 6. Business Questions
 
 ### Type 1
 
+- What is the average response time of the app when searching for possible matches between lost and found item reports?
+
 ### Type 2
+
+- How many possible matches are found for a student's lost-item report?
+- At which stage of the process (reported, found, ready to pick up, claimed) do reports get stuck the most?
+- Based on previous reports, what is the estimated recovery probability for an item with the reported characteristics?
+- How long does a report take on average to move from "reported" to "found", and how does this vary by item category?
 
 ### Type 3
 
+- Which app features are used most frequently by students?
+- What percentage of students review a possible match after receiving a notification?
+- How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not?
+
 ### Type 4
 
-### Type 5
+- What types of unclaimed items at the end of the semester could be reused or recycled?
+
+### Type * (Types 2 and 3)
+
+- What information provided by the student generates the most accurate matches and should be prioritized in the report?
 
 ## 7. VD Map
 
