@@ -222,36 +222,45 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 
 ## 8. Functional Scenarios
 
-**Functional Scenario 1 — Report and Track a Lost Item**
+### Scenario 1: Report and Track a Lost Item
 
-**Persona:** Nicolas Martinez — University Student Who Lost an Item (**Prospective Persona**)
+| Field | Details |
+|---|---|
+| Scenario name | Report and Track a Lost Item |
+| Persona | Nicolas Martinez — Prospective Persona |
+| App status and context | Nicolas has just finished a class at Los Andes University and realizes that his black calculator is missing. There is no lost-item report for it in the system. |
+| Changes in the context | Given that Nicolas has lost his calculator, he wants to report it by entering its type, location, date, and distinguishing details, so that he can track its recovery without repeatedly visiting the Lost and Found office. |
+| System reaction | The app registers the lost-item report, assigns it a "Reported" status, and makes it available for matching with found-item reports. Nicolas can view the report and its status in the app. |
 
-Given that Nicolas realizes that he has lost his black calculator on campus after attending a class, he wants to report the lost item through the app by entering its type, location, date, and distinguishing details, and later browse found items and track its status, so that he can search for his calculator remotely, avoid unnecessary visits to the Lost and Found office, and know when it has been found and is ready to pick up.
+### Scenario 2: Report a Found Item and Help Match It
 
----
+| Field | Details |
+|---|---|
+| Scenario name | Report a Found Item and Help Match It |
+| Persona | Santiago Ramirez — Prospective Persona |
+| App status and context | Santiago finds a black calculator in a university study room. The item has not been registered in the system yet. |
+| Changes in the context | Given that Santiago has found a calculator, he wants to report it by entering its type, location, date, description, and photo, so that the possible owner can find it through the app. |
+| System reaction | The app registers the item as found and compares its information with existing lost-item reports using characteristics such as location, date, item type, and description. |
 
-**Functional Scenario 2 — Report a Found Item and Help Match It**
+### Scenario 3: Manage and Match Lost and Found Reports
 
-**Persona:** Santiago Ramirez — University Student Who Finds an Item (**Prospective Persona**)
+| Field | Details |
+|---|---|
+| Scenario name | Manage and Match Lost and Found Reports |
+| Persona | William — Analytic Persona |
+| App status and context | William is reviewing several unresolved lost and found reports in the system during the week. |
+| Changes in the context | Given that William needs to manage the active reports, he wants to review registered items, inspect possible matches, and update their statuses, so that he can resolve cases more efficiently and maintain accurate records. |
+| System reaction | The app displays active reports and possible matches and saves the status changes made by William, keeping the information centralized and updated. |
 
-Given that Santiago finds a black calculator in a university study room, he wants to report the found item through the app by adding its type, location, date, description, and photo, so that he can make the item visible in the found-items catalog and allow the system to automatically compare it with existing lost-item reports.
+### Scenario 4: Register and Update Found Items
 
-After the report is submitted, the system can identify a possible match based on information such as location, date, object type, and description.
-
----
-
-**Functional Scenario 3 — Manage and Match Lost and Found Reports**
-
-**Persona:** William — Lost and Found Coordinator (**Analytic Persona**)
-
-Given that William needs to manage several lost and found reports during the week, he wants to review registered items, search and identify possible matches, update report statuses, and verify ownership before an item is released, so that he can maintain accurate records, resolve reports more efficiently, and ensure that found items are returned to their rightful owners.
-
-
-**Functional Scenario 4 — Register and Update Found Items**
-
-**Persona:** María — Library Staff Member (**Prospective Persona**)
-
-Given that María finds a high-value item such as a laptop or wallet at the university library, she wants to register it in the app with its location, date, time, description, and photo, and update its status when it is transferred to Lost and Found, so that she can ensure that the item remains traceable and that students can receive updated information without having to contact the library or Lost and Found office repeatedly.
+| Field | Details |
+|---|---|
+| Scenario name | Register and Update Found Items |
+| Persona | María Gonzalez — Prospective Persona |
+| App status and context | María finds a laptop in the university library that has not yet been registered in the Lost and Found system. |
+| Changes in the context | Given that María has found a high-value item, she wants to register it with its location, date, time, description, and photo, so that the item remains identifiable and traceable during the recovery process. |
+| System reaction | The app creates the found-item record and allows María to update its status when the item is transferred to the Lost and Found office. |
 
 ## 9. Quality Scenarios
 ### Scenario 1: Maintenance reporting without network coverage
