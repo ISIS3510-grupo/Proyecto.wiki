@@ -29,7 +29,7 @@ The solutions were derived from the situations and opportunities identified in o
 
 ## 3. Generated Solutions
 
-<img width="1150" height="950" alt="Generated_Solutions drawio" src="https://github.com/user-attachments/assets/7bf554de-35bc-46f9-8298-53f2c90fb9d7" />
+<img width="1250" height="950" alt="Generated_Solutions drawio" src="https://github.com/user-attachments/assets/7bf554de-35bc-46f9-8298-53f2c90fb9d7" />
 
 ## 4. Smart Features
 
