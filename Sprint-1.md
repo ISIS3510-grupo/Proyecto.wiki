@@ -196,6 +196,7 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 ### Type 1
 
 - What is the average response time of the app when searching for possible matches between lost and found item reports?
+- How long does the application take to register a new lost or found item report?
 
 ### Type 2
 
@@ -209,14 +210,19 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 - Which app features are used most frequently by students?
 - What percentage of students review a possible match after receiving a notification?
 - How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not?
+- How does the item recovery rate change depending on whether students use manual search or the matches suggested by the application?
 
 ### Type 4
 
-- What types of unclaimed items at the end of the semester could be reused or recycled?
+- What types of unclaimed items at the end of the semester have the potential for donation to external organizations?
+- What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
 
-### Type * (Types 2 and 3)
 
+### Type * 
+(Types 2 and 3)
 - What information provided by the student generates the most accurate matches and should be prioritized in the report?
+(Types 1 and 3)
+- Which system features have the longest response times and should be prioritized for optimization?
 
 ## 7. VD Map
 
