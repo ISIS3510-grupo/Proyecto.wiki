@@ -39,9 +39,28 @@ This solution responds directly to the pain points found in our interviews and
 Journey Map: unnecessary trips, uncertainty about an item's status, and no
 secure way to verify ownership.
 
-### Revenue Model
+## Revenue Model
 
-### Value Proposition
+### Institutional Subscription Model
+
+Our solution will use an annual institutional subscription model. The university will pay a yearly fee to use the Lost and Found platform, while students and university staff will have access to the application without any individual payment.
+
+The annual subscription would include:
+
+- Access to the student and staff applications.
+- Lost and found item registration and management.
+- Notifications and item status tracking.
+- Ownership verification and claim traceability.
+- Analytics and reports for university administrators.
+- Maintenance, updates, and technical support.
+
+The subscription could be priced according to factors such as the number of campuses or the size of the university.
+
+An annual model was selected instead of charging users directly because the university is the organization that receives the operational benefits of the platform. It also provides predictable recurring revenue while keeping the service free and accessible for students.
+
+
+
+## Value Proposition
 
 Our solution provides universities with a centralized and traceable way to manage lost and found items while giving students an easier way to report, search for, and recover their belongings.
 
