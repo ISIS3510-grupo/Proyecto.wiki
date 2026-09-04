@@ -226,3 +226,36 @@ Given that William needs to manage several lost and found reports during the wee
 Given that María finds a high-value item such as a laptop or wallet at the university library, she wants to register it in the app with its location, date, time, description, and photo, and update its status when it is transferred to Lost and Found, so that she can ensure that the item remains traceable and that students can receive updated information without having to contact the library or Lost and Found office repeatedly.
 
 ## 9. Quality Scenarios
+### Scenario 1: Maintenance reporting without network coverage
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Maintenance reporting without network coverage |
+| **Quality attributes** | Eventual connectivity, Offline capability, Resilience |
+| **App status and context** | A staff member fills out a lost item report inside a campus lab |
+| **Changes in the context** | Mobile data and Wi-Fi network connections are completely lost |
+| **System reaction** | The app persists the report in local storage (SQLite/Room/CoreData) and auto-syncs to the backend within 5 seconds of regaining connectivity without creating duplicate records |
+
+---
+
+### Scenario 2: Peak concurrent access at term start
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Peak concurrent access at term start |
+| **Quality attributes** | Scalability, Load efficiency, Resilience |
+| **App status and context** | The University does a public/open event and 5,000 active students and staff members are posting reports and browsing the lost items report wall |
+| **Changes in the context** | Traffic spikes sharply during the first hour of the academic semester |
+| **System reaction** | The API gateway queues requests; the system processes posts with an error rate below 0.1% and response confirmation under 3 seconds |
+
+---
+
+### Scenario 3: Primary database failure during post creation
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Primary database failure during post creation |
+| **Quality attributes** | Availability, Fault tolerance, Reliability |
+| **App status and context** | A staff member is drafting a high level importance lost item report|
+| **Changes in the context** | Connection to the primary backend database drops unexpectedly |
+| **System reaction** | The system triggers a DB replica failover and saves a local draft on the device with zero data loss |
