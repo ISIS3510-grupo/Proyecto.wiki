@@ -320,4 +320,4 @@ The information available before the visit can create expectations that are diff
 ***
 
 # Emphaty Map
-<img width="662" height="589" alt="Image" src="https://github.com/user-attachments/assets/3ebd877c-ac64-419e-860f-67ed96edcc83" />
+[Empathy map Template_2026-09-04_19-18-41.pdf](https://github.com/user-attachments/files/31848050/Empathy.map.Template_2026-09-04_19-18-41.pdf)
