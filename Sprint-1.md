@@ -43,6 +43,16 @@ secure way to verify ownership.
 
 ### Value Proposition
 
+Our solution provides universities with a centralized and traceable way to manage lost and found items while giving students an easier way to report, search for, and recover their belongings.
+
+Unlike the current process, where students may need to repeatedly visit the Lost Items Office without knowing whether their item has arrived, the application allows them to report lost items digitally, check possible matches, receive notifications, and track the status of their report.
+
+For university staff, the platform provides a structured inventory of found items, ownership verification, claim records, and analytics that improve the organization and traceability of the process.
+
+#### Value Proposition Statement
+
+A safer and more efficient way for universities to connect lost items with their owners, reducing uncertainty for students and providing staff with a centralized, traceable, and data-driven Lost and Found process.
+
 ## 2. PAS x 12
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
