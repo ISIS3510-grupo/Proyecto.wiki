@@ -221,6 +221,7 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 ### Type * 
 (Types 2 and 3)
 - What information provided by the student generates the most accurate matches and should be prioritized in the report?
+
 (Types 1 and 3)
 - Which system features have the longest response times and should be prioritized for optimization?
 
