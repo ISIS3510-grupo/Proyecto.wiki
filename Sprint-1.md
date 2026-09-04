@@ -218,7 +218,7 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 - What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
 
 
-### Type * 
+### Type 5 
 (Types 2 and 3)
 - What information provided by the student generates the most accurate matches and should be prioritized in the report?
 
