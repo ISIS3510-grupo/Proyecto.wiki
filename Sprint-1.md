@@ -217,7 +217,6 @@ After the report is submitted, the system can identify a possible match based on
 
 Given that William needs to manage several lost and found reports during the week, he wants to review registered items, search and identify possible matches, update report statuses, and verify ownership before an item is released, so that he can maintain accurate records, resolve reports more efficiently, and ensure that found items are returned to their rightful owners.
 
----
 
 **Functional Scenario 4 — Register and Update Found Items**
 
@@ -236,7 +235,6 @@ Given that María finds a high-value item such as a laptop or wallet at the univ
 | **Changes in the context** | Mobile data and Wi-Fi network connections are completely lost |
 | **System reaction** | The app persists the report in local storage (SQLite/Room/CoreData) and auto-syncs to the backend within 5 seconds of regaining connectivity without creating duplicate records |
 
----
 
 ### Scenario 2: Peak concurrent access at term start
 
@@ -248,8 +246,6 @@ Given that María finds a high-value item such as a laptop or wallet at the univ
 | **Changes in the context** | Traffic spikes sharply during the first hour of the academic semester |
 | **System reaction** | The API gateway queues requests; the system processes posts with an error rate below 0.1% and response confirmation under 3 seconds |
 
----
-
 ### Scenario 3: Primary database failure during post creation
 
 | Field | Details |
@@ -259,3 +255,47 @@ Given that María finds a high-value item such as a laptop or wallet at the univ
 | **App status and context** | A staff member is drafting a high level importance lost item report|
 | **Changes in the context** | Connection to the primary backend database drops unexpectedly |
 | **System reaction** | The system triggers a DB replica failover and saves a local draft on the device with zero data loss |
+
+### Scenario 4: Unauthorized access to staff functions
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Unauthorized access to staff functions |
+| **Quality attributes** | Security, Authorization, Privacy |
+| **App status and context** | A student is authenticated in the application and is browsing reported lost and found items |
+| **Changes in the context** | The student attempts to access a staff-only function, such as editing an item record or marking an item as returned |
+| **System reaction** | The backend validates the user's role, denies the operation, returns an authorization error, and does not expose or modify restricted information |
+
+
+### Scenario 5: App usage by a user with low vision
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | App usage by a user with low vision |
+| **Quality attributes** | Accessibility, Usability, GUI adaptability |
+| **App status and context** | A student with low vision is browsing the found-items catalog using increased system font size and a screen reader |
+| **Changes in the context** | The user increases the device text size to 200% and navigates the application using accessibility services |
+| **System reaction** | The interface adapts without overlapping or cutting off essential content, interactive elements remain accessible, and relevant buttons, images, and fields provide readable accessibility labels |
+
+
+### Scenario 6: Memory pressure while browsing the item catalog
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Memory pressure while browsing the item catalog |
+| **Quality attributes** | Resource efficiency, Performance, GUI responsiveness |
+| **App status and context** | A student is scrolling through a large list of found items containing multiple images while several other applications are open on the device |
+| **Changes in the context** | The operating system reduces the memory available to the application |
+| **System reaction** | The app releases non-essential cached images, loads images progressively, and maintains user interaction without crashing or losing the current search and filter state |
+
+
+
+### Scenario 7: Simultaneous claim of the same found item
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Simultaneous claim of the same found item |
+| **Quality attributes** | Data consistency, Integrity, Concurrency control |
+| **App status and context** | Two staff members are reviewing the same found-item record from different devices |
+| **Changes in the context** | Both staff members attempt to confirm the item as returned to a claimant almost at the same time |
+| **System reaction** | The backend processes only the first valid claim transaction and atomically changes the item's status to returned. The second request is rejected and the other device is updated with the new status, preventing the same item from being assigned twice |
