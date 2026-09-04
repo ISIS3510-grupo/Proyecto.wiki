@@ -262,6 +262,46 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 | Changes in the context | Given that María has found a high-value item, she wants to register it with its location, date, time, description, and photo, so that the item remains identifiable and traceable during the recovery process. |
 | System reaction | The app creates the found-item record and allows María to update its status when the item is transferred to the Lost and Found office. |
 
+### Scenario 5: Browse Found Items
+
+| Field | Details |
+|---|---|
+| Scenario name | Browse Found Items |
+| Persona | Nicolas Martinez — Prospective Persona |
+| App status and context | Nicolas has already reported his black calculator as lost and wants to check whether a similar item has been found. |
+| Changes in the context | Given that Nicolas is looking for his calculator, he wants to browse and filter the found-item catalog by item type, location, and date, so that he can identify a possible match remotely. |
+| System reaction | The app applies the selected filters and displays the found items that meet the criteria, including their available descriptions, locations, dates, and photos. |
+
+### Scenario 6: Receive a Match Notification
+
+| Field | Details |
+|---|---|
+| Scenario name | Receive a Match Notification |
+| Persona | Nicolas Martinez — Prospective Persona |
+| App status and context | Nicolas has an active report for his lost black calculator. A similar calculator has just been registered as found. |
+| Changes in the context | Given that a possible match exists, Nicolas wants to be informed about it, so that he can review the found item and continue the recovery process without constantly checking the app. |
+| System reaction | The system compares the lost and found reports and sends Nicolas a notification when the information indicates a possible match. |
+
+### Scenario 7: Verify Item Ownership
+
+| Field | Details |
+|---|---|
+| Scenario name | Verify Item Ownership |
+| Persona | William — Analytic Persona |
+| App status and context | A student has claimed a calculator that the system has identified as a possible match with a lost-item report. |
+| Changes in the context | Given that William needs to confirm that the claimant is the rightful owner, he wants to use the private verification information associated with the lost-item report, so that he can validate the claim before releasing the item. |
+| System reaction | The app provides the ownership verification process and records the verification result, allowing William to approve or reject the handover based on the provided information. |
+
+### Scenario 8: Track the Handover of a Found Item
+
+| Field | Details |
+|---|---|
+| Scenario name | Track the Handover of a Found Item |
+| Persona | María Gonzalez — Prospective Persona |
+| App status and context | María has already registered a laptop found in the library, and the item is waiting to be transferred to the Lost and Found office. |
+| Changes in the context | Given that María needs to know whether the item has reached Lost and Found, she wants to track its handover and current custody status, so that she can maintain traceability without repeatedly contacting staff. |
+| System reaction | The app displays the item's current custody status and updates it when the transfer to the Lost and Found office is registered. |
+
 ## 9. Quality Scenarios
 ### Scenario 1: Maintenance reporting without network coverage
 
