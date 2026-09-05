@@ -165,9 +165,7 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 </html>
 
 ## 3. Context Canvas
-
-<img width="2398" height="1269" alt="ContectCanvaMS4G431 drawio" src="https://github.com/user-attachments/assets/64550f2c-b101-4162-8161-1ad6314b3be2" />
-
+<img width="2159" height="1143" alt="ContectCanvaMS4G431 drawio(1)" src="https://github.com/user-attachments/assets/06cd33e0-53a5-4f48-beec-34d6ce453498" />
 
 ## 4. Personas
 
