@@ -324,6 +324,16 @@ All three data sources are obtainable through the proposed solution. Four aggreg
 | Changes in the context | Given that William wants to improve the accuracy of the succesful reports, he wants to identify which information provided by the user contributes most to succesful matching, so that he can determine which fields should be prioritized |
 | System reaction | The system compares successful matches with the information included in their reports and displays the success rate associated with each report field, such as location, date, item category, description, and photo. |
 
+### Scenario 10: Check the Lost and Found Office Availability
+
+| Field | Details |
+|---|---|
+| Scenario name | Check the Lost and Found Office Availability |
+| Persona | Santiago Ramirez — Prospective Persona |
+| App status and context | Santiago has found an item and wants to deliver it to the Lost and Found Office before going to his next class. |
+| Changes in the context | Given that Santiago has limited time between classes, he wants to check the location and opening hours of the Lost and Found Office, so that he can know if he deliver the item before going to class. |
+| System reaction | The system displays the location and opening hours of the Lost and Found Office, allowing to determine whether Santiago can go there before his next class. |
+
 ### Scenario 11: Sign In with a Uniandes Account
 
 | Field | Details |
