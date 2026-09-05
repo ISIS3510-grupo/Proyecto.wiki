@@ -453,3 +453,6 @@ Maria has successfully signed into the application using her university account 
 | **App status and context** | A student files a lost-item report that includes private characteristics used later to verify ownership |
 | **Changes in the context** | The item is returned to its owner and the report is closed |
 | **System reaction** | The system deletes the private verification answers within 30 days of closing the report, keeps only anonymised category, location and date fields for the analytics engine, and never exposes verification answers in the public catalog or in any analytics view |
+
+## Ethics Video 
+[Ethics Video](https://youtu.be/kVhnOKtHRvo)
