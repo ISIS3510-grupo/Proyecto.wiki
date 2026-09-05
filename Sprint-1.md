@@ -308,6 +308,36 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 | Changes in the context | Given that María needs to know whether the item has reached Lost and Found, she wants to track its handover and current custody status, so that she can maintain traceability without repeatedly contacting staff. |
 | System reaction | The app displays the item's current custody status and updates it when the transfer to the Lost and Found office is registered. |
 
+### Scenario 9: Analyze the information provided in a report.
+
+| Field | Details |
+|---|---|
+| Scenario name | Analyze the information provided in a report. |
+| Persona | William — Analytics Persona |
+| App status and context | William is reviewing the lost and found reports in the system after multiple reports have accumulated with different types of information, such as location, date, item category, description, and photos. |
+| Changes in the context | Given that William wants to improve the accuracy of the succesful reports, he wants to identify which information provided by the user contributes most to succesful matching, so that he can determine which fields should be prioritized |
+| System reaction | The system compares successful matches with the information included in their reports and displays the success rate associated with each report field, such as location, date, item category, description, and photo. |
+
+### Scenario 11: Sign In with a Uniandes Account
+
+| Field | Details |
+|---|---|
+| Scenario name | Sign In with a Uniandes Account |
+| Persona | Nicolas Martinez — Prospective Persona |
+| App status and context | Nicolas is trying to check the status of his lost item report, but he has not authenticated yet and cannot access his personal information. |
+| Changes in the context | Given that Nicolas needs to access his Lost and Found information, he wants to sign in using his Uniandes credentials, so that he can securely access the reports and features associated with his university account. |
+| System reaction | The system redirects Nicolas to the Uniandes authentication service, validates his credentials, and grants him access to the application. |
+
+### Scenario 12: Display an Interface According to the User Role
+
+| Field | Details |
+|---|---|
+| Scenario name | Display an Interface According to the User Role |
+| Persona | Maria Gonzalez — Prospective Persona |
+| App status and context | Maria has successfully signed into the application using her university account to check his lost and found reports. |
+| Changes in the context | Given that Maria is authenticated as a staff member, she wants to access the tools associated with her role, so that she can register, review, and manage found items efficiently, without navigating through features intended only for students|
+| System reaction | The system identifies Maria as a staff role and displays its interface, including the corresponding inventory, registration, status-management, and traceability features. |
+
 ## 9. Quality Scenarios
 ### Scenario 1: Maintenance reporting without network coverage
 
