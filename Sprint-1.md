@@ -439,3 +439,43 @@ All three data sources are obtainable through the proposed solution. Four aggreg
 | **App status and context** | A visually impaired student opens the campus directory on iOS or Android |
 | **Changes in the context** | The user enables to navigate components and search for lost item reported details |
 | **System reaction** | UI elements expose full semantic labels conforming to WCAG 2.1 AA standards, enabling navigation and search completion without friction |
+
+### Scenario 9: Background match checking on a low battery device
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Background match checking on a low battery device |
+| **Quality attributes** | Energy efficiency, Resource management, Battery awareness |
+| **App status and context** | A student has an open lost-item report and keeps the app installed while attending classes all day, while the app periodically checks the backend for new candidate matches |
+| **Changes in the context** | The device drops below 15% battery and the operating system enters low power mode |
+| **System reaction** | The app reduces background match polling to one check per hour, defers image prefetching until the device is charging, and still delivers a push notification when the backend finds a high confidence match. Battery consumption attributable to the app stays under 2% over an 8 hour day |
+
+### Scenario 10: Cold start on an entry level device
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Cold start on an entry level device |
+| **Quality attributes** | Performance, GUI responsiveness, Startup time |
+| **App status and context** | A student using an entry level Android device with 2 GB of RAM opens the app to check whether a lost item was found |
+| **Changes in the context** | The app is launched from a cold state, with no cached data and a slow mobile connection |
+| **System reaction** | The first meaningful screen renders in under 2.5 seconds using cached placeholders, the found-items list loads progressively, and the interface remains responsive to scrolling while the remaining data arrives in the background |
+
+### Scenario 11: University identity provider unavailable at sign in
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | University identity provider unavailable at sign in |
+| **Quality attributes** | Interoperability, Availability, Graceful degradation |
+| **App status and context** | A student opens the app to report a lost item and must authenticate with their Uniandes account |
+| **Changes in the context** | The university single sign on service stops responding |
+| **System reaction** | Sessions of already authenticated users stay valid for up to 24 hours, reports can still be drafted locally, and the app shows a message explaining that sign in is temporarily unavailable instead of a generic error, retrying automatically in the background |
+
+### Scenario 12: Retention of private ownership verification answers
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Retention of private ownership verification answers |
+| **Quality attributes** | Privacy, Confidentiality, Data minimization |
+| **App status and context** | A student files a lost-item report that includes private characteristics used later to verify ownership |
+| **Changes in the context** | The item is returned to its owner and the report is closed |
+| **System reaction** | The system deletes the private verification answers within 30 days of closing the report, keeps only anonymised category, location and date fields for the analytics engine, and never exposes verification answers in the public catalog or in any analytics view |
