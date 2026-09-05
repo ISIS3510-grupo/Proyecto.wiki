@@ -429,3 +429,13 @@ All three data sources are obtainable through the proposed solution. Four aggreg
 | **App status and context** | Two staff members are reviewing the same found-item record from different devices |
 | **Changes in the context** | Both staff members attempt to confirm the item as returned to a claimant almost at the same time |
 | **System reaction** | The backend processes only the first valid claim transaction and atomically changes the item's status to returned. The second request is rejected and the other device is updated with the new status, preventing the same item from being assigned twice |
+
+### Scenario 8: Screen reader navigation for directory search
+
+| Field | Details |
+| :--- | :--- |
+| **Scenario name** | Screen reader navigation for directory search |
+| **Quality attributes** | Accessibility, Usability |
+| **App status and context** | A visually impaired student opens the campus directory on iOS or Android |
+| **Changes in the context** | The user enables to navigate components and search for lost item reported details |
+| **System reaction** | UI elements expose full semantic labels conforming to WCAG 2.1 AA standards, enabling voice navigation and search completion without friction |
