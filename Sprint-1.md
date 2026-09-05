@@ -236,123 +236,97 @@ All three data sources are obtainable through the proposed solution. Four aggreg
 
 ### Scenario 1: Report and Track a Lost Item
 
-| Field | Details |
-|---|---|
-| Scenario name | Report and Track a Lost Item |
-| Persona | Nicolas Martinez — Prospective Persona |
-| App status and context | Nicolas has just finished a class at Los Andes University and realizes that his black calculator is missing. There is no lost-item report for it in the system. |
-| Changes in the context | Given that Nicolas has lost his calculator, he wants to report it by entering its type, location, date, and distinguishing details, so that he can track its recovery without repeatedly visiting the Lost and Found office. |
-| System reaction | The app registers the lost-item report, assigns it a "Reported" status, and makes it available for matching with found-item reports. Nicolas can view the report and its status in the app. |
+**Persona:** Nicolas Martinez — Prospective Persona
+
+Nicolas has just finished a class at Los Andes University and realizes that his black calculator is missing. There is no lost-item report for it in the system. Given that Nicolas has lost his calculator, he wants to report it by entering its type, location, date, and distinguishing details, so that he can track its recovery without repeatedly visiting the Lost and Found office. The app registers the lost-item report, assigns it a "Reported" status, and makes it available for matching with found-item reports. Nicolas can view the report and its status in the app.
+
+---
 
 ### Scenario 2: Report a Found Item and Help Match It
 
-| Field | Details |
-|---|---|
-| Scenario name | Report a Found Item and Help Match It |
-| Persona | Santiago Ramirez — Prospective Persona |
-| App status and context | Santiago finds a black calculator in a university study room. The item has not been registered in the system yet. |
-| Changes in the context | Given that Santiago has found a calculator, he wants to report it by entering its type, location, date, description, and photo, so that the possible owner can find it through the app. |
-| System reaction | The app registers the item as found and compares its information with existing lost-item reports using characteristics such as location, date, item type, and description. |
+**Persona:** Santiago Ramirez — Prospective Persona
+
+Santiago finds a black calculator in a university study room. The item has not been registered in the system yet. Given that Santiago has found a calculator, he wants to report it by entering its type, location, date, description, and photo, so that the possible owner can find it through the app. The app registers the item as found and compares its information with existing lost-item reports using characteristics such as location, date, item type, and description.
+
+---
 
 ### Scenario 3: Manage and Match Lost and Found Reports
 
-| Field | Details |
-|---|---|
-| Scenario name | Manage and Match Lost and Found Reports |
-| Persona | William — Analytic Persona |
-| App status and context | William is reviewing several unresolved lost and found reports in the system during the week. |
-| Changes in the context | Given that William needs to manage the active reports, he wants to review registered items, inspect possible matches, and update their statuses, so that he can resolve cases more efficiently and maintain accurate records. |
-| System reaction | The app displays active reports and possible matches and saves the status changes made by William, keeping the information centralized and updated. |
+**Persona:** William — Analytic Persona
+
+William is reviewing several unresolved lost and found reports in the system during the week. Given that William needs to manage the active reports, he wants to review registered items, inspect possible matches, and update their statuses, so that he can resolve cases more efficiently and maintain accurate records. The app displays active reports and possible matches and saves the status changes made by William, keeping the information centralized and updated.
+
+---
 
 ### Scenario 4: Register and Update Found Items
 
-| Field | Details |
-|---|---|
-| Scenario name | Register and Update Found Items |
-| Persona | María Gonzalez — Prospective Persona |
-| App status and context | María finds a laptop in the university library that has not yet been registered in the Lost and Found system. |
-| Changes in the context | Given that María has found a high-value item, she wants to register it with its location, date, time, description, and photo, so that the item remains identifiable and traceable during the recovery process. |
-| System reaction | The app creates the found-item record and allows María to update its status when the item is transferred to the Lost and Found office. |
+**Persona:** María Gonzalez — Prospective Persona
+
+María finds a laptop in the university library that has not yet been registered in the Lost and Found system. Given that María has found a high-value item, she wants to register it with its location, date, time, description, and photo, so that the item remains identifiable and traceable during the recovery process. The app creates the found-item record and allows María to update its status when the item is transferred to the Lost and Found office.
+
+---
 
 ### Scenario 5: Browse Found Items
 
-| Field | Details |
-|---|---|
-| Scenario name | Browse Found Items |
-| Persona | Nicolas Martinez — Prospective Persona |
-| App status and context | Nicolas has already reported his black calculator as lost and wants to check whether a similar item has been found. |
-| Changes in the context | Given that Nicolas is looking for his calculator, he wants to browse and filter the found-item catalog by item type, location, and date, so that he can identify a possible match remotely. |
-| System reaction | The app applies the selected filters and displays the found items that meet the criteria, including their available descriptions, locations, dates, and photos. |
+**Persona:** Nicolas Martinez — Prospective Persona
+
+Nicolas has already reported his black calculator as lost and wants to check whether a similar item has been found. Given that Nicolas is looking for his calculator, he wants to browse and filter the found-item catalog by item type, location, and date, so that he can identify a possible match remotely. The app applies the selected filters and displays the found items that meet the criteria, including their available descriptions, locations, dates, and photos.
+
+---
 
 ### Scenario 6: Receive a Match Notification
 
-| Field | Details |
-|---|---|
-| Scenario name | Receive a Match Notification |
-| Persona | Nicolas Martinez — Prospective Persona |
-| App status and context | Nicolas has an active report for his lost black calculator. A similar calculator has just been registered as found. |
-| Changes in the context | Given that a possible match exists, Nicolas wants to be informed about it, so that he can review the found item and continue the recovery process without constantly checking the app. |
-| System reaction | The system compares the lost and found reports and sends Nicolas a notification when the information indicates a possible match. |
+**Persona:** Nicolas Martinez — Prospective Persona
+
+Nicolas has an active report for his lost black calculator. A similar calculator has just been registered as found. Given that a possible match exists, Nicolas wants to be informed about it, so that he can review the found item and continue the recovery process without constantly checking the app. The system compares the lost and found reports and sends Nicolas a notification when the information indicates a possible match.
+
+---
 
 ### Scenario 7: Verify Item Ownership
 
-| Field | Details |
-|---|---|
-| Scenario name | Verify Item Ownership |
-| Persona | William — Analytic Persona |
-| App status and context | A student has claimed a calculator that the system has identified as a possible match with a lost-item report. |
-| Changes in the context | Given that William needs to confirm that the claimant is the rightful owner, he wants to use the private verification information associated with the lost-item report, so that he can validate the claim before releasing the item. |
-| System reaction | The app provides the ownership verification process and records the verification result, allowing William to approve or reject the handover based on the provided information. |
+**Persona:** William — Analytic Persona
+
+A student has claimed a calculator that the system has identified as a possible match with a lost-item report. Given that William needs to confirm that the claimant is the rightful owner, he wants to use the private verification information associated with the lost-item report, so that he can validate the claim before releasing the item. The app provides the ownership verification process and records the verification result, allowing William to approve or reject the handover based on the provided information.
+
+---
 
 ### Scenario 8: Track the Handover of a Found Item
 
-| Field | Details |
-|---|---|
-| Scenario name | Track the Handover of a Found Item |
-| Persona | María Gonzalez — Prospective Persona |
-| App status and context | María has already registered a laptop found in the library, and the item is waiting to be transferred to the Lost and Found office. |
-| Changes in the context | Given that María needs to know whether the item has reached Lost and Found, she wants to track its handover and current custody status, so that she can maintain traceability without repeatedly contacting staff. |
-| System reaction | The app displays the item's current custody status and updates it when the transfer to the Lost and Found office is registered. |
+**Persona:** María Gonzalez — Prospective Persona
 
-### Scenario 9: Analyze the information provided in a report.
+María has already registered a laptop found in the library, and the item is waiting to be transferred to the Lost and Found office. Given that María needs to know whether the item has reached Lost and Found, she wants to track its handover and current custody status, so that she can maintain traceability without repeatedly contacting staff. The app displays the item's current custody status and updates it when the transfer to the Lost and Found office is registered.
 
-| Field | Details |
-|---|---|
-| Scenario name | Analyze the information provided in a report. |
-| Persona | William — Analytics Persona |
-| App status and context | William is reviewing the lost and found reports in the system after multiple reports have accumulated with different types of information, such as location, date, item category, description, and photos. |
-| Changes in the context | Given that William wants to improve the accuracy of the succesful reports, he wants to identify which information provided by the user contributes most to succesful matching, so that he can determine which fields should be prioritized |
-| System reaction | The system compares successful matches with the information included in their reports and displays the success rate associated with each report field, such as location, date, item category, description, and photo. |
+---
+
+### Scenario 9: Analyze the Information Provided in a Report
+
+**Persona:** William — Analytics Persona
+
+William is reviewing the lost and found reports in the system after multiple reports have accumulated with different types of information, such as location, date, item category, description, and photos. Given that William wants to improve the accuracy of the successful reports, he wants to identify which information provided by the user contributes most to successful matching, so that he can determine which fields should be prioritized. The system compares successful matches with the information included in their reports and displays the success rate associated with each report field, such as location, date, item category, description, and photo.
+
+---
 
 ### Scenario 10: Check the Lost and Found Office Availability
 
-| Field | Details |
-|---|---|
-| Scenario name | Check the Lost and Found Office Availability |
-| Persona | Santiago Ramirez — Prospective Persona |
-| App status and context | Santiago has found an item and wants to deliver it to the Lost and Found Office before going to his next class. |
-| Changes in the context | Given that Santiago has limited time between classes, he wants to check the location and opening hours of the Lost and Found Office, so that he can know if he deliver the item before going to class. |
-| System reaction | The system displays the location and opening hours of the Lost and Found Office, allowing to determine whether Santiago can go there before his next class. |
+**Persona:** Santiago Ramirez — Prospective Persona
+
+Santiago has found an item and wants to deliver it to the Lost and Found Office before going to his next class. Given that Santiago has limited time between classes, he wants to check the location and opening hours of the Lost and Found Office, so that he can know if he can deliver the item before going to class. The system displays the location and opening hours of the Lost and Found Office, allowing Santiago to determine whether he can go there before his next class.
+
+---
 
 ### Scenario 11: Sign In with a Uniandes Account
 
-| Field | Details |
-|---|---|
-| Scenario name | Sign In with a Uniandes Account |
-| Persona | Nicolas Martinez — Prospective Persona |
-| App status and context | Nicolas is trying to check the status of his lost item report, but he has not authenticated yet and cannot access his personal information. |
-| Changes in the context | Given that Nicolas needs to access his Lost and Found information, he wants to sign in using his Uniandes credentials, so that he can securely access the reports and features associated with his university account. |
-| System reaction | The system redirects Nicolas to the Uniandes authentication service, validates his credentials, and grants him access to the application. |
+**Persona:** Nicolas Martinez — Prospective Persona
+
+Nicolas is trying to check the status of his lost item report, but he has not authenticated yet and cannot access his personal information. Given that Nicolas needs to access his Lost and Found information, he wants to sign in using his Uniandes credentials, so that he can securely access the reports and features associated with his university account. The system redirects Nicolas to the Uniandes authentication service, validates his credentials, and grants him access to the application.
+
+---
 
 ### Scenario 12: Display an Interface According to the User Role
 
-| Field | Details |
-|---|---|
-| Scenario name | Display an Interface According to the User Role |
-| Persona | Maria Gonzalez — Prospective Persona |
-| App status and context | Maria has successfully signed into the application using her university account to check his lost and found reports. |
-| Changes in the context | Given that Maria is authenticated as a staff member, she wants to access the tools associated with her role, so that she can register, review, and manage found items efficiently, without navigating through features intended only for students|
-| System reaction | The system identifies Maria as a staff role and displays its interface, including the corresponding inventory, registration, status-management, and traceability features. |
+**Persona:** Maria Gonzalez — Prospective Persona
+
+Maria has successfully signed into the application using her university account to check her lost and found reports. Given that Maria is authenticated as a staff member, she wants to access the tools associated with her role, so that she can register, review, and manage found items efficiently, without navigating through features intended only for students. The system identifies Maria as a staff role and displays the corresponding interface, including inventory, registration, status-management, and traceability features.
 
 ## 9. Quality Scenarios
 ### Scenario 1: Maintenance reporting without network coverage
