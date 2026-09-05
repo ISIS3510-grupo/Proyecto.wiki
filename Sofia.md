@@ -443,4 +443,4 @@ https://github.com/user-attachments/assets/9b732faf-2b40-4aaa-8944-519605aa1e7f
 
 ## Persona
 
-<img width="1394" height="1309" alt="Diagrama en blanco(3)" src="https://github.com/user-attachments/assets/c138d23a-0747-43f8-9c4e-b6ce4fcb5875" />
+<img width="800" height="500" alt="Diagrama en blanco(3)" src="https://github.com/user-attachments/assets/c138d23a-0747-43f8-9c4e-b6ce4fcb5875" />
