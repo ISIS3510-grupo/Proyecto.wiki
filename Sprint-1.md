@@ -226,6 +226,12 @@ Maria Gonzalez – Library Assistant | There   may be little traceability about 
 
 ## 7. VD Map
 
+The map is read outwards from each data source: **data source -> aggregated information -> visualization -> business question**. Cloud colours follow the five question types defined in section 6.
+
+All three data sources are obtainable through the proposed solution. Four aggregations combine more than one source: the notification review rate (App Usage + Matching Engine), the recovery probability and the field completeness analysis (Reports + Matching Engine), and the recovery rate by search method (App Usage + Reports).
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint1-VDMap.png" width="1000" />
+
 ## 8. Functional Scenarios
 
 ### Scenario 1: Report and Track a Lost Item
