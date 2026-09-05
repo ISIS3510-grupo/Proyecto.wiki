@@ -438,4 +438,4 @@ All three data sources are obtainable through the proposed solution. Four aggreg
 | **Quality attributes** | Accessibility, Usability |
 | **App status and context** | A visually impaired student opens the campus directory on iOS or Android |
 | **Changes in the context** | The user enables to navigate components and search for lost item reported details |
-| **System reaction** | UI elements expose full semantic labels conforming to WCAG 2.1 AA standards, enabling voice navigation and search completion without friction |
+| **System reaction** | UI elements expose full semantic labels conforming to WCAG 2.1 AA standards, enabling navigation and search completion without friction |
