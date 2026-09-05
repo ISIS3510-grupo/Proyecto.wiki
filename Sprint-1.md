@@ -302,11 +302,11 @@ María has already registered a laptop found in the library, and the item is wai
 
 **Persona:** William — Analytics Persona
 
-William is reviewing the lost and found reports in the system after multiple reports have accumulated with different types of information, such as location, date, item category, description, and photos. Given that William wants to improve the accuracy of the successful reports, he wants to identify which information provided by the user contributes most to successful matching, so that he can determine which fields should be prioritized. The system compares successful matches with the information included in their reports and displays the success rate associated with each report field, such as location, date, item category, description, and photo.
+William is reviewing the lost and found reports in the system after multiple reports have accumulated with different types of information, such as location, date, item category, description, and photos. Given that William wants to improve the accuracy of the successful reports, he wants to identify which information provided by the user contributes most to successful matching, so that he can determine which fields should be prioritized. The system compares successful matches with the information included in their reports and shows the relationship between the information provided and successful matches, such as location, date, item category, description, and photo.
 
 ---
 
-### Scenario 10: Check the Lost and Found Office Availability
+### Scenario 10: Check the Lost and Found Office Location and Hours
 
 **Persona:** Santiago Ramirez — Prospective Persona
 
