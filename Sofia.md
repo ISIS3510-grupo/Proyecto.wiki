@@ -244,7 +244,6 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 
 # What-How-Why
 ## Interview Problem #1:
-<img width="659" height="1031" alt="image" src="https://github.com/user-attachments/assets/e510654a-e22e-48d4-a166-bb79724d4fa2" />
 | Situation | What | How | Why |
 | :--- | :--- | :--- | :--- |
 | **1** | Alejandra chooses to skip professor and office hours during peak evaluation weeks (weeks 8 and 16) and stays home to study independently. | She calculates the cost-benefit of her time: seeing that tutoring rooms are overcrowded and that she would have to wait through long queues just to ask a quick question, she opts out of attending. | She feels that the overloaded in-person system causes inefficiency and uncertainty. Under strict exam pressure, retaining full control over her study time outweighs the gamble of attending a crowded session where her doubts might go unresolved. |
@@ -253,8 +252,6 @@ https://github.com/user-attachments/assets/f5bf9121-ba73-4533-84bc-5c3968e86bcb
 | **4** | She shows strong willingness to join tutoring sessions alongside students from other sections whom she does not know personally, provided they share the same course and doubts. | She engages in small group problem-solving where participants raise questions and share alternative approaches to the same course content. | She recognizes that unfamiliar peers introduce fresh perspectives and unconsidered questions, enriching her understanding and offering academic networking without the social distractions typical of close friends. |
 
 ## Interview Problem #4:
-<img width="838" height="997" alt="image" src="https://github.com/user-attachments/assets/d4761afe-0dae-4691-a35f-ab9cdcbce150" />
-
 | Situation | WHAT | HOW | WHY |
 | :--- | :--- | :--- | :--- |
 | **1** | Andres Felipe keeps advanced calculators and physical textbooks (physics, chemistry, biology) at his father's home, despite having graduated and no longer using them. | He stores them passively (in the basement or library) and lets them become obsolete rather than actively attempting to sell, list, or give them away. | He doesn’t have a quick, low-effort, and reliable platform/medium within the university ecosystem; the friction of setting up informal sales outweighs the perceived effort required to clear out the items. |
