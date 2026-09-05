@@ -297,7 +297,7 @@ Alex also mentioned that the office schedule can sometimes be inconvenient. On o
 
 ## Empathy Map
 ### Mariana Salome
-<img src="https://github.com/user-attachments/assets/6d60f2b2-4232-46cc-9265-c666393d8bf3" width="800" />
+<img src="https://github.com/user-attachments/assets/3bce0468-9b88-4ada-889c-40bb93437d2b" width="800" />
 
 ### Prospect User
 <img src="https://github.com/user-attachments/assets/55feb748-b8be-42ef-a787-1fc4b5c9522d" width="800" />
