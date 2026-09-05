@@ -434,6 +434,15 @@ Transcribed by [TurboScribe](https://turboscribe.ai/?ref=docx_export_upsell). [G
 
 https://github.com/user-attachments/assets/9b732faf-2b40-4aaa-8944-519605aa1e7f
 
+## WHAT-HOW-WHY
+| Situation | WHAT | HOW | WHY |
+| :--- | :--- | :--- | :--- |
+| **1** | Internal logging of items found across library study areas. | She logs the item description, location found, and delivery status in a shared digital logbook (Excel) accessible to all library branches. | She needs internal tracking and cross-branch visibility to inform any student who approaches any library desk asking about a missing item. |
+| **2** | Direct outreach upon finding a student ID card. | She proactively emails the student directly, notifying them that they have until closing time (9:00 PM) to claim it before it is handed over to security. | Because the ID card explicitly identifies the owner, it allows for direct communication to return it immediately without sending it to the main lost and found office. |
+| **3** | Reporting high-value items or unattended belongings exceeding tolerance time (15–30 min). | She calls the security dispatch via phone extension (3555) to request an agent to collect high-value items (laptops, wallets, backpacks) or clear a booked study room. | She aims to safeguard high-value student assets, avoid long-term custody liability at the library desk, and ensure fair room-booking availability for other users. |
+| **4** | Uncertainty when directing students about items in transit to security. | She advises students to check the central "Lost and Found" office or "Security," but cannot specify which agent collected the item or when it will arrive. | She lacks access to security's internal dispatch system and campus cameras, causing her to lose visibility over the chain of custody once the phone report is made. |
+| **5** | Exclusion and non-processing of low-value personal items (cosmetics, clothing). | She skips calling security for low-value items, leaving them in local library holding areas or refraining from logging them for security transfer. | She knows beforehand that security and the central lost-and-found office do not accept or process hygiene products or clothing due to policy and low priority. |
+
 ## Journey Map
 <img width="800" height="500" alt="Blue Purple and Green Modern User Journey Whiteboard" src="https://github.com/user-attachments/assets/7ba10697-8f8c-4c08-bcea-47abfc62a1aa" />
 
