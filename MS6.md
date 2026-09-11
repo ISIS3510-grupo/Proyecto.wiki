@@ -13,7 +13,7 @@ If we compare our solution with available alternatives on the market (AirTag Net
 ## 2. UI/UX Design
 
 ### 2.1. Colour Palette and Rationale
-<img width="1672" height="832" alt="Colors" src="https://github.com/user-attachments/assets/d5afcdfc-1fc0-4533-ad89-7cff4e688958" />
+<img alt="Colors" src="https://github.com/user-attachments/assets/d5afcdfc-1fc0-4533-ad89-7cff4e688958" width="900" />
 
 This color palette was chosen mainly to maintain visual consistency with the other applications associated with the "Universidad de los Andes". For this reason, we used the colors yellow, gray, black, and white.
 
