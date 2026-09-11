@@ -36,22 +36,32 @@ Its maainly used for text, some navigation elements, and the main actions of the
 It was designated as the main color of the mobile application. It helps maintain a clean interface and avoid visual overload for the user. It also helps highlight the yellow and black elements.
 
 ### 2.2. Fonts
-<img width="1387" height="877" alt="Font1" src="https://github.com/user-attachments/assets/7ba20150-15f5-416d-9833-176b0577f416" />
+<img src="https://github.com/user-attachments/assets/7ba20150-15f5-416d-9833-176b0577f416"
+       alt="Anaheim Medium"
+       width="800" />
 
 Anaheim Medium is mainly used in elements related to the Uniandes identity and in some headings. The intention is to give the application a distinctive element while maintaining a visual relationship with the typography used by the University in its mobile applications.
 
-<img width="1252" height="892" alt="Font2" src="https://github.com/user-attachments/assets/4469af4b-8900-46de-ac29-32d269fc5661" />
+<img src="https://github.com/user-attachments/assets/4469af4b-8900-46de-ac29-32d269fc5661"
+       alt="Inter Medium"
+       width="800" />
 
 Inter Medium is used for screen titles, main actions, and important states. Its purpose is to help users easily identify the section they are in and recognize which information has greater importance.
 
-<img width="1242" height="890" alt="Font3" src="https://github.com/user-attachments/assets/49320e32-557f-4c0b-84db-1ee5fd8901fb" />
+<img src="https://github.com/user-attachments/assets/49320e32-557f-4c0b-84db-1ee5fd8901fb"
+       alt="Inter Light"
+       width="800" />
 
 Inter Light is used for the general text and complementary information of the application. For example, descriptions, dates, locations, instructions, or additional details. Inter was chosen because it is a simple, clear and practical font, suitable for mobile screens. At the same time, it helps maintain visual consistency with the general typography used by the University.
 
 ### 2.3. Icons and Images
-<img width="1592" height="692" alt="Icons" src="https://github.com/user-attachments/assets/9943bbfa-9eb5-40d9-a569-2bd89932e989" />
+<img src="https://github.com/user-attachments/assets/9943bbfa-9eb5-40d9-a569-2bd89932e989"
+       alt="Icons"
+       width="900" />
 
-<img width="1391" height="912" alt="Images1" src="https://github.com/user-attachments/assets/7017df6b-62fc-48f6-b7a1-991613dccd9d" />
+<img src="https://github.com/user-attachments/assets/7017df6b-62fc-48f6-b7a1-991613dccd9d"
+       alt="Images"
+       width="800" />
 
 ### 2.4. UI Prototype
 
