@@ -49,6 +49,9 @@ Inter Medium is used for screen titles, main actions, and important states. Its 
 Inter Light is used for the general text and complementary information of the application. For example, descriptions, dates, locations, instructions, or additional details. Inter was chosen because it is a simple, clear and practical font, suitable for mobile screens. At the same time, it helps maintain visual consistency with the general typography used by the University.
 
 ### 2.3. Icons and Images
+<img width="1592" height="692" alt="Icons" src="https://github.com/user-attachments/assets/9943bbfa-9eb5-40d9-a569-2bd89932e989" />
+
+<img width="1391" height="912" alt="Images1" src="https://github.com/user-attachments/assets/7017df6b-62fc-48f6-b7a1-991613dccd9d" />
 
 ### 2.4. UI Prototype
 
