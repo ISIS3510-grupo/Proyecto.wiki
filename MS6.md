@@ -132,6 +132,8 @@ From Home, students can:
 - Report a found item.
 - Review their active reports.
 
+<img width="400" height="572" alt="Details1" src="https://github.com/user-attachments/assets/ff2c5e08-f65a-4503-aadc-453677207c87" />
+
 **Administrator - Dashboard**
 
 From Dashboard, administrators can:
@@ -139,6 +141,8 @@ From Dashboard, administrators can:
 - Register found items.
 - Search existing records.
 - Review pending claims.
+
+<img width="400" height="616" alt="Details2" src="https://github.com/user-attachments/assets/c3b934dc-a359-4087-8df4-69526ca72134" />
 
 ---
 
