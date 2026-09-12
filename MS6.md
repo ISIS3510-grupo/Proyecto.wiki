@@ -19,6 +19,8 @@ If we compare our solution with available alternatives on the market (AirTag Net
 
 This color palette was chosen mainly to maintain visual consistency with the other applications associated with the "Universidad de los Andes". For this reason, we used the colors yellow, gray, black, and white.
 
+---
+
 **Yellow**
 
 Its function is to highlight relevant information, active states, and elements that require greater attention from the user. At the same time, it is one of the emblematic colors of the university.
