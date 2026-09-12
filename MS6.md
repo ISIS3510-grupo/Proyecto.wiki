@@ -70,9 +70,13 @@ https://www.figma.com/design/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=16-5&t=eKxS8
 
 **Navigation Bar/Tap Bar**
 
-<img width="776" height="237" alt="Botton1" src="https://github.com/user-attachments/assets/0f26db97-4961-427f-902e-ab0432a55ae1" />
+<img src="https://github.com/user-attachments/assets/d1f640f7-8c91-478f-acaa-5887d9bc3a01"
+       alt="Possible Match Status"
+       width="550" />
 
-<img width="500" height="192" alt="botton2" src="https://github.com/user-attachments/assets/990ebf17-4a42-46d3-bad4-51c8f5d9ac02" />
+<img src="https://github.com/user-attachments/assets/16b50340-f4d5-4c85-8dfb-4770399c576a"
+       alt="Possible Match Screen"
+       width="330" />
 
 **Navigation flow**
 
