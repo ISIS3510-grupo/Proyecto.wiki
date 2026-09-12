@@ -90,7 +90,7 @@ The main navigation follows the Bottom Navigation pattern, keeping the most impo
 - Alerts
 - Profile
 
-<img width="857" height="170" alt="BarraMenu1" src="https://github.com/user-attachments/assets/8841152e-9093-409e-97ac-cabe121c20a0" />
+<img width="450" alt="BarraMenu1" src="https://github.com/user-attachments/assets/8841152e-9093-409e-97ac-cabe121c20a0" />
 
 **Administrator interface:**
 - Dashboard
@@ -98,7 +98,7 @@ The main navigation follows the Bottom Navigation pattern, keeping the most impo
 - Register
 - Claims
 
-<img width="802" height="147" alt="BarraMenu2" src="https://github.com/user-attachments/assets/4461b298-7b8f-4984-9e28-6a0ed58df5fd" />
+<img width="450" alt="BarraMenu2" src="https://github.com/user-attachments/assets/4461b298-7b8f-4984-9e28-6a0ed58df5fd" />
 
 This pattern allows users to quickly switch between the application's main sections without returning to the initial screen.
 
