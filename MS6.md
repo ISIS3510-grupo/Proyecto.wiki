@@ -50,11 +50,15 @@ It was designated as the main color of the mobile application. It helps maintain
 
 Anaheim Medium is mainly used in elements related to the Uniandes identity and in some headings. The intention is to give the application a distinctive element while maintaining a visual relationship with the typography used by the University in its mobile applications.
 
+---
+
 <img src="https://github.com/user-attachments/assets/4469af4b-8900-46de-ac29-32d269fc5661"
        alt="Inter Medium"
        width="800" />
 
 Inter Medium is used for screen titles, main actions, and important states. Its purpose is to help users easily identify the section they are in and recognize which information has greater importance.
+
+---
 
 <img src="https://github.com/user-attachments/assets/49320e32-557f-4c0b-84db-1ee5fd8901fb"
        alt="Inter Light"
