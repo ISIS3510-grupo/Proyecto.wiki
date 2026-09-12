@@ -64,5 +64,6 @@ Inter Light is used for the general text and complementary information of the ap
        width="800" />
 
 ### 2.4. UI Prototype
+https://www.figma.com/design/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=16-5&t=eKxS8Gzgo0jU1rzQ-1
 
 ### 2.5. Navigational Patterns
