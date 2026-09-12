@@ -15,7 +15,7 @@ If we compare our solution with available alternatives on the market (AirTag Net
 ### 2.1. Colour Palette and Rationale
 <img src="https://github.com/user-attachments/assets/d5afcdfc-1fc0-4533-ad89-7cff4e688958"
      alt="Colour Palette"
-     width="700" />
+     width="740" />
 
 This color palette was chosen mainly to maintain visual consistency with the other applications associated with the "Universidad de los Andes". For this reason, we used the colors yellow, gray, black, and white.
 
@@ -46,7 +46,7 @@ It was designated as the main color of the mobile application. It helps maintain
 ### 2.2. Fonts
 <img src="https://github.com/user-attachments/assets/7ba20150-15f5-416d-9833-176b0577f416"
        alt="Anaheim Medium"
-       width="800" />
+       width="700" />
 
 Anaheim Medium is mainly used in elements related to the Uniandes identity and in some headings. The intention is to give the application a distinctive element while maintaining a visual relationship with the typography used by the University in its mobile applications.
 
@@ -54,7 +54,7 @@ Anaheim Medium is mainly used in elements related to the Uniandes identity and i
 
 <img src="https://github.com/user-attachments/assets/4469af4b-8900-46de-ac29-32d269fc5661"
        alt="Inter Medium"
-       width="800" />
+       width="700" />
 
 Inter Medium is used for screen titles, main actions, and important states. Its purpose is to help users easily identify the section they are in and recognize which information has greater importance.
 
@@ -62,18 +62,18 @@ Inter Medium is used for screen titles, main actions, and important states. Its 
 
 <img src="https://github.com/user-attachments/assets/49320e32-557f-4c0b-84db-1ee5fd8901fb"
        alt="Inter Light"
-       width="800" />
+       width="700" />
 
 Inter Light is used for the general text and complementary information of the application. For example, descriptions, dates, locations, instructions, or additional details. Inter was chosen because it is a simple, clear and practical font, suitable for mobile screens. At the same time, it helps maintain visual consistency with the general typography used by the University.
 
 ### 2.3. Icons and Images
 <img src="https://github.com/user-attachments/assets/9943bbfa-9eb5-40d9-a569-2bd89932e989"
        alt="Icons"
-       width="900" />
+       width="700" />
 
 <img src="https://github.com/user-attachments/assets/7017df6b-62fc-48f6-b7a1-991613dccd9d"
        alt="Images"
-       width="800" />
+       width="700" />
 
 ### 2.4. UI Prototype
 https://www.figma.com/design/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=16-5&t=eKxS8Gzgo0jU1rzQ-1
