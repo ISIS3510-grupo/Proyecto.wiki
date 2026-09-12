@@ -176,9 +176,13 @@ Search and management screens use tabs, filters, and categories to help users na
 
 **Students can:**
 - Filter found items by category.
+<img width="450" alt="tab1" src="https://github.com/user-attachments/assets/39fd8db6-2e5d-4a4f-b088-36048607d55e" />
 
 **Administrators can:**
 - Switch between Lost Reports and Found Inventory.
+<img width="450" alt="tab2" src="https://github.com/user-attachments/assets/b0b48f4d-1a9a-4b8b-a3d5-768082509d24" />
+
 - Filter claims according to their status.
+<img width="450" alt="tab3" src="https://github.com/user-attachments/assets/4ce9e46c-13d3-490e-baff-88bd09c1876a" />
 
 This pattern reduces the amount of information displayed at once and makes it easier to find specific records.
