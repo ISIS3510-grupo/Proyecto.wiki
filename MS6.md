@@ -15,7 +15,7 @@ If we compare our solution with available alternatives on the market (AirTag Net
 ### 2.1. Colour Palette and Rationale
 <img src="https://github.com/user-attachments/assets/d5afcdfc-1fc0-4533-ad89-7cff4e688958"
      alt="Colour Palette"
-     width="900" />
+     width="700" />
 
 This color palette was chosen mainly to maintain visual consistency with the other applications associated with the "Universidad de los Andes". For this reason, we used the colors yellow, gray, black, and white.
 
