@@ -35,7 +35,7 @@ It is used to highlight secondary information, borders, or text with a lower hie
 
 **Black**
 
-Its maainly used for text, some navigation elements, and the main actions of the app. Its a strong contrast with the white background that helps emphasize important elements
+Its mainly used for text, some navigation elements, and the main actions of the app. Its a strong contrast with the white background that helps emphasize important elements
 
 ---
 
