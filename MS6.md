@@ -68,6 +68,93 @@ https://www.figma.com/design/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=16-5&t=eKxS8
 
 ### 2.5. Navigational Patterns
 
+**1. Bottom Navigation**
+
+The main navigation follows the Bottom Navigation pattern, keeping the most important sections accessible at all times.
+
+**Student interface:**
+- Home
+- Search
+- Alerts
+- Profile
+
+**Administrator interface:**
+- Dashboard
+- Search
+- Register
+- Claims
+
+This pattern allows users to quickly switch between the application's main sections without returning to the initial screen.
+
+---
+
+**2. Hierarchical Navigation**
+
+The application uses Hierarchical Navigation when users move from general information to more specific details.
+
+**Student flow:**
+
+Search -> Found Item -> Item Details
+
+**Administrator flow:**
+
+Inventory -> Item -> Claim Review
+
+Back arrows located at the top of these screens allow users to return to the previous level of the hierarchy.
+
+---
+
+**3. Hub-and-Spoke Navigation**
+
+The Home screen for students and the Dashboard for administrators work as central hubs from which users can start their main tasks.
+
+**Student - Home**
+
+From Home, students can:
+
+- Search for a lost item.
+- Report a found item.
+- Review their active reports.
+
+**Administrator - Dashboard**
+
+From Dashboard, administrators can:
+
+- Register found items.
+- Search existing records.
+- Review pending claims.
+
+---
+
+**4. Sequential Navigation**
+
+Sequential Navigation is used for processes that require users to complete a series of steps in a specific order.
+
+**Item claim process:**
+
+Possible Match -> Ownership Verification -> Pickup Instructions
+
+**Found item report process:**
+
+Report Found Item -> Form -> Drop-off Instructions
+
+Primary action buttons indicate the next step and guide users throughout each process.
+
+---
+
+**5. Tabs, Filters and Categories**
+
+Search and management screens use tabs, filters, and categories to help users navigate through content without leaving the current section.
+
+**Students can:**
+- Filter found items by category.
+
+**Administrators can:**
+- Switch between Lost Reports and Found Inventory.
+- Filter claims according to their status.
+
+This pattern reduces the amount of information displayed at once and makes it easier to find specific records.
+
 **Navigation Bar/Tap Bar**
 
 <img src="https://github.com/user-attachments/assets/d1f640f7-8c91-478f-acaa-5887d9bc3a01"
