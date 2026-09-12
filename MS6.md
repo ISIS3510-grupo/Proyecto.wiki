@@ -67,3 +67,15 @@ Inter Light is used for the general text and complementary information of the ap
 https://www.figma.com/design/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=16-5&t=eKxS8Gzgo0jU1rzQ-1
 
 ### 2.5. Navigational Patterns
+
+**Navigation Bar/Tap Bar**
+<img width="776" height="237" alt="Botton1" src="https://github.com/user-attachments/assets/0f26db97-4961-427f-902e-ab0432a55ae1" />
+
+<img width="500" height="192" alt="botton2" src="https://github.com/user-attachments/assets/990ebf17-4a42-46d3-bad4-51c8f5d9ac02" />
+
+**Navigation flow**
+<img width="620" height="270" alt="Possible match1" src="https://github.com/user-attachments/assets/d1f640f7-8c91-478f-acaa-5887d9bc3a01" />
+
+<img width="497" height="847" alt="possible match2" src="https://github.com/user-attachments/assets/16b50340-f4d5-4c85-8dfb-4770399c576a" />
+
+**Quick Acces/Menu Bar**
