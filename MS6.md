@@ -23,13 +23,19 @@ This color palette was chosen mainly to maintain visual consistency with the oth
 
 Its function is to highlight relevant information, active states, and elements that require greater attention from the user. At the same time, it is one of the emblematic colors of the university.
 
+---
+
 **Gray**
 
 It is used to highlight secondary information, borders, or text with a lower hierarchy. This helps users to easily distinguish primary elements from the complementary ones.
 
+---
+
 **Black**
 
 Its maainly used for text, some navigation elements, and the main actions of the app. Its a strong contrast with the white background that helps emphasize important elements
+
+---
 
 **White**
 
