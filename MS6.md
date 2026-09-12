@@ -112,13 +112,13 @@ The application uses Hierarchical Navigation when users move from general inform
 
 Search -> Found Item -> Item Details
 
-<img width="1765" height="771" alt="2-1" src="https://github.com/user-attachments/assets/c0698809-1af0-4f9e-9927-f40dcc58a639" />
+<img width="420" alt="Hierarchical Navigation - Student Flow" src="https://github.com/user-attachments/assets/c0698809-1af0-4f9e-9927-f40dcc58a639" />
 
 **Administrator flow:**
 
 Inventory -> Item -> Claim Review
 
-<img width="1692" height="786" alt="2-2" src="https://github.com/user-attachments/assets/4c531f41-fcfc-4860-9092-5a27cb3ff9d7" />
+<img width="420" alt="Hierarchical Navigation - Administrator Flow" src="https://github.com/user-attachments/assets/4c531f41-fcfc-4860-9092-5a27cb3ff9d7" />
 
 Back arrows located at the top of these screens allow users to return to the previous level of the hierarchy.
 
@@ -158,13 +158,13 @@ Sequential Navigation is used for processes that require users to complete a ser
 
 Possible Match -> Ownership Verification -> Pickup Instructions
 
-<img width="1792" height="846" alt="4-1" src="https://github.com/user-attachments/assets/ff3f42f3-042a-4c42-b926-a41aef0c4d38" />
+<img width="420" alt="Sequential Navigation - Item Claim Process" src="https://github.com/user-attachments/assets/ff3f42f3-042a-4c42-b926-a41aef0c4d38" />
 
 **Found item report process:**
 
 Report Found Item -> Form -> Drop-off Instructions
 
-<img width="1832" height="795" alt="4-2" src="https://github.com/user-attachments/assets/e1fb5431-a317-4238-a4b0-7063078bd2bc" />
+<img width="420" alt="Sequential Navigation - Found Item Report Process" src="https://github.com/user-attachments/assets/e1fb5431-a317-4238-a4b0-7063078bd2bc" />
 
 Primary action buttons indicate the next step and guide users throughout each process.
 
