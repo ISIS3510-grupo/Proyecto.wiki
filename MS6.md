@@ -154,21 +154,3 @@ Search and management screens use tabs, filters, and categories to help users na
 - Filter claims according to their status.
 
 This pattern reduces the amount of information displayed at once and makes it easier to find specific records.
-
-**Navigation Bar/Tap Bar**
-
-<img src="https://github.com/user-attachments/assets/d1f640f7-8c91-478f-acaa-5887d9bc3a01"
-       alt="Possible Match Status"
-       width="550" />
-
-<img src="https://github.com/user-attachments/assets/16b50340-f4d5-4c85-8dfb-4770399c576a"
-       alt="Possible Match Screen"
-       width="330" />
-
-**Navigation flow**
-
-<img width="620" height="270" alt="Possible match1" src="https://github.com/user-attachments/assets/d1f640f7-8c91-478f-acaa-5887d9bc3a01" />
-
-<img width="497" height="847" alt="possible match2" src="https://github.com/user-attachments/assets/16b50340-f4d5-4c85-8dfb-4770399c576a" />
-
-**Quick Acces/Menu Bar**
