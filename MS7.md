@@ -38,7 +38,7 @@ The colour palette defined in MS6 was maintained in the current prototype.
 
 [The Navigation Patterns defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#25-navigational-patterns)
 
-**Native Prototype / Mockups**
+**Mockups**
 
 
 
