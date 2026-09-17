@@ -12,7 +12,7 @@
 The UI/UX aspects of the application were initially defined in MS6. These decisions were maintained.
 
 
-**Colour Palette**
+### Colour Palette
 
 [The Colour Palette defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#21-colour-palette-and-rationale)
 
@@ -25,20 +25,20 @@ The colour palette defined in MS6 was maintained in the current prototype.
 | Gray | #999799 | Represents neutrality, balance, stability, and professionalism. It helps create a clean interface without competing with the main elements. |
 | White | #FFFFFF | Associated with simplicity, cleanliness, clarity, and openness. It provides visual space and improves readability. |
 
-**Fonts**
+### Fonts
 
 [The fonts defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#22-fonts)
 
-**Icons and Images**
+### Icons and Images
 
 [The icons and images defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#23-icons-and-images)
 
 
-**Navigation Patterns**
+### Navigation Patters
 
 [The Navigation Patterns defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#25-navigational-patterns)
 
-**Mockups**
+### Mockups
 
 [Navigable Mockups](https://www.figma.com/proto/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=18-6&p=f&t=Bb1UDeeMmoVzZoRw-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A5&starting-point-node-id=18%3A6&show-proto-sidebar=1)
 
