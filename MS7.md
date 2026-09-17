@@ -20,10 +20,10 @@ The colour palette defined in MS6 was maintained in the current prototype.
 
 | Colour | Hex Code | Psychological Meaning |
 |--------|----------|-----------------------|
-| Primary colour | # |  |
-| Secondary colour | # |  |
-| Background | # |  |
-| Accent colour | # |  |
+| Yellow | #FFFC05 | Associated with optimism, attention, energy, and visibility. It helps important elements stand out and creates a friendly and dynamic feeling. |
+| Black | #000000 | Represents elegance, strength, authority, and sophistication. It provides strong contrast and helps emphasize important information and interface elements. |
+| Gray | #999799 | Represents neutrality, balance, stability, and professionalism. It helps create a clean interface without competing with the main elements. |
+| White | #FFFFFF | Associated with simplicity, cleanliness, clarity, and openness. It provides visual space and improves readability. |
 
 **Fonts**
 
