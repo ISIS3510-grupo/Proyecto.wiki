@@ -20,7 +20,7 @@ The colour palette defined in MS6 was maintained in the current prototype.
 
 | Colour | Hex Code | Psychological Meaning |
 |--------|----------|-----------------------|
-| Yellow | #FFFC05 | Associated with optimism, attention, energy, and visibility. It helps important elements stand out and creates a friendly and dynamic feeling. |
+| Yellow | #FFFC05 | Associated with optimism, attention, energy, and visibility. It helps important elements stand out and creates a friendly and dynamic feeling. Also since it is the emblematic color of the university we want users to evoke their sense of belonging at the university every time the access to the application.|
 | Black | #000000 | Represents elegance, strength, authority, and sophistication. It provides strong contrast and helps emphasize important information and interface elements. |
 | Gray | #999799 | Represents neutrality, balance, stability, and professionalism. It helps create a clean interface without competing with the main elements. |
 | White | #FFFFFF | Associated with simplicity, cleanliness, clarity, and openness. It provides visual space and improves readability. |
