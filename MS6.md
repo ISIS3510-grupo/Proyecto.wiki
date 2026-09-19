@@ -44,27 +44,26 @@ Its mainly used for text, some navigation elements, and the main actions of the 
 It was designated as the main color of the mobile application. It helps maintain a clean interface and avoid visual overload for the user. It also helps highlight the yellow and black elements.
 
 ### 2.2. Fonts
-<img src="https://github.com/user-attachments/assets/7ba20150-15f5-416d-9833-176b0577f416"
-       alt="Anaheim Medium"
-       width="700" />
 
-Anaheim Medium is mainly used in elements related to the Uniandes identity and in some headings. The intention is to give the application a distinctive element while maintaining a visual relationship with the typography used by the University in its mobile applications.
+The typography was selected to create a clear visual hierarchy, maintain readability on mobile screens, and preserve a visual connection with Universidad de los Andes. Each font has a specific purpose that helps users distinguish institutional headings, primary information, and supporting content.
 
----
+<img src="https://github.com/user-attachments/assets/7ba20150-15f5-416d-9833-176b0577f416" alt="Anaheim Medium" width="700" />
 
-<img src="https://github.com/user-attachments/assets/4469af4b-8900-46de-ac29-32d269fc5661"
-       alt="Inter Medium"
-       width="700" />
+Anaheim Medium is used for selected headings and elements associated with the Uniandes identity. Its distinctive geometric appearance gives the application a recognizable personality while maintaining a clean and modern style.
 
-Inter Medium is used for screen titles, main actions, and important states. Its purpose is to help users easily identify the section they are in and recognize which information has greater importance.
+The font helps institutional headings stand out from the rest of the interface. Its consistent use applies the Gestalt principle of similarity because users can associate this typography with high-level or identity-related sections. It is not used for long texts because its main purpose is to reinforce identity and attract attention.
 
----
+<img src="https://github.com/user-attachments/assets/4469af4b-8900-46de-ac29-32d269fc5661" alt="Inter Medium" width="700" />
 
-<img src="https://github.com/user-attachments/assets/49320e32-557f-4c0b-84db-1ee5fd8901fb"
-       alt="Inter Light"
-       width="700" />
+Inter Medium is used for screen titles, section headings, buttons, navigation labels, form labels, and important item states. Its visual weight helps users quickly recognize the current section, identify the main available actions, and distinguish information with greater importance.
 
-Inter Light is used for the general text and complementary information of the application. For example, descriptions, dates, locations, instructions, or additional details. Inter was chosen because it is a simple, clear and practical font, suitable for mobile screens. At the same time, it helps maintain visual consistency with the general typography used by the University.
+Its clear letterforms are suitable for digital interfaces and remain readable at different screen sizes. Using the same weight for elements with similar importance supports the Gestalt principle of similarity and creates a consistent visual hierarchy throughout the student and staff interfaces.
+
+<img src="https://github.com/user-attachments/assets/49320e32-557f-4c0b-84db-1ee5fd8901fb" alt="Inter Light" width="700" />
+
+Inter Light is used for general text and complementary information such as item descriptions, dates, locations, instructions, report details, and secondary labels. Its lighter weight keeps the interface visually clean while allowing users to read supporting information comfortably.
+
+The contrast between Inter Medium and Inter Light separates primary content from additional details without depending only on color. This supports the Gestalt principles of similarity and grouping because text elements with the same purpose share a consistent appearance and are easier to recognize across different screens.
 
 ### 2.3. Icons and Images
 <img src="https://github.com/user-attachments/assets/9943bbfa-9eb5-40d9-a569-2bd89932e989"
