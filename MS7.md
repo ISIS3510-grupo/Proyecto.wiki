@@ -41,6 +41,8 @@ The colour palette defined in MS6 was maintained in the current prototype.
 ### Mockups
 
 [Navigable Mockups](https://www.figma.com/proto/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=18-6&p=f&t=Bb1UDeeMmoVzZoRw-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A5&starting-point-node-id=18%3A6&show-proto-sidebar=1)
+
+
 [General Mockup](https://www.figma.com/design/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=16-5&t=2ELoAiWmCES5bxSo-1)
 
 
