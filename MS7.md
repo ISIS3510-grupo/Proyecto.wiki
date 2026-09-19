@@ -70,6 +70,16 @@ The typography defined in MS6 was applied consistently throughout the current pr
 
 [The Navigation Patterns defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#25-navigational-patterns)
 
+The navigation patterns defined in MS6 were applied consistently throughout the current prototype. Each pattern was selected according to the type of task, the relationship between screens, and the needs of students and staff. This helps users predict how the application works and complete their tasks with fewer unnecessary steps.
+
+| Navigation Pattern | Application and Rationale |
+|---|---|
+| **Bottom Navigation** | Bottom navigation provides permanent access to the main sections of each interface. Students can move between Home, Search, Alerts, and Profile, while staff members can access Dashboard, Search, Register, and Claims. This pattern was selected because these are frequent and equally important destinations. Their consistent position supports the Gestalt principle of similarity and helps users recognize the main structure of the application. |
+| **Hierarchical Navigation** | Hierarchical navigation is used when users move from general information to more specific content. For example, students navigate from the found-item catalog to an item and then to its details. Staff members move from the inventory to a specific record and then to its claim information. Back buttons allow users to return to the previous level and understand their position within the application. |
+| **Hub-and-Spoke Navigation** | The student Home screen and the staff Dashboard operate as central hubs from which users can start their most important tasks. Students can report an item, search the catalog, or review active reports. Staff members can register found items, search records, and review claims. This pattern groups related actions in one starting point and reduces the effort required to find the main functions. |
+| **Sequential Navigation** | Sequential navigation is used for processes that must be completed in a specific order. The claim process moves from reviewing a possible match to ownership verification and finally to pickup instructions. The found-item reporting process moves from the initial report to the form and then to the drop-off instructions. Clear primary buttons guide users to the next step and reduce errors or incomplete processes. |
+| **Tabs, Filters, and Categories** | Tabs, filters, and categories help users explore large amounts of information without leaving the current screen. Students can filter found items by category, date, or location. Staff members can switch between lost reports and found inventory or filter claims according to their status. This pattern supports the Gestalt principles of proximity and similarity by visually grouping related information and controls. |
+
 ### Mockups
 
 [Navigable Mockups](https://www.figma.com/proto/hTweDK54srJcSfwyhQAYIU/Moviles?node-id=18-6&p=f&t=Bb1UDeeMmoVzZoRw-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A5&starting-point-node-id=18%3A6&show-proto-sidebar=1)
