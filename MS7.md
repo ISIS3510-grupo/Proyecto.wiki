@@ -66,7 +66,7 @@ The typography defined in MS6 was applied consistently throughout the current pr
 [The icons and images defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#23-icons-and-images)
 
 
-### Navigation Patters
+### Navigation Patterns
 
 [The Navigation Patterns defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#25-navigational-patterns)
 
