@@ -1,11 +1,36 @@
 ## 1. Value Proposition
+
+Our value proposition states that we connect lost items with their owners in a safer and more efficient way, reducing uncertainty for students and giving staff a centralized and traceable process. The smart and CAS features are what make that proposition possible: without them the app would only be a digital version of the same manual process, where the student still has to ask and the staff member still has to remember.
+
 ---
 
 ### How do the smart features help us to generate value?
 
+| Smart feature | Value it generates | Who receives the value |
+|---|---|---|
+| **Automatic Matching** | Compares every new found-item report against all open lost-item reports using location, date, item type and description. The comparison that a staff member could only do by memory and for a handful of items is now done over the whole inventory, every time. This is what turns "the item is somewhere in the office" into "this specific item is probably yours". | Student and staff |
+| **Match Notifications** | Changes the process from *pull* to *push*. Today Nicolas has to go to the office, ask, and come back another day. With notifications the system contacts him the moment a candidate appears. This is the feature that directly removes the repeated trips identified in our Journey Map. | Student |
+| **Smart Ownership Verification** | Uses the private details the owner registered when reporting the item (marks, content, serial number) to validate a claim. Value here is not efficiency but **trust**: it lets the office hand over an item to a person it has never seen before, with evidence, and it protects the real owner from someone claiming a similar object. | Staff and student |
+
+Beyond each feature individually, the smart features generate value because they produce **information that did not exist before**. The current process only records that an item entered the office. Our matching engine produces data about *how long* a recovery takes, *which fields* make a match succeed, and *which categories* are lost the most, which is exactly what feeds the business questions and the VD Map of Sprint 1, and what makes the institutional subscription worth paying for.
+
 ---
 
 ### How do the CAS features help us to generate value?
+
+Our application is a Context Aware System: it captures the context in which an item is lost or found, and reacts to it. Value is generated at each of the five CAS components.
+
+| CAS component | In our solution | Value it generates |
+|---|---|---|
+| **Sensors** | Camera (photo of the item), location and date/time of the report, QR points distributed on campus, and device state (network and battery). | The context is captured **automatically and at the moment it happens**, instead of depending on the user's memory. This answers Santiago's problem directly: "he may forget useful details about where and when the object was found". More reliable context means a more precise match. |
+| **Storage** | Reports database, found-items inventory, claim records, and a local cache on the device. | Gives the university an institutional memory and traceability of every item, which the current paper-based process does not have. The local cache is what allows a student to fill in a report inside a building with poor coverage and have it sent later (Quality Scenario 1). |
+| **Processing** | The matching engine that compares lost and found reports, the ownership-verification logic, and the aggregations that answer our business questions. | This is where raw context becomes a decision. No person has to cross-check the inventory, and the office receives aggregated indicators instead of isolated records. |
+| **Actuators** | Push notifications for possible matches and status changes of a report. | The system acts on the user instead of waiting to be consulted. This is the component that actually eliminates the unnecessary trips and the uncertainty, which is the core of our value proposition. |
+| **GUI / User Interaction** | Role-based interface (student vs. administrator), campus map of found items, filters and categories in the catalog. | The same context is presented differently depending on who is looking at it: a student sees where an item appeared, an administrator sees the inventory and the pending claims. The map turns the location context into something the student can read at a glance. |
+
+The CAS features also generate value by letting the app **adapt to the context of the device**, not only to the context of the item. Because the app senses battery and connectivity state, it can reduce background match checking when the phone is low on battery and still deliver a high-confidence match notification (Quality Scenario 9), so the feature that gives the most value is also the one that survives the worst conditions.
+
+In summary, the **smart features** generate value by producing information and matches that nobody was producing before, and the **CAS features** generate value by capturing the context that makes those matches reliable and by acting on it at the right moment, for the right role.
 
 ## 2. UI/UX Design - Mockups
 
