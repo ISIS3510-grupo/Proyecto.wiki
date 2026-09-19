@@ -67,7 +67,7 @@ The typography defined in MS6 was applied consistently throughout the current pr
 
 #### Icons
 
-The icons defined in MS6 were, for the most part, maintained consistently throughout the current prototype.  9 of the 14 symbols we defined are used, namely: the search magnifying glass, home icon, check mark, support icon, image icon, profile icon, lock for authentication or private information, plus sign for registering items, and navigation arrows.
+The icon set defined in MS6 served as the basis for the current prototype, and the icons selected for the implemented screens were used consistently throughout the interface. These include the search magnifying glass, home icon, check mark, support icon, image icon, profile icon, lock for authentication or private information, plus sign for registering items, and navigation arrows.
 
 From a psychological perspective, the use of familiar symbols reduces the cognitive effort required for a user to understand the interface. This supports the principle of recognition rather than recall, because users can associate an icon with an action they already know from other applications. For example, the home symbol is used to represent the application’s main screen.
 
