@@ -29,6 +29,14 @@ The colour palette defined in MS6 was maintained in the current prototype.
 
 [The fonts defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#22-fonts)
 
+The typography defined in MS6 was applied consistently throughout the current prototype to preserve the visual identity of the application, improve readability, and establish a clear hierarchy between institutional headings, primary information, and supporting content.
+
+| Font | Application and Rationale |
+|------|----------------------------|
+| **Anaheim Medium** | Anaheim Medium is used for selected headings and elements associated with the Uniandes identity. Its geometric appearance gives the application a distinctive and modern personality while maintaining a visual relationship with the University. Its consistent use supports the Gestalt principle of similarity because users can associate this typography with institutional and high-level sections of the interface. |
+| **Inter Medium** | Inter Medium is used for screen titles, section headings, buttons, navigation labels, form labels, and important item states. Its visual weight highlights primary information and helps users quickly identify the current section and the main available actions. It supports similarity and visual hierarchy because elements with the same importance use a consistent typographic treatment across the student and staff interfaces. |
+| **Inter Light** | Inter Light is used for descriptions, dates, locations, instructions, report details, and secondary labels. Its lighter weight keeps the interface clean and readable without competing with titles or primary actions. The contrast between Inter Medium and Inter Light supports the Gestalt principles of similarity and grouping by helping users distinguish primary content from complementary information. |
+
 ### Icons and Images
 
 [The icons and images defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#23-icons-and-images)
