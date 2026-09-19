@@ -5,7 +5,8 @@ Our value proposition states that we connect lost items with their owners in a s
 ---
 
 ### How do the smart features help us to generate value?
-feature #1 (Proximity-Based Object Recovery Alerts): This feature automatically detects when a user is physically near the lost-and-found office (holding their item) so sends an immediate notification that informs them their object is ready for retrieval. It significantly enhances the application's value by transforming passive status tracking into a proactive retrieval experience, eliminating the need for manual status checks or wasted trips and directly accelerating the recovery process.
+Feature #1 (Proximity-Based Object Recovery Alerts): This feature automatically detects when a user is physically near the lost-and-found office (holding their item) so sends an immediate notification that informs them their object is ready for retrieval. It significantly enhances the application's value by transforming passive status tracking into a proactive retrieval experience, eliminating the need for manual status checks or wasted trips and directly accelerating the recovery process.
+Feature #2 (Context-Assisted Item Reporting):This feature streamlines the reporting process for students finding lost items by auto-filling precise location details using ambient Wi-Fi access points and GPS coordinates where they are reporting the lost item. It adds substantial value to the ecosystem by drastically lowering the friction to report found items, which encourages widespread crowdsourced participation and yields higher-quality, accurate location data without interrupting students' daily routines.
 
 | Smart feature | Value it generates | Who receives the value |
 |---|---|---|
