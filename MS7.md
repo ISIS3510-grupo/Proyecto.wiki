@@ -65,6 +65,21 @@ The typography defined in MS6 was applied consistently throughout the current pr
 
 [The icons and images defined in MS6 was maintained in the current prototype](https://github.com/ISIS3510-grupo/Proyecto/wiki/MS6#23-icons-and-images)
 
+#### Icons
+
+The icons defined in MS6 were, for the most part, maintained consistently throughout the current prototype. 9 of the 14 symbols we originally defined are used: the search magnifying glass, home icon, check mark, support icon, image icon, profile icon, lock for authentication or private information, plus sign for registering items, and navigation arrows.
+
+From a psychological perspective, the use of familiar symbols reduces the cognitive effort required for a user to understand the interface. This supports the principle of recognition rather than recall, because users can associate an icon with an action they already know from other applications. For example, the home symbol is used to represent the application’s main screen.
+
+This also supports the Gestalt principles of Similarity and Proximity, since the icons share a consistent visual style and each one is placed close to the labels, buttons, or actions it represents. Another principle applied is Figure-Ground, due to the contrast between the icons and the interface background, which makes interactive elements easier to identify.
+
+#### Images
+
+The two image formats defined in MS6 were maintained consistently in the current prototype. Square images are mainly used as previews of items in lists, reports, inventories, and claims. On the other hand, rectangular images allow users to examine an item in greater detail.
+
+From a psychological perspective, these two image formats support visual recognition, since they allow users to observe characteristics such as shape, color, brand, or distinctive details of an item, instead of relying only on written descriptions.
+
+These image formats also support the Gestalt principles of Similarity and Proximity. The consistent dimensions and presentation of the images support the principle of Similarity, while placing each image next to the item name, location, date, status, or description applies the principle of Proximity, making the image and its related information be perceived as part of the same element or group. Finally, the principle of Figure-Ground is also reinforced by clearly separating the image containers from the rest of the interface.
 
 ### Navigation Patterns
 
