@@ -55,63 +55,31 @@ The architectural design is divided into three parts:
 
 ## 3.a. Architecture: Overall System Structure and Components
 
-CampusFind follows a client-backend architecture with two independent mobile implementations: one developed in Flutter/Dart and another in native Android with Kotlin. Both applications implement the same CampusFind functionality, including student and administrative flows, and communicate with the same Firebase backend.
+### Architectural Pattern: MVVM
 
-At the mobile level, the applications are organized into presentation components, application logic, and data/service components.
+CampusFind follows the **Model-View-ViewModel (MVVM)** architectural pattern. The project uses a shared architecture, backend, data model, and application logic organization.
 
-The **presentation layer** contains the screens and navigation used by students and administrators.
+MVVM separates the system into three main responsibilities:
 
-The **application logic** handles processes such as authentication, role validation, biometric access, lost and found reports, matching, analytics, and location-related functionality.
+- **View:** Displays information, receives user interactions, and renders the state provided by the ViewModel. It includes the student and administrator interfaces such as authentication, reports, matching, inventory, and claims.
 
-The **data and service layer** communicates with Firebase, device capabilities, and external services.
+- **ViewModel:** Manages screen state and coordinates application operations. It communicates with repositories and services and handles states such as loading, success, empty, and error.
 
-Firebase acts as the shared backend of CampusFind. Firebase Authentication manages user sessions, while Cloud Firestore stores the shared application information. Both mobile implementations use the same collections and field definitions so that Flutter and Kotlin operate over the same data model.
+- **Model:** Contains the domain models, repositories, services, and business logic. It is responsible for accessing persistent data and executing application functionality such as authentication, report management, matching, analytics, and claim processing.
 
-Firebase Storage is used for item images, while Firestore Security Rules restrict access according to the authenticated user and their role.
+The Model communicates with the system infrastructure, which includes **Firebase Authentication, Cloud Firestore, Firebase Storage, device capabilities such as camera, GPS and biometrics, and external services such as Google Maps, email, and SMS**.
 
-The main persistent components include:
-
-- Users
-- Lost reports
-- Found items
-- Report status events
-- Possible matches
-- Claims
-- Notifications
-- Performance metrics
-- Lost and Found office locations
-- Application configuration
-
-When information contains sensitive verification data, public and private information is stored separately so that access can be restricted.
-
-CampusFind also interacts with capabilities provided by the mobile device, including:
-
-- Camera
-- GPS and location services
-- Biometric sensors such as fingerprint or compatible facial recognition
-
-External services such as Google Maps are used when functionalities require location visualization or directions. Other external services can also support notifications.
-
-This architecture allows the Flutter and Kotlin applications to evolve independently while maintaining a shared backend, data contract, authentication system, and security model.
-
-### Overall System Architecture Diagram
+### Overall MVVM Architecture Diagram
 
 <p align="center">
-  (<img width="1362" height="961" alt="CampusFind_Architecture-Overall System Architecture" src="https://github.com/user-attachments/assets/b92d36b3-b562-4586-a6e4-6e9f51c22574" />)
+  <img width="931" alt="CampusFind MVVM Architecture"
+       src="https://github.com/user-attachments/assets/f749dd6d-38a1-42b8-8e72-bfb6c8936a3d" />
 </p>
 
 <p align="center">
-  <b>Figure 1. CampusFind overall system architecture.</b>
+  <b>Figure 2. CampusFind overall architecture using MVVM.</b>
 </p>
 
 ### Rationale
 
-The architecture uses two independent mobile clients that implement the same CampusFind application while sharing a single Firebase backend and data contract. This avoids duplicating backend infrastructure and ensures that both implementations use the same persistent information, authentication infrastructure, and access-control rules.
-
-Device-dependent capabilities such as the camera, GPS, and biometric authentication remain in the mobile applications because they depend directly on the device and operating system. Shared information, persistence, authentication, and security are centralized through Firebase.
-
-The separation between presentation, application logic, and data/services also reduces coupling between the user interface and infrastructure-specific functionality.
-
----
-
-# 4. List of implemented features
+MVVM was selected to separate the user interface from application state, business logic, and data access. This separation improves maintainability and allows each component to evolve independently while keeping a clear communication flow between the interface, application logic, and shared infrastructure.
