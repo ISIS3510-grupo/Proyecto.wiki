@@ -97,7 +97,7 @@ This architecture allows the Flutter and Kotlin applications to evolve independe
 ### Overall System Architecture Diagram
 
 <p align="center">
-  ![alt](<img width="1362" height="961" alt="CampusFind_Architecture-Overall System Architecture" src="https://github.com/user-attachments/assets/b92d36b3-b562-4586-a6e4-6e9f51c22574" />)
+  (<img width="1362" height="961" alt="CampusFind_Architecture-Overall System Architecture" src="https://github.com/user-attachments/assets/b92d36b3-b562-4586-a6e4-6e9f51c22574" />)
 </p>
 
 <p align="center">
