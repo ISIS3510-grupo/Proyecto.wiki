@@ -100,6 +100,7 @@ MVVM was selected to separate the user interface from application state, busines
 
 ## 3.b. Architecture design: interaction and communication between components
 
+### Kotlin
 In the Kotlin application, the user interacts with Jetpack Compose screens, which delegate actions and state management to ViewModels. The ViewModels coordinate the application logic and communicate with repositories or services responsible for accessing Firebase Authentication, Cloud Firestore, device sensors, and external services.
 
 For data that must remain synchronized with the backend, the application uses Firestore listeners. When data changes in Firestore, the corresponding data source or service receives the update and propagates it to the ViewModel. The ViewModel updates its state, causing the Compose UI to recompose automatically.
@@ -115,6 +116,8 @@ The general interaction flow is:
 7. Jetpack Compose renders the updated state.
 
 This communication model is used in flows such as authentication, lost-report visualization, possible-match monitoring, notifications, and location-aware reporting
+
+<img width="1032" height="272" alt="Image" src="https://github.com/user-attachments/assets/7b53e44b-2b55-4a21-b8a1-f579d168b28b" />
 
 ## 3.c. Design Patterns and Architectural Tactics
 
@@ -137,21 +140,17 @@ The Strategy Pattern was used to separate the matching algorithm from the servic
 
 ### Observer Pattern – Alex Pérez
 
-The Observer Pattern was implemented to keep the Kotlin application synchronized with changes in Firestore without requiring the user to manually refresh the interface.
+The Observer Pattern was implemented in the Kotlin application to keep the UI synchronized with changes in Firestore without requiring manual refreshes.
 
-The pattern is used in features that depend on data that may change asynchronously, such as possible matches, notifications, and lost-item reports.
+It is used in features such as possible matches and notifications. `PossibleMatchesViewModel` observes the matches associated with a lost report through a Firestore snapshot listener. When a match is created, modified, or removed, the listener receives the updated data and the ViewModel updates its state.
 
-In the possible-match flow, `PossibleMatchesViewModel` requests the observation of matches associated with a specific lost report. The data source registers a Firestore snapshot listener. Whenever a match is created, modified, or removed, Firestore notifies the listener and the updated list is propagated to the ViewModel.
+Jetpack Compose observes this state and automatically recomposes the affected UI, displaying the latest information.
 
-The ViewModel stores the new state and exposes values such as `matches` and `matchCount`. Because Jetpack Compose observes this state, the corresponding UI is automatically recomposed and displays the updated information.
-
-This implementation follows the Observer Pattern because Firestore acts as the observable source of changes, while the registered listener behaves as the observer that reacts whenever the underlying data changes.
+<img width="1002" height="177" alt="Image" src="https://github.com/user-attachments/assets/688d5762-78fd-4b3f-a7a5-04f667d995e9" />
 
 **Rationale:**
 
-The Observer Pattern was selected because possible matches and notifications may change after the user has already opened the application. Polling Firestore repeatedly would introduce unnecessary requests and delay updates.
-
-Using snapshot listeners allows CampusFind to react automatically to relevant changes and keep the interface synchronized with the backend. It also reduces coupling between the UI and the data source, since the screen does not need to know when or how Firestore changes occur.
+The Observer Pattern was selected because possible matches can change asynchronously. Firestore listeners allow the application to react automatically to these changes, avoiding repeated polling and keeping the UI synchronized with the backend.
 
 # 4. Features
 
