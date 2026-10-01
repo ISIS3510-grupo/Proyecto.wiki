@@ -83,3 +83,18 @@ The Model communicates with the system infrastructure, which includes **Firebase
 ### Rationale
 
 MVVM was selected to separate the user interface from application state, business logic, and data access. This separation improves maintainability and allows each component to evolve independently while keeping a clear communication flow between the interface, application logic, and shared infrastructure.
+
+# 4. Features
+
+
+| App | Implemented feature | Responsible |
+|---|---|---|
+| Flutter | Student sign-in and session access | Emilio Zea |
+| Flutter | Biometric session verification | Emilio Zea |
+| Flutter | Active lost report and possible match display on the Home screen | Emilio Zea |
+| Flutter | Smart Lost–Found Matching | Emilio Zea |
+| Flutter | Possible Match Alert screen (S08) | Emilio Zea |
+| Flutter | Staff access to the Analytics Dashboard | Emilio Zea |
+| Flutter | Report Bottleneck analytics visualization | Emilio Zea |
+| Flutter | Drop-off Instructions screen (S12) | Emilio Zea |
+| Flutter | Directions to the Lost & Found location through Google Maps | Emilio Zea |
