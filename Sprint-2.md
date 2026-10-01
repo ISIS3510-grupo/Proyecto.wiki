@@ -98,3 +98,4 @@ MVVM was selected to separate the user interface from application state, busines
 | Flutter | Report Bottleneck analytics visualization | Emilio Zea |
 | Flutter | Drop-off Instructions screen (S12) | Emilio Zea |
 | Flutter | Directions to the Lost & Found location through Google Maps | Emilio Zea |
+| Flutter | Report Registration Time analytics visualization | Emilio Zea |
