@@ -250,3 +250,46 @@ The closing hypothetical ("would something like that work for you?") produced ag
 Based on Daniel's interview with Mariana Salomé Hernández (see [Daniel's page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#interview-mariana-salom%C3%A9-hern%C3%A1ndez)).
 
 <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/EmpathyMap-Salome-Jhostin.png" width="800" />
+
+# Design Patterns used in Features
+
+## Repository Pattern
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint2-Repository-Jhostin.png" width="1000" />
+
+**Figure.** Repository pattern in the lost report feature of the Flutter app (`lib/features/reports`).
+
+The screen (`ReportLostItemScreen`) only talks to its ViewModel (`ReportLostItemController`), and the ViewModel only knows the `LostReportRepository` interface: `getCategories()`, `getMyActiveReports()`, `submit(draft)` and `syncPending()`. `LostReportRepositoryImpl` is the only class that knows where the data really goes:
+
+- `FirestoreReportDataSource`: writes `lostReports` and `lostReportPrivate` in one batch, following the shared contract in `Proyecto/firebase/schema.md`.
+- `ReportPhotoStorage`: uploads the photo to Firebase Storage (`lostReports/{reportId}.jpg`).
+- `PendingReportStore`: keeps the reports created without a connection on the device.
+- `ConnectivityService`: says whether the device has a network.
+
+`submit(draft)` returns a `SubmitResult` with the status `submitted` or `queuedOffline`. The screen shows one message or the other without knowing whether the report went to Firestore or to the local queue.
+
+**Rationale:** the lost report has three possible destinations (Firestore, Storage and the offline queue) and an order imposed by the security rules: report first, then photo, then `photoPath`. Keeping that logic in one repository leaves the screen and the ViewModel free of Firebase code, so new behavior (the photo, then the offline queue) was added without changing the screen's flow. It also makes the feature testable: the widget tests inject `FakeLostReportRepository`, and the repository tests use fakes of the data source, the storage, the queue and the connectivity, so none of them need Firebase or a real network.
+
+## Feature: Report lost item
+
+The student fills in item, category, description and place, plus an optional private verification detail that only the owner and Lost & Found staff can read (`lostReportPrivate`). The report id is generated on the device, so a retry reuses the same document.
+
+- Pattern: Repository (see above).
+- Code: `lib/features/reports/` in CampusFind_Flutter.
+
+## Feature: Camera photo of the lost item
+
+Sensor feature. The student can take a photo with the camera (`image_picker`, resized to 1280 px). `LostReportRepositoryImpl` creates the report, uploads the photo through `ReportPhotoStorage` and then saves its Storage path in `photoPath`. If only the photo fails, the report is kept and the photo is retried later.
+
+- Pattern: Repository. The camera is behind a `PhotoPicker` interface, so the tests use a fake camera.
+
+## Feature: Connectivity-aware submission (offline queue)
+
+Context-aware feature. Without a connection, or if Firestore does not answer within 10 seconds, the repository saves the report in `PendingReportStore` (SharedPreferences, with a copy of the photo) and returns `queuedOffline`. `PendingReportSync` calls `syncPending()` when the connection returns or the student signs in, and retries after 5, 15, 30 and 60 seconds. Because each queued report keeps its id, a retry never creates a duplicate.
+
+- Pattern: Repository. The screen does not change between online and offline; only the repository decides where the report goes.
+- Tested end to end with Maestro (`.maestro/offline_queue.yaml`): airplane mode, report queued, report sent after reconnecting.
+
+## BQ: Which app features are used most frequently by students?
+
+Type 3. Every time a student uses a Home action or sends a report, the Flutter app writes an event to `featureUsageEvents` (`uid`, `feature`, `platform`, `occurredAt`). A scheduled Cloud Function (`aggregateFeatureUsage`, every hour) counts the events per feature (total, last 7 days and by platform) and writes the ranking to `analytics/featureUsage`.

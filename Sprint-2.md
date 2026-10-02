@@ -10,7 +10,7 @@ Each member of the team is responsible for implementing at least one Business Qu
 
 | Team Member | Business Question | Type | Rationale | Implementation |
 |---|---|---|---|---|
-| Jhostin |  |  |  |  |
+| [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students) | Which app features are used most frequently by students? | Type 3 | Shows which parts of the student app bring value and which ones are ignored, so the team can prioritize, improve or remove features with real usage data. | The Flutter app records a `featureUsageEvents` event each time a student uses a feature. An hourly Cloud Function aggregates the events per feature (total, last 7 days, by platform) into `analytics/featureUsage`. |
 | Camilo |  |  |  |  |
 | Sofia | What percentage of students review a possible match after receiving a notification?  | Type 3 |  |  |
 | Daniel |  |  |  |  |
@@ -138,6 +138,10 @@ The `MatchingStrategy` interface defines the operation required to calculate a m
 **Rationale:**  
 The Strategy Pattern was used to separate the matching algorithm from the service responsible for finding possible matches. `MatchingService` depends on the `MatchingStrategy` interface instead of directly depending on `BasicMatchingStrategy`. This allows the matching algorithm to be replaced or modified without changing the rest of the matching flow. For example, a future strategy could use different weights or additional item characteristics while keeping the same `MatchingService`. This design also improves testability because different strategy implementations can be injected when needed.
 
+### Repository Pattern – Jhostin Sánchez
+
+Implemented in the Flutter lost report feature: the screen and its ViewModel depend only on the `LostReportRepository` interface, while `LostReportRepositoryImpl` decides whether a report goes to Firestore, Firebase Storage or the offline queue. The diagram, the participating classes and the rationale are on [Jhostin's page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#repository-pattern).
+
 ### Observer Pattern – Alex Pérez
 
 The Observer Pattern was implemented in the Kotlin application to keep the UI synchronized with changes in Firestore without requiring manual refreshes.
@@ -182,3 +186,7 @@ The Observer Pattern was selected because possible matches can change asynchrono
 | Flutter | Possible match count per lost report (Type 2 BQ) | [Sofia](url)|
 | Flutter | Android notification when a new possible match is detected |[Sofia](url)|
 | Backend / External Service/ Flutter | Email notification infrastructure using Firebase Functions and Resend | [Sofia](url)|
+| Flutter | Report lost item with optional private verification detail | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-report-lost-item) |
+| Flutter | Camera photo of the lost item (Sensor) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-camera-photo-of-the-lost-item) |
+| Flutter | Connectivity-aware submission with offline queue (Context-aware) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-connectivity-aware-submission-offline-queue) |
+| Flutter / Backend | Feature usage events and hourly aggregation (Type 3 BQ) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students) |
