@@ -288,6 +288,27 @@ The Observer Pattern was selected because possible matches are dynamic and async
 
 Firestore snapshot listeners allow the application to react automatically to these changes, avoiding repeated polling and keeping the ViewModel and UI synchronized with the backend. This provides a more reactive and efficient experience for the user.
 
-Este ya explica qué observa qué, dónde está el listener, qué actualiza el ViewModel y por qué lo usamos, pero sin extenderse demasiado.
+# Student authentication with Uniandes email validation
 
+The Kotlin application authenticates users through Firebase Authentication and validates that the account belongs to the Uniandes domain. After authentication, the application retrieves the current user UID and uses it to load the corresponding user document from Firestore. The user role is then used to determine the appropriate navigation flow. This allows the application to separate student and administrator functionality.
+
+# GPS-based location acquisition for lost-item reporting
+
+The lost-item report flow integrates the device GPS to obtain the user’s current latitude and longitude. The application requests runtime location permissions and uses the Android location services to retrieve the device position. These coordinates are incorporated into the lost report flow and can later be associated with a campus location. This avoids requiring the user to manually enter raw coordinates.
+
+# Context-aware campus location suggestion
+
+The application uses the current GPS coordinates as contextual information to suggest a relevant campus location during lost-item reporting. The location obtained from the device is processed by the corresponding ViewModel and compared with known campus locations. Based on this context, the UI can provide a more appropriate location suggestion. This reduces manual input and makes the report creation process more efficient.
+
+# Possible match count per lost report – Type 2 BQ
+
+This functionality answers the Type 2 Business Question by calculating the number of possible matches associated with each lost report. PossibleMatchesDataSource observes the corresponding Firestore match data, while PossibleMatchesViewModel maintains the current list and exposes the match count to the UI. Jetpack Compose observes this state and updates the displayed count automatically when the backend data changes.
+
+# Android notification when a new possible match is detected
+
+The Kotlin application provides native Android notifications when a new possible match is detected for a student’s lost report. The notification flow is connected to the match/notification data stored in Firestore and is handled by the Android application. When a relevant notification is detected, the system displays a native notification to the user. This allows new matches to be surfaced without requiring the student to manually open the application.
+
+# Email notification infrastructure using Firebase Functions and Resend
+
+The backend includes an external email notification flow implemented with Firebase Cloud Functions and Resend. A Cloud Function reacts to the creation of a possible-match notification in Firestore, retrieves the recipient information from users/{recipientUid}, and sends the corresponding email through Resend. The Resend API key is stored securely using Firebase Secret Manager, keeping credentials outside the source code.
 
