@@ -12,7 +12,7 @@ Each member of the team is responsible for implementing at least one Business Qu
 |---|---|---|---|---|
 | Jhostin |  |  |  |  |
 | Camilo |  |  |  |  |
-| Sofia |  |  |  |  |
+| Sofia | What percentage of students review a possible match after receiving a notification?  |  |  |  |
 | Daniel |  |  |  |  |
 | Emilio |  |  |  |  |
 | Alex | What types of unclaimed items at the end of the semester have the potential for donation to external organizations? | Type 4 | This BQ helps identify unclaimed items that could be donated instead of remaining indefinitely in storage. It supports better inventory management and allows the university to make use of items that are no longer likely to be claimed. | The analysis uses lost-and-found inventory data such as item category, status, date, condition, and whether the item remains unclaimed at the end of the semester. These records are processed through the analytics pipeline to identify categories of items with donation potential. |
@@ -179,4 +179,6 @@ The Observer Pattern was selected because possible matches can change asynchrono
 | Flutter | GPS-based location acquisition for lost-item reporting | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#feature-gps-location-and-location-aware-reporting) |
 | Flutter | Context-aware campus location suggestion | [Sofia](url)|
 | Flutter | Student authentication with Uniandes email validation | [Sofia](url)|
+| Flutter | Possible match count per lost report (Type 2 BQ) | [Sofia](url)|
+| Flutter | Android notification when a new possible match is detected |[Sofia](url)|
 | Backend / External Service/ Flutter | Email notification infrastructure using Firebase Functions and Resend | [Sofia](url)|
