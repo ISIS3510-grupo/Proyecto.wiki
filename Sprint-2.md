@@ -12,7 +12,7 @@ Each member of the team is responsible for implementing at least one Business Qu
 |---|---|---|---|---|
 | Jhostin |  |  |  |  |
 | Camilo |  |  |  |  |
-| Sofia | What percentage of students review a possible match after receiving a notification?  |  |  |  |
+| Sofia | What percentage of students review a possible match after receiving a notification?  | Type 3 |  |  |
 | Daniel |  |  |  |  |
 | Emilio |  |  |  |  |
 | Alex | What types of unclaimed items at the end of the semester have the potential for donation to external organizations? | Type 4 | This BQ helps identify unclaimed items that could be donated instead of remaining indefinitely in storage. It supports better inventory management and allows the university to make use of items that are no longer likely to be claimed. | The analysis uses lost-and-found inventory data such as item category, status, date, condition, and whether the item remains unclaimed at the end of the semester. These records are processed through the analytics pipeline to identify categories of items with donation potential. |
