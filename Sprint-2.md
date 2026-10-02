@@ -142,19 +142,7 @@ The Strategy Pattern was used to separate the matching algorithm from the servic
 
 Implemented in the Flutter lost report feature: the screen and its ViewModel depend only on the `LostReportRepository` interface, while `LostReportRepositoryImpl` decides whether a report goes to Firestore, Firebase Storage or the offline queue. The diagram, the participating classes and the rationale are on [Jhostin's page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#repository-pattern).
 
-### Observer Pattern – Alex Pérez
-
-The Observer Pattern was implemented in the Kotlin application to keep the UI synchronized with changes in Firestore without requiring manual refreshes.
-
-It is used in features such as possible matches and notifications. `PossibleMatchesViewModel` observes the matches associated with a lost report through a Firestore snapshot listener. When a match is created, modified, or removed, the listener receives the updated data and the ViewModel updates its state.
-
-Jetpack Compose observes this state and automatically recomposes the affected UI, displaying the latest information.
-
-<img width="1002" height="177" alt="Image" src="https://github.com/user-attachments/assets/688d5762-78fd-4b3f-a7a5-04f667d995e9" />
-
-**Rationale:**
-
-The Observer Pattern was selected because possible matches can change asynchronously. Firestore listeners allow the application to react automatically to these changes, avoiding repeated polling and keeping the UI synchronized with the backend.
+[Alex - Observer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#design-pattern---observer)
 
 # 4. Features
 
