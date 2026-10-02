@@ -271,3 +271,23 @@ Overall, the interview showed that the main problem is the difficulty of finding
 
 # Emphaty Map
 <img width="691" height="1080" alt="Image" src="https://github.com/user-attachments/assets/e578e919-0500-42ff-9ded-19d6bc77c371" />
+
+# Design Pattern - Observer 
+
+The Observer Pattern was implemented in the Kotlin application to keep the UI synchronized with asynchronous changes in Firestore without requiring manual refreshes.
+
+It is mainly used in the possible matches functionality. PossibleMatchesDataSource registers a Firestore snapshot listener for the matches associated with a specific reportId. This listener remains active and reacts whenever a match is created, updated, or removed.
+
+When Firestore detects a change, the updated matches are propagated to PossibleMatchesViewModel, which updates its state, including the list of matches and the corresponding match count. Jetpack Compose observes this state and automatically recomposes the affected UI, displaying the latest information to the user.
+
+<img width="1002" height="177" alt="Image" src="https://github.com/user-attachments/assets/688d5762-78fd-4b3f-a7a5-04f667d995e9" />
+
+**Rationale**
+
+The Observer Pattern was selected because possible matches are dynamic and asynchronous. A lost report can receive new matches after it has already been created, so using a one-time query would not be enough to keep the information updated.
+
+Firestore snapshot listeners allow the application to react automatically to these changes, avoiding repeated polling and keeping the ViewModel and UI synchronized with the backend. This provides a more reactive and efficient experience for the user.
+
+Este ya explica qué observa qué, dónde está el listener, qué actualiza el ViewModel y por qué lo usamos, pero sin extenderse demasiado.
+
+
