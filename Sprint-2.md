@@ -142,7 +142,9 @@ The Strategy Pattern was used to separate the matching algorithm from the servic
 
 Implemented in the Flutter lost report feature: the screen and its ViewModel depend only on the `LostReportRepository` interface, while `LostReportRepositoryImpl` decides whether a report goes to Firestore, Firebase Storage or the offline queue. The diagram, the participating classes and the rationale are on [Jhostin's page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#repository-pattern).
 
-[Alex - Observer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#design-pattern---observer)
+### Observer Pattern – Alex Pérez
+
+The full explanation, diagram, participating classes, and rationale are on [Alex - Observer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#design-pattern---observer)
 
 # 4. Features
 
