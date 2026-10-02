@@ -175,8 +175,8 @@ The Observer Pattern was selected because possible matches can change asynchrono
 | Kotlin | Student Profile with user and lost-report data loaded from Firestore | Alex |
 | Kotlin | Lost Report Detail with dynamic Firestore data | Alex |
 | Kotlin | Real-time possible match updates using Firestore listeners | Alex |
-| Backend / External Service | Email notification infrastructure using Firebase Functions and Resend | Alex |
+| Backend / External Service/ Kotlin| Email notification infrastructure using Firebase Functions and Resend | Alex |
 | Flutter | GPS-based location acquisition for lost-item reporting | Sofia |
 | Flutter | Context-aware campus location suggestion | Sofia |
 | Flutter | Student authentication with Uniandes email validation | Sofia |
-| Flutter | Email notification infrastructure using Firebase Functions and Resend | Sofia |
+| Backend / External Service/ Flutter | Email notification infrastructure using Firebase Functions and Resend | Sofia |
