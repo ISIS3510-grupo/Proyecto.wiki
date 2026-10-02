@@ -161,15 +161,12 @@ The full explanation, diagram, participating classes, and rationale are on [Alex
 | Flutter | Drop-off Instructions screen (S12) | Emilio Zea |
 | Flutter | Directions to the Lost & Found location through Google Maps | Emilio Zea |
 | Flutter | Report Registration Time analytics visualization | Emilio Zea |
-| Kotlin | Student authentication with Uniandes email validation | Alex|
-| Kotlin | GPS-based location acquisition for lost-item reporting | Alex |
-| Kotlin | Context-aware campus location suggestion | Alex |
-| Kotlin | Possible match count per lost report (Type 2 BQ) | Alex |
-| Kotlin | Android notification when a new possible match is detected | Alex |
-| Kotlin | Student Profile with user and lost-report data loaded from Firestore | Alex |
-| Kotlin | Lost Report Detail with dynamic Firestore data | Alex |
-| Kotlin | Real-time possible match updates using Firestore listeners | Alex |
-| Backend / External Service/ Kotlin| Email notification infrastructure using Firebase Functions and Resend | Alex |
+| Kotlin | Student authentication with Uniandes email validation | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#student-authentication-with-uniandes-email-validation) |
+| Kotlin | GPS-based location acquisition for lost-item reporting | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#gps-based-location-acquisition-for-lost-item-reporting) |
+| Kotlin | Context-aware campus location suggestion | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#context-aware-campus-location-suggestion) |
+| Kotlin | Possible match count per lost report (Type 2 BQ) | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#possible-match-count-per-lost-report--type-2-bq) |
+| Kotlin | Android notification when a new possible match is detected | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#android-notification-when-a-new-possible-match-is-detected) |
+| Backend / External Service/ Kotlin| Email notification infrastructure using Firebase Functions and Resend | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#email-notification-infrastructure-using-firebase-functions-and-resend) |
 | Flutter | GPS-based location acquisition for lost-item reporting | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#feature-gps-location-and-location-aware-reporting) |
 | Flutter | Context-aware campus location suggestion | [Sofia](url)|
 | Flutter | Student authentication with Uniandes email validation | [Sofia](url)|
