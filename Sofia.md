@@ -463,7 +463,7 @@ https://github.com/user-attachments/assets/9b732faf-2b40-4aaa-8944-519605aa1e7f
 
 <img width="800" height="500" alt="Diagrama en blanco(3)" src="https://github.com/user-attachments/assets/c138d23a-0747-43f8-9c4e-b6ce4fcb5875" />
 
-## Designs Patterns used in Features
-# Feature: gps-location and location-aware-reporting
-<img width="1562" height="1246" alt="Diagrama en blanco(4)" src="https://github.com/user-attachments/assets/80f72972-605f-4616-87fe-21fc1dddc0b4" />
+# Designs Patterns used in Features
+## Feature: gps-location and location-aware-reporting
+<img width="800" height="900" alt="Diagrama en blanco(4)" src="https://github.com/user-attachments/assets/80f72972-605f-4616-87fe-21fc1dddc0b4" />
 
