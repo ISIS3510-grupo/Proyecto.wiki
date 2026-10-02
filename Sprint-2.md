@@ -167,7 +167,7 @@ The Observer Pattern was selected because possible matches can change asynchrono
 | Flutter | Drop-off Instructions screen (S12) | Emilio Zea |
 | Flutter | Directions to the Lost & Found location through Google Maps | Emilio Zea |
 | Flutter | Report Registration Time analytics visualization | Emilio Zea |
-| Kotlin | Student authentication with Uniandes email validation | Alex |
+| Kotlin | Student authentication with Uniandes email validation | Alex|
 | Kotlin | GPS-based location acquisition for lost-item reporting | Alex |
 | Kotlin | Context-aware campus location suggestion | Alex |
 | Kotlin | Possible match count per lost report (Type 2 BQ) | Alex |
@@ -175,4 +175,8 @@ The Observer Pattern was selected because possible matches can change asynchrono
 | Kotlin | Student Profile with user and lost-report data loaded from Firestore | Alex |
 | Kotlin | Lost Report Detail with dynamic Firestore data | Alex |
 | Kotlin | Real-time possible match updates using Firestore listeners | Alex |
-| Backend / External Service | Email notification infrastructure using Firebase Functions and Resend | Alex / Sofia |
+| Backend / External Service | Email notification infrastructure using Firebase Functions and Resend | Alex |
+| Flutter | GPS-based location acquisition for lost-item reporting | Sofia |
+| Flutter | Context-aware campus location suggestion | Sofia |
+| Flutter | Student authentication with Uniandes email validation | Sofia |
+| Flutter | Email notification infrastructure using Firebase Functions and Resend | Sofia |
