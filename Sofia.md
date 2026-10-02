@@ -467,3 +467,4 @@ https://github.com/user-attachments/assets/9b732faf-2b40-4aaa-8944-519605aa1e7f
 ## Feature: gps-location and location-aware-reporting
 <img width="800" height="900" alt="Diagrama en blanco(4)" src="https://github.com/user-attachments/assets/80f72972-605f-4616-87fe-21fc1dddc0b4" />
 
+The diagram illustrates the architecture between the location service and the app's core logic. On one side, the GPS Feature works as a low-level service that manages phone permissions and gets the raw coordinates from the device. On the other side, the Location-Aware Feature handles this process through the ItemViewModel, converting those raw coordinates into a location object and combining it with the form data inside the ItemModel. Finally, data saving is handled by the DAO pattern, which hides the Cloud Firestore database details from the UI layer and manages the data conversion using toMap() to save items and ItemModel.fromSnapshot() to read real-time updates.
