@@ -10,7 +10,7 @@ Each member of the team is responsible for implementing at least one Business Qu
 | Team Member | Business Question | Type | Rationale | Implementation |
 |---|---|---|---|---|
 | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students) | Which app features are used most frequently by students? | Type 3 | Shows which parts of the student app bring value and which ones are ignored, so the team can prioritize, improve or remove features with real usage data. | The Flutter app records a `featureUsageEvents` event each time a student uses a feature. An hourly Cloud Function aggregates the events per feature (total, last 7 days, by platform) into `analytics/featureUsage`. |
-| Camilo | How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not? | Type 3 | This BQ shows staff whether asking students for private identifying details makes ownership verification more reliable. It supports deciding whether the app should encourage richer private details when a lost item is reported. | The Admin App reads all claims from Firestore. For each claim it compares the student's private ownership answer with the private characteristics registered for the found item, using a word-overlap matcher. A verification counts as successful when the match score is at least 60% (LIKELY_MATCH). Claims are grouped by whether the lost report has a private detail document, and the screen shows the success rate of each group and the difference in percentage points. |
+| [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#how-my-business-question-was-answered-through-the-analytics-pipeline) | How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not? | Type 3 | This BQ shows staff whether asking students for private identifying details makes ownership verification more reliable. It supports deciding whether the app should encourage richer private details when a lost item is reported. | The Admin App reads all claims from Firestore and compares each student's private ownership answer with the private characteristics registered for the found item, using a word-overlap matcher. A verification is successful when the match score is at least 60% (LIKELY_MATCH). Claims are grouped by whether the lost report has a private detail document, and the screen shows the success rate of each group and the difference in percentage points. |
 | Sofia | What percentage of students review a possible match after receiving a notification?  | Type 3 |  |  |
 | Daniel |  |  |  |  |
 | Emilio | How long does the application take to register a new lost or found item report? | Type 3 | This BQ measures the performance of the report registration process from the moment the validated submission starts until the backend confirms that the report was successfully created. It helps identify whether registering lost or found items is taking too long and whether the experience is consistent for both types of reports |  The application uses a performance tracker around the complete report registration operation, including GPS retrieval and the Firestore write. For each successful registration, the system stores the report type and the elapsed time in milliseconds in perfomanceMetrics. These measurements are then aggregated and displayed in the Analytics Dashboard, showing the overall average registration time and separate averages for lost and found reports.|
@@ -144,6 +144,14 @@ Implemented in the Flutter lost report feature: the screen and its ViewModel dep
 
 The full explanation, diagram, participating classes, and rationale are on [Alex - Observer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#design-pattern---observer)
 
+### Factory Pattern – Camilo Puerto
+
+The Factory Pattern (simple factory) was implemented in the Kotlin Admin App. `FoundItemFactory` builds the public found-item data and the separate private ownership detail in a single place, and `FoundItemRepository` saves both in one Firestore batch.
+
+<img width="482" height="502" alt="Factory pattern diagram" src="https://github.com/user-attachments/assets/7b268542-32ea-4afe-863a-aae5f7899211" />
+
+The full explanation, participating classes, and rationale are on [Camilo - Factory](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#design-pattern---factory)
+
 # 4. Features
 
 
@@ -175,11 +183,11 @@ The full explanation, diagram, participating classes, and rationale are on [Alex
 | Flutter | Camera photo of the lost item (Sensor) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-camera-photo-of-the-lost-item) |
 | Flutter | Connectivity-aware submission with offline queue (Context-aware) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-connectivity-aware-submission-offline-queue) |
 | Flutter / Backend | Feature usage events and hourly aggregation (Type 3 BQ) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students) |
-| Kotlin | Admin authentication with role validation against Firestore | Camilo |
-| Kotlin | Photo capture when registering a found item, uploaded to Firebase Storage and saved as photoPath | Camilo |
-| Kotlin | Connectivity-aware registration: found items are saved on the device when offline and sent when the connection returns, without duplicates | Camilo |
-| Kotlin | Average time from reported to found, grouped by category (Type 2 BQ) | Camilo |
-| Kotlin | Smart claim verification: compares the student's answer with the item's private characteristics | Camilo |
-| Kotlin | Private ownership detail stored separately from the public found item | Camilo |
-| Kotlin | Ownership verification rate with and without private characteristics (individual BQ) | Camilo |
-| Backend / External Service / Kotlin | SMS notification with Twilio, sent by a Cloud Function when a possible match is created (trial account, fixed template) | Camilo |
+| Kotlin | Admin authentication with role validation against Firestore | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#admin-authentication-with-role-validation-against-firestore) |
+| Kotlin | Photo capture when registering a found item, uploaded to Firebase Storage and saved as photoPath | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#photo-capture-when-registering-a-found-item-sensor) |
+| Kotlin | Connectivity-aware registration: found items are saved on the device when offline and sent when the connection returns, without duplicates | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#connectivity-aware-registration-context-aware) |
+| Kotlin | Average time from reported to found, grouped by category (Type 2 BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#average-time-from-reported-to-found-by-category-type-2-bq) |
+| Kotlin | Smart claim verification: compares the student's answer with the item's private characteristics | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#smart-claim-verification) |
+| Kotlin | Private ownership detail stored separately from the public found item | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#private-ownership-detail-stored-separately) |
+| Kotlin | Ownership verification rate with and without private characteristics (individual BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#how-my-business-question-was-answered-through-the-analytics-pipeline) |
+| Backend / External Service / Kotlin | SMS notification with Twilio, sent by a Cloud Function when a possible match is created (trial account, fixed template) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#sms-notification-with-twilio-external-service) |
