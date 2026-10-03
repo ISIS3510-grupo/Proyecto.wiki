@@ -62,7 +62,10 @@ What types of unclaimed items at the end of the semester have the potential for 
 
 Which app features are used most frequently by students?
 [Jhostin - BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students)
-What percentage of students review a possible match after receiving a notification?  [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#analytics-pipeline-for-individual-bq)
+
+
+What percentage of students review a possible match after receiving a notification?
+[Sofia - BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#analytics-pipeline-for-individual-bq)
 ---
 
 # 3. Architectural Design
