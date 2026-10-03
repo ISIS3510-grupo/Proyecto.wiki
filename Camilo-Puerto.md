@@ -322,6 +322,22 @@ The information available before the visit can create expectations that are diff
 # Emphaty Map
 <img width="691" height="1080" alt="Image" src="https://github.com/user-attachments/assets/c1c29404-155e-4cf6-aa2a-1e0b652cf841" />
 
+## Design Pattern - Factory
+
+The Factory Pattern (simple factory) was implemented in the Kotlin Admin App to build the data of a found item in a single place when it is registered.
+
+`FoundItemFactory` is a Kotlin object with two functions. `create(...)` receives the fields typed in the form and returns the map saved in the public `foundItems` document, with its default values: status `available`, semester id `2026-2`, `donationEligible` false and `donationStatus` `none`. The `photoPath` field is added only when the item has a photo. `createPrivate(...)` returns a separate map that contains only the private ownership detail.
+
+`FoundItemRepository` asks the factory for both maps and saves them in one Firestore batch: `foundItems/{id}` and, when a private detail was typed, `foundItemPrivate/{id}`. The creation time is added by the repository using the server timestamp.
+
+<img width="482" height="502" alt="Image" src="https://github.com/user-attachments/assets/7b268542-32ea-4afe-863a-aae5f7899211" />
+
+### Rationale
+
+The creation rules of a found item live in one place instead of being repeated wherever an item is saved. The repository does not assemble maps by hand, so changing a default value or a field only requires changing the factory.
+
+The factory also keeps the private ownership detail out of the public document, which every student can read, and it is easy to test: `FoundItemFactoryTest` checks the defaults, the optional `photoPath` and that the private detail never appears in the public map. This is a simple factory and not the Factory Method or Abstract Factory variants, because the application only needs one family of products.
+
 ## Admin authentication with role validation against Firestore
 
 The Kotlin Admin App signs staff in through Firebase Authentication with email and password. The account must belong to the Uniandes domain and have a verified email. After signing in, the app reads `users/{uid}` and compares the `role` field with the expected role using the `UserRole` enum and `UserRoleValidator`. If the role is not `admin`, the session is closed and access is denied. The same service validates the `student` role for the student flow, so an account cannot enter through the other door. The admin role is assigned outside the app, so a user cannot grant it to themselves, and the Firestore security rules also check it on the server.
@@ -340,7 +356,7 @@ The Admin App reads the `lostReports` collection and, for each report that alrea
 
 ## Smart claim verification
 
-When a student claims an item, the student app stores the ownership answer in `claimPrivate/{claimId}`. The Admin App reads each pending claim together with the private characteristics registered for the item in `foundItemPrivate/{foundItemId}` and compares them with `ClaimMatcher`. The matcher lowercases both texts, removes accents and punctuation, keeps words of three or more letters and calculates what fraction of the registered words appears in the answer. A score of 60% or more is shown as `LIKELY_MATCH`, 30% or more as `PARTIAL_MATCH`, and anything lower as `NO_MATCH`. The screen only gives the administrator an indication; the final decision remains with the staff member.
+The student's ownership answer is stored in `claimPrivate/{claimId}` by the student app. The Admin App reads each pending claim together with the private characteristics registered for the item in `foundItemPrivate/{foundItemId}` and compares them with `ClaimMatcher`. The matcher lowercases both texts, removes accents and punctuation, keeps words of three or more letters and calculates what fraction of the registered words appears in the answer. A score of 60% or more is shown as `LIKELY_MATCH`, 30% or more as `PARTIAL_MATCH`, and anything lower as `NO_MATCH`. The screen only gives the administrator an indication; the final decision remains with the staff member.
 
 ## Private ownership detail stored separately
 
