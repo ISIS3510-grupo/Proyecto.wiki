@@ -56,7 +56,11 @@ This architecture was selected because it separates operational application logi
 
 ---
 ### Business Question Resolution Through the Analytics Pipeline
-[Alex - BQ Type 4:  What types of unclaimed items at the end of the semester have the potential for donation to external organizations?](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#how-my-business-question-was-answered-through-the-analytics-pipeline)
+
+What types of unclaimed items at the end of the semester have the potential for donation to external organizations?
+[Alex - BQ Type 4 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#how-my-business-question-was-answered-through-the-analytics-pipeline)
+
+
 ---
 
 # 3. Architectural Design
