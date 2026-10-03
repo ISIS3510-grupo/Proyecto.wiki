@@ -193,11 +193,7 @@ The full explanation, diagram, participating classes, and rationale are on [Alex
 
 ### Factory Pattern – Camilo Puerto
 
-The Factory Pattern (simple factory) was implemented in the Kotlin Admin App. `FoundItemFactory` builds the public found-item data and the separate private ownership detail in a single place, and `FoundItemRepository` saves both in one Firestore batch.
-
-<img width="482" height="502" alt="Factory pattern diagram" src="https://github.com/user-attachments/assets/7b268542-32ea-4afe-863a-aae5f7899211" />
-
-The full explanation, participating classes, and rationale are on [Camilo - Factory](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#design-pattern---factory)
+The full explanation, diagram, participating classes, and rationale are on [Camilo - Factory](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#design-pattern---factory)
 
 # 4. Features
 
