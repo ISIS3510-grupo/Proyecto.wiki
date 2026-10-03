@@ -472,3 +472,10 @@ The diagram illustrates the architecture between the location service and the ap
 ## Feature: Ansewar Business Question Type 3
 <img width="1042" height="937" alt="Diagrama en blanco(5)" src="https://github.com/user-attachments/assets/a44e2197-3a99-4b78-a52d-00b9ceca92c8" />
 The architecture implements a decoupled, event-driven analytics approach structured across three primary layers: View or Presentation, Service, and Data. When the backend generates a match notification, a notification_sent event is asynchronously stored in the Firestore /analytics collection. When the student taps the notification card within NotificationsScreen, the MatchAnalyticsService logs a corresponding match_reviewed event. To answer the Business Question on the MatchAnalyticsScreen, the service queries the /analytics collection, aggregates unique matchIds using Set data structures to eliminate duplicates from repeated taps, and evaluates the conversion percentage via set intersection
+#Analytics Pipeline
+1. Event Emission (Ingestion Layer): Captures system-dispatched notifications and student user taps within NotificationsScreen along with key metadata like matchId and recipientUid.
+2. Persistence Layer (Raw Data Storage): Asynchronously writes standardized event payloads to the Firebase Firestore /analytics collection under the match_review_bq feature tag for persistent audit logging.
+3. Data Ingestion & Deduplication (Processing Layer): MatchAnalyticsService queries Firestore and populates raw matchId entries into Set<String> collections to automatically eliminate duplicate tap events.
+4. Metric Computation (Analytical Layer): Evaluates the true conversion rate using set intersection, returning a default if no notifications exist.
+5. Visualization Layer (Presentation): Asynchronously fetches and displays the computed percentage alongside raw counts within the MatchAnalyticsScreen Flutter view using a FutureBuilder with pull-to-refresh capabilities.
+
