@@ -231,3 +231,9 @@ The full explanation, diagram, participating classes, and rationale are on [Cami
 | Kotlin | Private ownership detail stored separately from the public found item | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#private-ownership-detail-stored-separately) |
 | Kotlin | Ownership verification rate with and without private characteristics (individual BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#how-my-business-question-was-answered-through-the-analytics-pipeline) |
 | Backend / External Service / Kotlin | SMS notification with Twilio, sent by a Cloud Function when a possible match is created (trial account, fixed template) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#sms-notification-with-twilio-external-service) |
+
+---
+
+# 5. Ethics Video
+
+[Ethics Video – Sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_sanchezm12_uniandes_edu_co/IQBsPAFyi34ARZeW71mXuLfnAaoEHaHfh0WG7609_fZ8zAg?e=SWf0Du)
