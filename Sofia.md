@@ -479,6 +479,6 @@ The architecture implements a decoupled, event-driven analytics approach structu
 **3. Data Ingestion & Deduplication (Processing Layer):** MatchAnalyticsService queries Firestore and populates raw matchId entries into Set<String> collections to automatically eliminate duplicate tap events.
 **4. Metric Computation (Analytical Layer):** Evaluates the true conversion rate using set intersection, returning a default if no notifications exist.
 **5. Visualization Layer (Presentation):** Asynchronously fetches and displays the computed percentage alongside raw counts within the MatchAnalyticsScreen Flutter view using a FutureBuilder with pull-to-refresh capabilities.
-<img width="2500" height= "540" alt="Diagrama en blanco(6)" src="https://github.com/user-attachments/assets/5fd39570-96b8-4d0c-a70d-1fa6412b52a0" />
+<img width="2500" height= "240" alt="Diagrama en blanco(6)" src="https://github.com/user-attachments/assets/5fd39570-96b8-4d0c-a70d-1fa6412b52a0" />
 
 
