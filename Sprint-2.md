@@ -144,6 +144,8 @@ The general interaction flow is:
 6. The ViewModel updates its state and calls `notifyListeners()`.
 7. `ListenableBuilder` rebuilds the affected part of the screen.
 
+<img width="1035" alt="Flutter interaction flow" src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint2-Flutter-Flow.png" />
+
 | Flow | View | ViewModel | Data layer | Source |
 |---|---|---|---|---|
 | Report lost item | `ReportLostItemScreen` | `ReportLostItemController` | `LostReportRepository` | Firestore, Storage, local offline queue |
