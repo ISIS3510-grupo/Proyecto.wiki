@@ -155,7 +155,7 @@ The general interaction flow is:
 | Claim a match | `ClaimFormScreen` | `ClaimFormController` | `ClaimRepository` | Firestore (`claims`, `claimPrivate`) |
 | Analytics dashboard | `AnalyticsDashboardScreen` | one ViewModel per BQ panel | analytics repositories | Firestore (`analytics/*`) |
 
-The sequence below shows the same communication for one concrete flow, reporting a lost item, including what happens when the device is offline.
+The following sequence diagram applies this flow to a concrete case, reporting a lost item, and shows both paths: when the device is online and when the report is saved offline to be sent later.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint2-Flutter-Sequence.png" alt="Report lost item sequence" width="100%" />
