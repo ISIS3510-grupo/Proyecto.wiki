@@ -330,3 +330,32 @@ This BQ is processed in the Performance Processing stage of the pipeline. The ap
 ### Presentation
 
 The result is shown to the staff in "AdminMatchSearchTimeScreen". The screen displays the Average match-search time KPI in seconds, together with the number of searches used to calculate the average.
+
+## Features
+
+### Biometric identity verification
+
+Sensor feature. The application verifies the student’s identity using the device’s biometric authentication to access the claim process for a possible lost-item match. "BiometricVerificationViewModel" controls the state of the process, and "BiometricAuthService" uses "BiometricPrompt" to perform verification through fingerprint or facial recognition. During testing, the Android emulator’s fingerprint functionality was used. Biometric data is managed by the operating system and is not stored in Firebase.
+
+### Smart Lost–Found Matching
+
+Smart feature. The system compares a lost-item report with the found items registered in the database. "SmartMatchingViewModel" starts the search, and MatchingService uses "BasicMatchingStrategy" to calculate similarity based on category, location, date, and description. The system uses a configured matching threshold, and results whose score exceeds that value are shown as possible matches.
+
+### Report Bottleneck analytics visualization
+
+Analytics feature. The Kotlin application identifies reports that have remained for more than seven days in states such as reported, found, ready_for_pickup, or claimed. "ReportBottleneckRepository" retrieves the data from Firestore, and "ReportBottleneckCalculator" calculates how many reports are stuck at each stage. The result is shown to administrative staff in the AdminReportBottleneckScreen view.
+
+### Drop-off Instructions screen (S12)
+Student flow feature. After registering a found item, the application displays the Lost & Found office information and the instructions required to deliver the item. "DropOffInstructionsViewModel" retrieves this information from Firestore through "OfficeLocationRepository".
+
+### Directions to the Lost & Found location through Google Maps (External Service)
+
+External service feature. Focusing on the "DropOffInstructionsScreen" view, where the delivery instructions are displayed, the student can open the location of the Lost & Found office in Google Maps. "GoogleMapsAdapter" uses the coordinates stored in Firestore and generates the request required to open the route through an Android Intent.
+
+- **Pattern Adapter:** "MapService" defines the interface used by CampusFind, and "GoogleMapsAdapter" adapts this interface to the Google Maps service.
+
+### Average Match-Search Time analytics visualization (Individual BQ)
+
+Analytics feature corresponding to the individual Business Question. "SmartMatchingViewModel" measures the duration of each successful search for possible matches using "SystemClock.elapsedRealtime()". The measured times are stored in "performanceMetrics" through "MatchSearchTimeRepository", which later retrieves the records and calculates their average. The result is presented to administrative staff as the Average match-search time KPI.
+
+
