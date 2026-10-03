@@ -364,10 +364,17 @@ The Adapter Pattern was implemented in the Google Maps functionality of the Kotl
 
 "MapService" defines the "openDirections(latitude, longitude)" operation. GoogleMapsAdapter implements this interface and converts the Lost & Found office coordinates into a Google Maps URI, which is opened through an Android "Intent".
 
-<img width="1967" height="497" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/aa31e3e7-f0cc-4606-8067-799105cc4d14" />
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/aa31e3e7-f0cc-4606-8067-799105cc4d14"
+    alt="Adapter Pattern - Google Maps"
+    width="950"
+  />
+</p>
 
 **Rationale**
 
-The Adapter Pattern was selected to keep CampusFind independent from the specific implementation used to open Google Maps. MapService defines the operation required by the application, while GoogleMapsAdapter handles the conversion of the office coordinates into the URI and Android Intent needed by the external service.
-This separation reduces coupling between the application and Google Maps, making the integration easier to maintain and allowing another map service to be introduced in the future without modifying the main logic of DropOffInstructionsScreen.
+The Adapter Pattern was selected to keep CampusFind independent from the specific way Google Maps is opened. "MapService" defines the functionality required by the application, while "GoogleMapsAdapter" translates the office coordinates into the URI and Android "Intent" used to open the external map service.
+
+This reduces the dependency on Google Maps and makes it easier to maintain or replace the map service in the future without changing the main screen logic.
 
