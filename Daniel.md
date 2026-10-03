@@ -358,4 +358,16 @@ External service feature. Focusing on the "DropOffInstructionsScreen" view, wher
 
 Analytics feature corresponding to the individual Business Question. "SmartMatchingViewModel" measures the duration of each successful search for possible matches using "SystemClock.elapsedRealtime()". The measured times are stored in "performanceMetrics" through "MatchSearchTimeRepository", which later retrieves the records and calculates their average. The result is presented to administrative staff as the Average match-search time KPI.
 
+## Design Pattern - Adapter
+
+The Adapter Pattern was implemented in the Google Maps functionality of the Kotlin application. Its purpose is to separate the Firebase CampusFind from the specific way Android opens an external map service.
+
+"MapService" defines the "openDirections(latitude, longitude)" operation. GoogleMapsAdapter implements this interface and converts the Lost & Found office coordinates into a Google Maps URI, which is opened through an Android "Intent".
+
+<img width="1967" height="497" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/aa31e3e7-f0cc-4606-8067-799105cc4d14" />
+
+**Rationale**
+
+The Adapter Pattern was selected to keep CampusFind independent from the specific implementation used to open Google Maps. MapService defines the operation required by the application, while GoogleMapsAdapter handles the conversion of the office coordinates into the URI and Android Intent needed by the external service.
+This separation reduces coupling between the application and Google Maps, making the integration easier to maintain and allowing another map service to be introduced in the future without modifying the main logic of DropOffInstructionsScreen.
 
