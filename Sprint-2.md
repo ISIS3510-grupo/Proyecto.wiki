@@ -188,16 +188,16 @@ The full explanation, diagram, participating classes, and rationale are on [Cami
 
 | App | Implemented feature | Responsible |
 |---|---|---|
-| Flutter | Student sign-in and session access | Emilio Zea |
-| Flutter | Biometric session verification | Emilio Zea |
-| Flutter | Active lost report and possible match display on the Home screen | Emilio Zea |
-| Flutter | Smart Lost–Found Matching | Emilio Zea |
-| Flutter | Possible Match Alert screen (S08) | Emilio Zea |
-| Flutter | Staff access to the Analytics Dashboard | Emilio Zea |
-| Flutter | Report Bottleneck analytics visualization | Emilio Zea |
-| Flutter | Drop-off Instructions screen (S12) | Emilio Zea |
-| Flutter | Directions to the Lost & Found location through Google Maps | Emilio Zea |
-| Flutter | Report Registration Time analytics visualization | Emilio Zea |
+| Flutter | Student sign-in and session access | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Biometric session verification | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Active lost report and possible match display on the Home screen | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Smart Lost–Found Matching | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Possible Match Alert screen (S08) | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Staff access to the Analytics Dashboard | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Report Bottleneck analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Drop-off Instructions screen (S12) | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Directions to the Lost & Found location through Google Maps | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter | Report Registration Time analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Kotlin | Student authentication with Uniandes email validation | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#student-authentication-with-uniandes-email-validation) |
 | Kotlin | GPS-based location acquisition for lost-item reporting | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#gps-based-location-acquisition-for-lost-item-reporting) |
 | Kotlin | Context-aware campus location suggestion | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#context-aware-campus-location-suggestion) |
