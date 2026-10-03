@@ -184,11 +184,11 @@ The full explanation, participating classes, and rationale are on [Camilo - Fact
 | Kotlin | Android notification when a new possible match is detected | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#android-notification-when-a-new-possible-match-is-detected) |
 | Backend / External Service/ Kotlin| Email notification infrastructure using Firebase Functions and Resend | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#email-notification-infrastructure-using-firebase-functions-and-resend) |
 | Flutter | GPS-based location acquisition for lost-item reporting | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#feature-gps-location-and-location-aware-reporting) |
-| Flutter | Context-aware campus location suggestion | [Sofia](url)|
-| Flutter | Student authentication with Uniandes email validation | [Sofia](url)|
-| Flutter | Possible match count per lost report (Type 2 BQ) | [Sofia](url)|
-| Flutter | Android notification when a new possible match is detected |[Sofia](url)|
-| Backend / External Service/ Flutter | Email notification infrastructure using Firebase Functions and Resend | [Sofia](url)|
+| Flutter | Context-aware campus location suggestion | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features)|
+| Flutter | Student authentication with Uniandes email validation | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features)|
+| Flutter | Possible match count per lost report (Type 2 BQ) | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features)|
+| Flutter | Android notification when a new possible match is detected |[Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features)|
+| Backend / External Service/ Flutter | Email notification infrastructure using Firebase Functions and Resend | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features)|
 | Flutter | Report lost item with optional private verification detail | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-report-lost-item) |
 | Flutter | Camera photo of the lost item (Sensor) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-camera-photo-of-the-lost-item) |
 | Flutter | Connectivity-aware submission with offline queue (Context-aware) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-connectivity-aware-submission-offline-queue) |
