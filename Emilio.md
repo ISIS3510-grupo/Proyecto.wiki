@@ -329,3 +329,59 @@ The `MatchingStrategy` interface defines the operation required to calculate a m
 
 **Rationale:**  
 The Strategy Pattern was used to separate the matching algorithm from the service responsible for finding possible matches. `MatchingService` depends on the `MatchingStrategy` interface instead of directly depending on `BasicMatchingStrategy`. This allows the matching algorithm to be replaced or modified without changing the rest of the matching flow. For example, a future strategy could use different weights or additional item characteristics while keeping the same `MatchingService`. This design also improves testability because different strategy implementations can be injected when needed.
+
+## Feature: Student sign-in and session access
+
+Authentication feature. Students can sign in with their Uniandes account and access the student area of the Flutter application. The authenticated Firebase session is also used to identify the user when creating reports and accessing personalized information.
+
+---
+
+## Feature: Biometric session verification
+
+Sensor feature. The application uses the device biometric authentication to verify an existing student session before allowing access to the app. The biometric data is handled by the operating system and is not stored directly by CampusFind.
+
+---
+
+## Feature: Active lost report and possible match display
+
+Student Home feature. The app loads the student's current active lost report from Firestore and displays it on the Home screen. If the matching system finds a candidate above the configured threshold, the Home screen also shows that a possible match is available.
+
+---
+
+## Feature: Smart Lost–Found Matching
+
+Smart feature. The system compares the student's active lost report with available found items and calculates a similarity score using category, location, date and description. Candidates that reach the configured threshold are returned as possible matches and ordered from highest to lowest score.
+
+- Pattern: Strategy. `MatchingService` depends on `MatchingStrategy`, while `BasicMatchingStrategy` contains the current scoring algorithm.
+
+---
+
+## Feature: Possible Match Alert (S08)
+
+Matching feature. When the system identifies a possible match, the student can open the Match Alert screen to review the found item and the matching result before continuing with the claim process.
+
+---
+
+## Feature: Staff access to the Analytics Dashboard
+
+Administrative access feature. Authorized staff users can sign in through the staff flow and access the Analytics Dashboard, where the implemented Business Questions and process metrics are displayed.
+
+---
+
+## Feature: Report Bottleneck Analytics
+
+Type 2 BQ feature. The analytics system identifies how many reports have remained for more than the defined threshold in each stage of the process: `reported`, `found`, `ready_for_pickup` and `claimed`. The result is displayed in the Analytics Dashboard to show where reports are getting stuck.
+
+---
+
+## Feature: Drop-off Instructions (S12)
+
+Student flow feature. After reporting a found item, the application provides the Lost & Found office information, physical delivery instructions and opening hours so the student knows where the item must be delivered.
+
+---
+
+## Feature: Google Maps directions
+
+External service feature. The application reads the Lost & Found office coordinates from Firestore and generates a Google Maps directions URL. `url_launcher` opens the route in the external Maps application.
+
+- The office location remains configurable in Firestore instead of being hardcoded in the navigation logic.
