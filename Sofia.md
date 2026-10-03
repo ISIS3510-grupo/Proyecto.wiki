@@ -470,7 +470,7 @@ https://github.com/user-attachments/assets/9b732faf-2b40-4aaa-8944-519605aa1e7f
 The diagram illustrates the architecture between the location service and the app's core logic. On one side, the GPS Feature works as a low-level service that manages phone permissions and gets the raw coordinates from the device. On the other side, the Location-Aware Feature handles this process through the ItemViewModel, converting those raw coordinates into a location object and combining it with the form data inside the ItemModel. Finally, data saving is handled by the DAO pattern, which hides the Cloud Firestore database details from the UI layer and manages the data conversion using toMap() to save items and ItemModel.fromSnapshot() to read real-time updates.
 
 ## Feature: Ansewar Business Question Type 3
-<img width="800" height="537" alt="Diagrama en blanco(5)" src="https://github.com/user-attachments/assets/a44e2197-3a99-4b78-a52d-00b9ceca92c8" />
+<img width="800" height="637" alt="Diagrama en blanco(5)" src="https://github.com/user-attachments/assets/a44e2197-3a99-4b78-a52d-00b9ceca92c8" />
 The architecture implements a decoupled, event-driven analytics approach structured across three primary layers: View or Presentation, Service, and Data. When the backend generates a match notification, a notification_sent event is asynchronously stored in the Firestore /analytics collection. When the student taps the notification card within NotificationsScreen, the MatchAnalyticsService logs a corresponding match_reviewed event. To answer the Business Question on the MatchAnalyticsScreen, the service queries the /analytics collection, aggregates unique matchIds using Set data structures to eliminate duplicates from repeated taps, and evaluates the conversion percentage via set intersection.
 
 ## Analytics Pipeline for Individual BQ 
@@ -479,6 +479,6 @@ The architecture implements a decoupled, event-driven analytics approach structu
 **3. Data Ingestion & Deduplication (Processing Layer):** MatchAnalyticsService queries Firestore and populates raw matchId entries into Set<String> collections to automatically eliminate duplicate tap events.
 **4. Metric Computation (Analytical Layer):** Evaluates the true conversion rate using set intersection, returning a default if no notifications exist.
 **5. Visualization Layer (Presentation):** Asynchronously fetches and displays the computed percentage alongside raw counts within the MatchAnalyticsScreen Flutter view using a FutureBuilder with pull-to-refresh capabilities.
-<img width="2500" height= "340" alt="Diagrama en blanco(6)" src="https://github.com/user-attachments/assets/5fd39570-96b8-4d0c-a70d-1fa6412b52a0" />
+<img width="2500" height= "240" alt="Diagrama en blanco(6)" src="https://github.com/user-attachments/assets/5fd39570-96b8-4d0c-a70d-1fa6412b52a0" />
 
 
