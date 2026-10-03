@@ -155,11 +155,6 @@ The general interaction flow is:
 | Claim a match | `ClaimFormScreen` | `ClaimFormController` | `ClaimRepository` | Firestore (`claims`, `claimPrivate`) |
 | Analytics dashboard | `AnalyticsDashboardScreen` | one ViewModel per BQ panel | analytics repositories | Firestore (`analytics/*`) |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint2-Flutter-Interaction.png" alt="Flutter component interaction" width="75%" />
-</p>
-<p align="center"><b>Figure. Interaction between the layers of the Flutter app.</b></p>
-
 The sequence below shows the same communication for one concrete flow, reporting a lost item, including what happens when the device is offline.
 
 <p align="center">
