@@ -65,6 +65,7 @@ Which app features are used most frequently by students?
 
 
 What percentage of students review a possible match after receiving a notification?
+What percentage of students review a possible match after receiving a notification? 
 [Sofia - BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#analytics-pipeline-for-individual-bq)
 ---
 
