@@ -372,6 +372,14 @@ The Adapter Pattern was implemented in the Google Maps functionality of the Kotl
   />
 </p>
 
+**Participating Classes**
+
+- DropOffInstructionsScreen: Starts the request to open the route.
+- MapService: Defines the openDirections() operation.
+- GoogleMapsAdapter: Adapts the coordinates to the format required by Google Maps.
+- Android Intent: Opens the generated URI.
+- Google Maps: Displays the route to the user.
+
 **Rationale**
 
 The Adapter Pattern was selected to keep CampusFind independent from the specific way Google Maps is opened. "MapService" defines the functionality required by the application, while "GoogleMapsAdapter" translates the office coordinates into the URI and Android "Intent" used to open the external map service.
