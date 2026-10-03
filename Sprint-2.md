@@ -69,6 +69,7 @@ How does the successful ownership-verification rate differ between reports that 
 
 What is the average response time of the app when searching for possible matches between lost and found item reports? [Daniel- BQ Type 1 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#how-my-business-question-was-answered-through-the-analytics-pipeline)
 
+How long does the application take to register a new lost or found item report? [Emilio- BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#how-my-business-question-was-answered-through-the-analytics-pipeline)
 
 ---
 
