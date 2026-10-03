@@ -197,6 +197,12 @@ The full explanation, diagram, participating classes, and rationale are on [Cami
 
 | App | Implemented feature | Responsible |
 |---|---|---|
+| Kotlin| Biometric identity verification | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Kotlin| Smart Lost–Found Matching | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Kotlin| Report Bottleneck analytics visualization | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Kotlin| Drop-off Instructions screen (S12) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Kotlin| Directions to the Lost & Found location through Google Maps | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Kotlin| Average Match-Search Time analytics visualization (Individual BQ) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Student sign-in and session access | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Biometric session verification | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Active lost report and possible match display on the Home screen | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
