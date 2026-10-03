@@ -181,7 +181,7 @@ The full explanation, diagram, participating classes, and rationale are on [Alex
 
 The full explanation, diagram, participating classes, and rationale are on [Camilo - Factory](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#design-pattern---factory)
 ### Data Access Object (DAO) - Sofia Losada
-[Complete explanation and diagram are on individual page](url)
+[Complete explanation and diagram are on individual page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#feature-gps-location-and-location-aware-reporting)
 
 # 4. Features
 
