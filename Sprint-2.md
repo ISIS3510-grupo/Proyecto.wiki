@@ -192,6 +192,10 @@ The full explanation, diagram, participating classes, and rationale are on [Cami
 ### Data Access Object (DAO) - Sofia Losada
 [Complete explanation and diagram are on individual page](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#feature-gps-location-and-location-aware-reporting)
 
+### Adapter Pattern - Daniel Rivera
+
+The full explanation, diagram, participating classes, and rationale are on [Daniel- Adapter](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#design-pattern---adapter)
+
 # 4. Features
 
 
