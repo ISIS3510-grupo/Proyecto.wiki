@@ -63,11 +63,11 @@ What types of unclaimed items at the end of the semester have the potential for 
 Which app features are used most frequently by students?
 [Jhostin - BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students)
 
-
 What percentage of students review a possible match after receiving a notification? [Sofia - BQ Type 3](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#analytics-pipeline-for-individual-bq)
 
-
 How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not? [Camilo - BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#how-my-business-question-was-answered-through-the-analytics-pipeline)
+
+What is the average response time of the app when searching for possible matches between lost and found item reports? [Daniel- BQ Type 1 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#how-my-business-question-was-answered-through-the-analytics-pipeline)
 
 
 ---
