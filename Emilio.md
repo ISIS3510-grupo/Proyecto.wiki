@@ -313,6 +313,57 @@ In the last part of the interview, I asked a couple of his opinions on the proce
 
 ***
 
+## How my Business Question was answered through the analytics pipeline
+
+**Business Question (Type 3):** How long does the application take to register a new lost or found item report?
+
+### Data Sources
+
+`performanceMetrics` stores one measurement for each successful report registration. Each record includes the `reportType` (`lost` or `found`), the registration duration in milliseconds, the platform, and the time when the metric was recorded.
+
+### Ingestion & Integration
+
+When a student submits a valid Lost or Found report, the application uses `ReportRegistrationPerformanceTracker` to wrap the complete registration operation. The measurement starts immediately before the backend registration begins and ends after Firestore confirms that the report was successfully created.
+
+The measured operation includes obtaining the device location and writing the report to the corresponding Firestore collection, `lostReports` or `foundItems`.
+
+### Storage
+
+Each successful measurement is stored in the Cloud Firestore collection `performanceMetrics`.
+
+The stored fields are:
+
+- `metricType: "report_registration"`
+- `reportType: "lost"` or `"found"`
+- `platform: "flutter"`
+- `durationMs`
+- `recordedAt`
+
+Only successful registrations generate a measurement.
+
+### Computation
+
+`ReportRegistrationTimeAggregationService` reads the valid `report_registration` measurements from `performanceMetrics`.
+
+It separates the samples by report type and calculates:
+
+- Overall average registration time
+- Number of successful registrations
+- Average Lost report registration time
+- Number of Lost samples
+- Average Found report registration time
+- Number of Found samples
+
+The aggregated result is stored in `analytics/reportRegistrationTime`.
+
+### Presentation
+
+The Analytics Dashboard includes the `ReportRegistrationTimePanel`.
+
+The panel displays the overall average registration time, the separate averages for Lost and Found reports, and the number of successful samples used in the calculation.
+
+Staff users can refresh the analytics to recalculate the values using the most recent measurements.
+
 # Strategy Pattern – Emilio Zea
 
 The Strategy Pattern was implemented in the Smart Lost–Found Matching feature. Its purpose is to separate the algorithm used to calculate the similarity between a lost report and a found item from the service responsible for finding possible matches.
