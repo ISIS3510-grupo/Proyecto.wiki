@@ -60,6 +60,9 @@ This architecture was selected because it separates operational application logi
 What types of unclaimed items at the end of the semester have the potential for donation to external organizations?
 [Alex - BQ Type 4 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#how-my-business-question-was-answered-through-the-analytics-pipeline)
 
+Which app features are used most frequently by students?
+[Jhostin - BQ Type 3 Answer](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-app-features-are-used-most-frequently-by-students)
+
 
 ---
 
