@@ -167,7 +167,7 @@ The following sequence diagram applies this flow to a concrete case, reporting a
 ## 3.c. Design Patterns and Architectural Tactics
 
 ### Strategy Pattern – Emilio Zea
-
+The full explanation, diagram, participating classes, and rationale are on [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#strategy-pattern--emilio-zea)
 
 ### Repository Pattern – Jhostin Sánchez
 
