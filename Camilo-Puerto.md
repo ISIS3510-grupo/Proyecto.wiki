@@ -324,68 +324,77 @@ The information available before the visit can create expectations that are diff
 
 ## Design Pattern - Factory
 
-The Factory Pattern (simple factory) was implemented in the Kotlin Admin App to build the data of a found item in a single place when it is registered.
+The Factory Pattern was implemented in the Kotlin Admin App to build the data of a found item in a single place, so that the screen and the repository do not need to know how a found item is assembled.
 
-`FoundItemFactory` is a Kotlin object with two functions. `create(...)` receives the fields typed in the form and returns the map saved in the public `foundItems` document, with its default values: status `available`, semester id `2026-2`, `donationEligible` false and `donationStatus` `none`. The `photoPath` field is added only when the item has a photo. `createPrivate(...)` returns a separate map that contains only the private ownership detail.
+It is used in the found-item registration functionality. FoundItemFactory creates the public found-item data with its default values, such as status available, the current semester, donationEligible false and donationStatus none, and adds photoPath only when the item has a photo. It also creates a separate map that contains only the private ownership detail.
 
-`FoundItemRepository` asks the factory for both maps and saves them in one Firestore batch: `foundItems/{id}` and, when a private detail was typed, `foundItemPrivate/{id}`. The creation time is added by the repository using the server timestamp.
+When the administrator saves an item, FoundItemRepository asks FoundItemFactory for both maps and saves them in one Firestore batch: foundItems/{id} and, when a private detail was typed, foundItemPrivate/{id}. The creation time is added by the repository using the server timestamp.
 
-<img width="482" height="502" alt="Image" src="https://github.com/user-attachments/assets/7b268542-32ea-4afe-863a-aae5f7899211" />
+<img width="482" height="502" alt="Factory pattern diagram" src="https://github.com/user-attachments/assets/7b268542-32ea-4afe-863a-aae5f7899211" />
 
 ### Rationale
 
-The creation rules of a found item live in one place instead of being repeated wherever an item is saved. The repository does not assemble maps by hand, so changing a default value or a field only requires changing the factory.
+The Factory Pattern was selected so that the creation rules of a found item live in one place instead of being repeated wherever an item is saved. The repository does not assemble the data by hand, so changing a default value or a field only requires changing the factory.
 
-The factory also keeps the private ownership detail out of the public document, which every student can read, and it is easy to test: `FoundItemFactoryTest` checks the defaults, the optional `photoPath` and that the private detail never appears in the public map. This is a simple factory and not the Factory Method or Abstract Factory variants, because the application only needs one family of products.
+The factory also keeps the private ownership detail out of the public document, which every student can read, and it is easy to test: FoundItemFactoryTest checks the defaults, the optional photoPath and that the private detail never appears in the public map. This is a simple factory and not the Factory Method or Abstract Factory variants, because the application only needs one family of products.
 
 ## Admin authentication with role validation against Firestore
 
-The Kotlin Admin App signs staff in through Firebase Authentication with email and password. The account must belong to the Uniandes domain and have a verified email. After signing in, the app reads `users/{uid}` and compares the `role` field with the expected role using the `UserRole` enum and `UserRoleValidator`. If the role is not `admin`, the session is closed and access is denied. The same service validates the `student` role for the student flow, so an account cannot enter through the other door. The admin role is assigned outside the app, so a user cannot grant it to themselves, and the Firestore security rules also check it on the server.
+The Kotlin Admin App signs staff in through Firebase Authentication with email and password. The account must belong to the Uniandes domain and have a verified email. After signing in, the app reads users/{uid} and compares the role field with the expected role using the UserRole enum and UserRoleValidator. If the role is not admin, the session is closed and access is denied. The same service validates the student role for the student flow, so an account cannot enter through the other door. The admin role is assigned outside the app, so a user cannot grant it to themselves, and the Firestore security rules also check it on the server.
 
 ## Photo capture when registering a found item (Sensor)
 
-The found-item form opens the system camera through the `TakePicture` activity result contract and a `FileProvider` that stores the photo temporarily in the app cache. The captured photo is shown inside the form. When the item is saved, the photo is uploaded to Firebase Storage as `foundItems/{id}.jpg`, and the Firestore document stores only the Storage path in the `photoPath` field, not the image or a URL. Storage rules allow only administrators to upload images smaller than 5 MB.
+The found-item form opens the system camera through the TakePicture activity result contract and a FileProvider that stores the photo temporarily in the app cache. The captured photo is shown inside the form. When the item is saved, the photo is uploaded to Firebase Storage as foundItems/{id}.jpg, and the Firestore document stores only the Storage path in the photoPath field, not the image or a URL. Storage rules allow only administrators to upload images smaller than 5 MB.
 
 ## Connectivity-aware registration (Context-aware)
 
-`ConnectivityObserver` listens to network changes with Android's `ConnectivityManager` and exposes whether the device has validated internet access. When there is no connection, the form shows a warning and saves the found item on the device instead of sending it: the data goes to `PendingFoundItemStore`, stored per user in SharedPreferences, and the photo is copied to the app's private storage. The item id is generated once, before saving. When the connection returns, pending items are sent one by one with that same id, and each one is deleted from the device only after Firestore confirms the write. Because the id never changes, a retry overwrites the same document and never creates a duplicate.
+ConnectivityObserver listens to network changes with Android's ConnectivityManager and exposes whether the device has validated internet access. When there is no connection, the form shows a warning and saves the found item on the device instead of sending it: the data goes to PendingFoundItemStore, stored per user in SharedPreferences, and the photo is copied to the app's private storage. The item id is generated once, before saving. When the connection returns, pending items are sent one by one with that same id, and each one is deleted from the device only after Firestore confirms the write. Because the id never changes, a retry overwrites the same document and never creates a duplicate.
 
 ## Average time from reported to found, by category (Type 2 BQ)
 
-The Admin App reads the `lostReports` collection and, for each report that already has a `foundAt` date, calculates the days between `reportedAt` and `foundAt`. `ReportTimeCalculator` groups the reports by category and averages them. The screen shows, for each category, the number of reports considered and the average time in days. Reports that have not been found yet are ignored.
+The Admin App reads the lostReports collection and, for each report that already has a foundAt date, calculates the days between reportedAt and foundAt. ReportTimeCalculator groups the reports by category and averages them. The screen shows, for each category, the number of reports considered and the average time in days. Reports that have not been found yet are ignored.
 
 ## Smart claim verification
 
-The student's ownership answer is stored in `claimPrivate/{claimId}` by the student app. The Admin App reads each pending claim together with the private characteristics registered for the item in `foundItemPrivate/{foundItemId}` and compares them with `ClaimMatcher`. The matcher lowercases both texts, removes accents and punctuation, keeps words of three or more letters and calculates what fraction of the registered words appears in the answer. A score of 60% or more is shown as `LIKELY_MATCH`, 30% or more as `PARTIAL_MATCH`, and anything lower as `NO_MATCH`. The screen only gives the administrator an indication; the final decision remains with the staff member.
+The student's ownership answer is stored in claimPrivate/{claimId} by the student app. The Admin App reads each pending claim together with the private characteristics registered for the item in foundItemPrivate/{foundItemId} and compares them with ClaimMatcher. The matcher lowercases both texts, removes accents and punctuation, keeps words of three or more letters and calculates what fraction of the registered words appears in the answer. A score of 60% or more is shown as Likely match, 30% or more as Partial match, and anything lower as No match. The screen only gives the administrator an indication; the final decision remains with the staff member.
 
 ## Private ownership detail stored separately
 
-The found-item form includes a Private ownership detail field, for example a serial number or a unique mark. This text is never stored in the public `foundItems` document, which every student can read. It is saved in `foundItemPrivate/{id}` in the same Firestore batch as the item, so both documents are created together or not at all, and it is the text that the claim verification compares against.
+The found-item form includes a Private ownership detail field, for example a serial number or a unique mark. This text is never stored in the public foundItems document, which every student can read. It is saved in foundItemPrivate/{id} in the same Firestore batch as the item, so both documents are created together or not at all, and it is the text that the claim verification compares against.
 
 ## SMS notification with Twilio (External service)
 
-A Cloud Function (Node.js 20, 2nd generation) is triggered when a document is created in the `matches` collection and sends an SMS through the Twilio REST API. The Twilio API key and account identifier are stored in Google Secret Manager and injected into the function, so no credential is in the code or in the repository. The sender and recipient numbers are configured as environment variables, and the recipient is a verified test number. The project uses a Twilio trial account, which only sends predefined templates, so the message text is a fixed template. The source code is in `functions/send-match-sms` in the Kotlin repository.
+A Cloud Function (Node.js 20, 2nd generation) is triggered when a document is created in the matches collection and sends an SMS through the Twilio REST API. The Twilio API key and account identifier are stored in Google Secret Manager and injected into the function, so no credential is in the code or in the repository. The sender and recipient numbers are configured as environment variables, and the recipient is a verified test number. The project uses a Twilio trial account, which only sends predefined templates, so the message text is a fixed template. The source code is in functions/send-match-sms in the Kotlin repository.
 
-## How my Business Question was answered through the analytics pipeline
+## How My Business Question Was Answered Through the Analytics Pipeline
 
-Business Question (Type 3): How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not?
+Business Question Type 3:
+How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not?
 
 ### Data Sources
 
-`claims` (one per claim), `claimPrivate` (the student's ownership answer), `foundItemPrivate` (the characteristics registered for the item) and `lostReportPrivate` (the private detail a student may add to a lost report).
+The analysis uses operational data generated by the application from claims. The relevant attributes for this BQ are the student's ownership answer, the private characteristics registered for the found item, and whether the lost report has a private detail.
 
 ### Ingestion & Integration
 
-The student application writes claims and their private answers, and the Admin App writes the private characteristics of found items. Both use the Firebase SDK and the shared Firestore model; security rules limit who can read each private collection.
+The Kotlin application communicates with Firebase through the Firebase SDK. Claims are written by the student application and read by the Admin App from Cloud Firestore through Firestore read operations.
 
 ### Storage
 
-The information is stored in the Cloud Firestore collections listed above.
+The information required by the BQ is stored in Cloud Firestore. Claims are stored in the claims collection, while the answers and the registered characteristics are kept in separate private collections.
 
 ### Computation
 
-In the Admin App, `OwnershipRatesRepository` reads all claims and, for each one, loads the answer, the registered characteristics and checks whether `lostReportPrivate/{reportId}` exists. `ClaimMatcher` gives a verdict, and a verification counts as successful when the verdict is `LIKELY_MATCH`. `OwnershipRateCalculator` splits the claims into two groups, with and without private characteristics, and calculates the success rate of each.
+This BQ is processed in the Usage and Outcome Analytics stage of the pipeline.
+
+The application retrieves all claims and compares the student's answer with the characteristics registered for the item. A verification is considered successful when at least 60% of the registered words appear in the answer.
+
+The claims are then grouped by whether the lost report has private characteristics, and the success rate of each group is calculated.
+
+Claims → Compare answer with registered characteristics → Successful if match ≥ 60% → Group by private characteristics → Success rate
 
 ### Presentation
 
-The Verification rate screen shows two cards, one per group, with the percentage and the number of verified claims over the total, plus the difference between both in percentage points.
+The computed results are presented through the Verification Visualization stage of the pipeline.
+
+The Verification Rate view displays the success rate of each group as cards, together with the difference between them. This allows administrators to see whether asking students for private identifying details makes ownership verification more reliable.
