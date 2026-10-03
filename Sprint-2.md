@@ -127,6 +127,46 @@ This communication model is used in flows such as authentication, lost-report vi
 
 <img width="1032" height="272" alt="Image" src="https://github.com/user-attachments/assets/7b53e44b-2b55-4a21-b8a1-f579d168b28b" />
 
+### Flutter
+In the Flutter application, the user interacts with Flutter widgets (the View). Widgets do not access Firebase or device APIs directly: they call methods on a ViewModel, implemented as a `ChangeNotifier` (for example `AuthViewModel`, `HomeViewModel`, `ReportLostItemController` or `ClaimFormController`). The ViewModel holds the screen state and asks the data layer for what it needs through an interface (`LostReportRepository`, `ClaimRepository`, `AuthService`, the analytics repositories). Only the data layer talks to Firebase Auth, Cloud Firestore, Firebase Storage, the device APIs (camera, GPS, connectivity, biometrics, local storage) and external services such as Google Maps.
+
+Dependencies are passed through constructors, so each ViewModel can be tested with fake repositories instead of Firebase. When a ViewModel changes its state it calls `notifyListeners()`, and the widget that wraps that part of the screen in a `ListenableBuilder` rebuilds it.
+
+Most reads are one-time requests that return a `Future`; screens that must show fresh data (login role check and the feature usage BQ) read with `Source.server`. The notifications screen uses a Firestore `snapshots()` stream to update in real time. Two processes run outside the screens: `PendingReportSync`, started in `main.dart`, sends the reports saved offline when the connection returns, and the Cloud Functions (`aggregateFeatureUsage`, every hour, and `sendPossibleMatchEmail`) react to data written in Firestore without being called by the app.
+
+The general interaction flow is:
+
+1. The user performs an action in a widget.
+2. The widget calls a method of its ViewModel.
+3. The ViewModel requests data or an operation through a repository or service interface.
+4. The data layer interacts with Firebase, a device API or an external service.
+5. The result returns to the ViewModel as a `Future` (or a `Stream` for real-time data).
+6. The ViewModel updates its state and calls `notifyListeners()`.
+7. `ListenableBuilder` rebuilds the affected part of the screen.
+
+| Flow | View | ViewModel | Data layer | Source |
+|---|---|---|---|---|
+| Report lost item | `ReportLostItemScreen` | `ReportLostItemController` | `LostReportRepository` | Firestore, Storage, local offline queue |
+| Sign in | `LoginScreen` | `AuthViewModel` | `AuthService` | Firebase Auth, Firestore role, biometrics |
+| Home and possible match | `HomeScreen`, `MatchAlertScreen` | `HomeViewModel` | report repositories, `MatchingService` | Firestore |
+| Report with location | `ReportItemScreen` | `ItemViewModel` | `ItemDao` | Firestore, GPS |
+| Claim a match | `ClaimFormScreen` | `ClaimFormController` | `ClaimRepository` | Firestore (`claims`, `claimPrivate`) |
+| Analytics dashboard | `AnalyticsDashboardScreen` | one ViewModel per BQ panel | analytics repositories | Firestore (`analytics/*`) |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint2-Flutter-Interaction.png" alt="Flutter component interaction" width="75%" />
+</p>
+<p align="center"><b>Figure. Interaction between the layers of the Flutter app.</b></p>
+
+The sequence below shows the same communication for one concrete flow, reporting a lost item, including what happens when the device is offline.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint2-Flutter-Sequence.png" alt="Report lost item sequence" width="100%" />
+</p>
+<p align="center"><b>Figure. Sequence of the report lost item flow in Flutter.</b></p>
+
+**Rationale.** Keeping widgets free of data access means a screen can change without touching Firebase code, and the data source can change (online, offline queue, cache) without touching the screen. Passing interfaces to the ViewModels lets each flow be tested in isolation, and `ListenableBuilder` rebuilds only the part of the screen that changed.
+
 ## 3.c. Design Patterns and Architectural Tactics
 
 ### Strategy Pattern – Emilio Zea
