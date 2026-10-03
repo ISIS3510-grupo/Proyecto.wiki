@@ -311,6 +311,21 @@ In the last part of the interview, I asked a couple of his opinions on the proce
 ## Student who found an item
 <img width="1000" height="950" alt="Persona_2 drawio" src="https://github.com/user-attachments/assets/441558c7-3564-447a-af1c-097c6713b936" />
 
-
-
 ***
+
+# Strategy Pattern – Emilio Zea
+
+The Strategy Pattern was implemented in the Smart Lost–Found Matching feature. Its purpose is to separate the algorithm used to calculate the similarity between a lost report and a found item from the service responsible for finding possible matches.
+
+The `MatchingStrategy` interface defines the operation required to calculate a matching score. `BasicMatchingStrategy` provides the current implementation and evaluates four attributes:
+
+- Category: 40%
+- Location: 25%
+- Date: 20%
+- Description/text similarity: 15%
+
+`MatchingService` receives a `MatchingStrategy` through dependency injection and uses it to calculate the score of each available found item. Items whose score reaches the configured threshold are considered possible matches and are ordered from highest to lowest score.
+(<img width="1042" height="246" alt="Matching_Strategy_CampusFind drawio" src="https://github.com/user-attachments/assets/251d7288-5000-40f7-9449-75e694ce9158" />)
+
+**Rationale:**  
+The Strategy Pattern was used to separate the matching algorithm from the service responsible for finding possible matches. `MatchingService` depends on the `MatchingStrategy` interface instead of directly depending on `BasicMatchingStrategy`. This allows the matching algorithm to be replaced or modified without changing the rest of the matching flow. For example, a future strategy could use different weights or additional item characteristics while keeping the same `MatchingService`. This design also improves testability because different strategy implementations can be injected when needed.
