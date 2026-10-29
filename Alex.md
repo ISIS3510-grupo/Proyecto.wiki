@@ -300,18 +300,6 @@ The lost-item report flow integrates the device GPS to obtain the user’s curre
 
 The application uses the current GPS coordinates as contextual information to suggest a relevant campus location during lost-item reporting. The location obtained from the device is processed by the corresponding ViewModel and compared with known campus locations. Based on this context, the UI can provide a more appropriate location suggestion. This reduces manual input and makes the report creation process more efficient.
 
-# Possible match count per lost report – Type 2 BQ
-
-This functionality answers the Type 2 Business Question by calculating the number of possible matches associated with each lost report. PossibleMatchesDataSource observes the corresponding Firestore match data, while PossibleMatchesViewModel maintains the current list and exposes the match count to the UI. Jetpack Compose observes this state and updates the displayed count automatically when the backend data changes.
-
-# Android notification when a new possible match is detected
-
-The Kotlin application provides native Android notifications when a new possible match is detected for a student’s lost report. The notification flow is connected to the match/notification data stored in Firestore and is handled by the Android application. When a relevant notification is detected, the system displays a native notification to the user. This allows new matches to be surfaced without requiring the student to manually open the application.
-
-# Email notification infrastructure using Firebase Functions and Resend
-
-The backend includes an external email notification flow implemented with Firebase Cloud Functions and Resend. A Cloud Function reacts to the creation of a possible-match notification in Firestore, retrieves the recipient information from users/{recipientUid}, and sends the corresponding email through Resend. The Resend API key is stored securely using Firebase Secret Manager, keeping credentials outside the source code.
-
 # How My Business Question Was Answered Through the Analytics Pipeline
 
 **Business Question Type 4:**  
@@ -339,3 +327,191 @@ Current semester → Found items → Filter status = available → Filter donati
 The computed results are presented through the Outcome Visualization stage of the pipeline.
 
 The Donation Potential view displays the aggregated results by category, corresponding to the Ranked Bar Chart – Donation Potential by Category defined in the analytics pipeline. This allows administrators to identify which categories contain the greatest number of unclaimed items with potential for donation to external organizations.
+
+## Sprint 3
+
+### 1. Android Notifications for Possible Matches
+
+
+#### Feature Description
+
+This feature allows students to receive native Android notifications when a possible match is detected for one of their lost-item reports.
+
+When a student opens a notification, the application navigates to the corresponding match details screen, where the actual found-item information is retrieved from Firebase Firestore.
+
+#### Implementation
+
+The implementation uses Firebase Firestore, Cloud Functions, Android notifications, and the MVVM architecture.
+
+**1. Notification Generation — Firebase Backend**
+
+A Firebase Cloud Function was developed using the `onDocumentCreated` trigger to detect new documents in the `matches` collection.
+
+When a new match is registered, the function retrieves its `matchId` and `ownerUid` and creates a corresponding document in the `notifications` collection.
+
+Each notification contains:
+
+- `recipientUid`: The student who should receive the notification.
+- `matchId`: The identifier of the detected match.
+- `channel`: The notification channel (`in_app`).
+- `sentAt`: The notification creation timestamp.
+
+A deterministic document identifier, based on the match ID and recipient UID, is used to prevent duplicate notification records.
+
+The function was implemented in the backend and submitted through a Pull Request. Its deployment is part of the pending integration with Smart Matching.
+
+**2. Notification Monitoring**
+
+`NotificationsRepository` uses a Firestore snapshot listener to observe notification documents associated with the authenticated student.
+
+The query filters notifications using `recipientUid` and orders them by their creation timestamp.
+
+`NotificationsViewModel` manages the retrieved records and determines which notifications have not already been displayed on the device.
+
+**3. Android Notification Display**
+
+`AppNavigation` observes the pending notifications through the ViewModel.
+
+When a new notification is available, `MatchNotificationService` attempts to display a native Android notification.
+
+After the notification is successfully displayed, its identifier is saved locally through SharedPreferences to prevent duplicate alerts.
+
+**4. Navigation to Match Details**
+
+When the student selects an Android notification, the application retrieves the associated `matchId` and navigates to `MatchAlertScreen`.
+
+`PossibleMatchesRepository` retrieves the corresponding match document from Firestore and verifies that it belongs to the authenticated student.
+
+The application then obtains the associated `foundItemId`, which is used by `FoundItemDetailViewModel` to retrieve the actual found-item information.
+
+Finally, the screen displays the item's real title and location instead of hardcoded information.
+
+The student can review the possible match or select the "Not mine" option.
+
+---
+
+### 2. Business Question — Possible Match Count per Lost Report
+
+**Business Question:** How many possible matches are found for a student's lost-item report?
+
+**Type:** 2  
+
+#### Description
+
+This Business Question determines the number of possible matches identified for a specific lost-item report.
+
+Its objective is to provide students with updated information about possible matches generated by the Smart Matching system, helping them follow the recovery process of their lost belongings.
+
+#### Data Source
+
+The Business Question uses the Firebase Firestore `matches` collection.
+
+The main fields used are:
+
+- `reportId`: Identifier of the lost-item report.
+- `ownerUid`: Identifier of the student who created the report.
+- `foundItemId`: Identifier of the corresponding found item.
+- `score`: Similarity score assigned by the Smart Matching system.
+
+#### Implementation
+
+The implementation follows the MVVM architecture, separating database access, business logic, and user interface components.
+
+**1. Data Retrieval**
+
+`PossibleMatchesRepository` registers a Firestore snapshot listener on the `matches` collection.
+
+The query applies two filters:
+
+- `ownerUid` must equal the authenticated student's UID.
+- `reportId` must equal the selected lost-item report ID.
+
+This ensures that the retrieved records correspond only to the student's selected report.
+
+**2. Match Count Calculation**
+
+The repository converts the retrieved Firestore documents into a list of `PossibleMatch` objects.
+
+`PossibleMatchesViewModel` maintains this list and calculates the number of matches using:
+
+`matchCount = matches.size`
+
+Each matching document represents one possible match associated with the selected lost-item report.
+
+**3. Real-Time Updates**
+
+The Firestore snapshot listener observes changes in the matching records.
+
+Whenever the results change, the repository updates the ViewModel, which recalculates the match count.
+
+Because the ViewModel exposes its data through observable Compose state, the interface can automatically update when the count changes.
+
+**4. User Interface Integration**
+
+The calculated count is displayed in `LostReportDetailScreen`.
+
+Students can see how many possible matches are associated with their reports and navigate to the details of an available match.
+
+#### Justification
+
+This Business Question helps reduce uncertainty during the lost-item recovery process by informing students about the number of potential matches identified by the system.
+
+Instead of relying on hardcoded or temporary values, the implementation uses matching records stored in Firestore.
+
+Filtering by both the authenticated student and the selected report ensures that the result is relevant to the specific lost item.
+
+---
+
+### 3. Local Storage — Persistent Notification Deduplication Using SharedPreferences
+
+
+#### Strategy
+
+Persistent Notification Deduplication
+
+#### Technology
+
+Android SharedPreferences
+
+#### Description
+
+We implemented a local storage strategy to prevent students from receiving the same possible match notification multiple times.
+
+The application stores identifiers of previously displayed notifications and uses this information to determine whether a notification should be displayed again.
+
+The stored information remains available across normal application restarts.
+
+#### Implementation
+
+The strategy is implemented in `NotificationsViewModel`, using Android SharedPreferences.
+
+The application initializes a preferences file named:
+
+`smart_match_notifications`
+
+Each successfully displayed notification is registered locally using the following structure:
+
+`notified_<notificationId> = true`
+
+The process follows these steps:
+
+1. `NotificationsRepository` receives notification records from Firestore.
+2. `NotificationsViewModel` checks whether each notification identifier has already been stored in SharedPreferences.
+3. If the identifier already exists, the notification is skipped.
+4. If the identifier has not been stored, the application attempts to display the Android notification.
+5. After successful display, `markAsNotified()` stores the notification identifier locally.
+6. During subsequent application sessions, the stored identifiers are checked to avoid displaying the same notifications again.
+
+#### Local Storage Flow Diagram
+
+<img width="1536" height="1024" alt="Image" src="https://github.com/user-attachments/assets/a5739827-c690-4ba7-a8a3-0c68f4de3a56" />
+
+#### Rationale
+
+SharedPreferences was selected because the application only needs to store small amounts of simple key-value information: notification identifiers associated with Boolean values.
+
+This mechanism provides fast local access and does not require an internet connection to retrieve previously stored information.
+
+Using a local database would introduce unnecessary complexity for this requirement, while storing notification display history in Firestore would require additional backend operations.
+
+By persisting notification identifiers locally, the application prevents repeated alerts across sessions and improves the student experience without introducing unnecessary storage or network overhead.
