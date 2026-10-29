@@ -87,12 +87,12 @@ Additionally, managing these options through Firestore makes the application eas
 
 | App | Implemented feature | Responsible |
 |---|---|---|
-| Kotlin | Android notification when a new possible match is detected | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#android-notification-when-a-new-possible-match-is-detected) |
+| Kotlin | Android notification when a new possible match is detected | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#1-android-notifications-for-possible-matches) |
 
 
 ### 3.2. Business Questions
 
-**How many possible matches are found for a student's lost-item report?** [Alex – BQ Type 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex)
+**How many possible matches are found for a student's lost-item report?** [Alex – BQ Type 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#2-business-question--possible-match-count-per-lost-report)
 
 
 ### 3.3. Eventual Connectivity
@@ -101,7 +101,7 @@ Additionally, managing these options through Firestore makes the application eas
 
 | Team Member | App | Storage Strategy | Rationale | Implementation |
 |---|---|---|---|---|
-| [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#local-storage) | Kotlin | Persistent Notification Deduplication Using SharedPreferences | Prevents students from receiving the same possible match notification repeatedly. SharedPreferences is suitable because only small amounts of key-value data need to be stored locally. It also avoids unnecessary Firestore operations and works without an internet connection. | The application uses `SharedPreferences` in `NotificationsViewModel` to store previously displayed notification IDs. Each notification is recorded using the key `notified_<notificationId>` with a Boolean value. Before displaying a notification, the application checks whether it has already been recorded. After displaying it, the ID is saved locally, allowing the information to persist across app restarts. |
+| [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#3-local-storage--persistent-notification-deduplication-using-sharedpreferences) | Kotlin | Persistent Notification Deduplication Using SharedPreferences | Prevents students from receiving the same possible match notification repeatedly. SharedPreferences is suitable because only small amounts of key-value data need to be stored locally. It also avoids unnecessary Firestore operations and works without an internet connection. | The application uses `SharedPreferences` in `NotificationsViewModel` to store previously displayed notification IDs. Each notification is recorded using the key `notified_<notificationId>` with a Boolean value. Before displaying a notification, the application checks whether it has already been recorded. After displaying it, the ID is saved locally, allowing the information to persist across app restarts. |
 | [Jhostin]() | Flutter | | | |
 
 ### 3.5. Multithreading
