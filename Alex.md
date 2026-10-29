@@ -300,6 +300,16 @@ The lost-item report flow integrates the device GPS to obtain the user’s curre
 
 The application uses the current GPS coordinates as contextual information to suggest a relevant campus location during lost-item reporting. The location obtained from the device is processed by the corresponding ViewModel and compared with known campus locations. Based on this context, the UI can provide a more appropriate location suggestion. This reduces manual input and makes the report creation process more efficient.
 
+# Firebase Integration for Context-Aware Location Suggestions
+
+**External Service:** Firebase Firestore
+
+I integrated Firebase Firestore to retrieve campus locations and item categories dynamically instead of using hardcoded values.
+
+The application uses these locations together with the device's GPS to suggest a relevant campus location when students report a lost item.
+
+This integration keeps the available options updated and improves consistency in lost-item reports.
+
 # How My Business Question Was Answered Through the Analytics Pipeline
 
 **Business Question Type 4:**  
