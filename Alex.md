@@ -504,7 +504,7 @@ The process follows these steps:
 
 #### Local Storage Flow Diagram
 
-<img width="1536" height="1024" alt="Image" src="https://github.com/user-attachments/assets/a5739827-c690-4ba7-a8a3-0c68f4de3a56" />
+<img width="900" src="https://github.com/user-attachments/assets/a5739827-c690-4ba7-a8a3-0c68f4de3a56" />
 
 #### Rationale
 
