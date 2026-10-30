@@ -525,3 +525,56 @@ This mechanism provides fast local access and does not require an internet conne
 Using a local database would introduce unnecessary complexity for this requirement, while storing notification display history in Firestore would require additional backend operations.
 
 By persisting notification identifiers locally, the application prevents repeated alerts across sessions and improves the student experience without introducing unnecessary storage or network overhead.
+
+### 4. Eventual Connectivity — Connectivity-Aware Notification Delivery
+
+**App:** Kotlin  
+**Responsible:** Alex
+
+#### Strategy
+
+Network Connectivity Monitoring with Automatic Notification Resynchronization.
+
+#### Implementation
+
+The application integrates the existing `ConnectivityObserver` with the possible match notification system.
+
+**1. Connectivity Monitoring**
+
+`ConnectivityObserver` uses Android's `ConnectivityManager` and `NetworkCallback` to detect changes in network connectivity.
+
+The observer checks whether the device has a validated internet connection and exposes the result through an observable `isConnected` state.
+
+In `AppNavigation`, the observer is initialized using `remember()` and its lifecycle is managed through `DisposableEffect`, which starts monitoring when the component becomes active and unregisters the callback when it is disposed.
+
+**2. Offline Behavior**
+
+When the device loses internet connectivity, the notification handling logic detects that `isConnected` is false and avoids displaying pending possible match notifications.
+
+Previously displayed notification identifiers remain stored locally through SharedPreferences.
+
+**3. Automatic Reconnection**
+
+When internet connectivity is restored, `ConnectivityObserver` updates its state.
+
+The `LaunchedEffect` in `AppNavigation` reacts to this change and reevaluates the pending notification.
+
+Firebase Firestore manages the reconnection of its snapshot listeners, allowing the application to receive updated notification records without manually implementing a synchronization queue.
+
+**4. Integration with Local Storage**
+
+Before a notification is displayed, `NotificationsViewModel` checks SharedPreferences to determine whether its identifier has already been stored.
+
+If the notification was previously displayed, it is skipped. Otherwise, the application can display it when connectivity is available and save its identifier locally after successful display.
+
+This connects the Eventual Connectivity strategy with the Persistent Notification Deduplication strategy documented in the Local Storage section.
+
+#### Rationale
+
+This strategy was selected because possible match notifications depend on information stored remotely in Firebase Firestore.
+
+Using the existing `ConnectivityObserver` allows the application to react to connectivity changes without duplicating network monitoring functionality.
+
+Firestore's automatic listener synchronization handles the retrieval of updated records after reconnection, while SharedPreferences prevents repeated notifications.
+
+Together, these mechanisms provide connectivity-aware notification handling while keeping the implementation lightweight and consistent with the application's architecture.
