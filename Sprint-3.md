@@ -27,6 +27,17 @@ Additionally, managing these options through Firestore makes the application eas
 ---
 ### Flutter
 
+#### Smart Matching and Active Reports Improvements
+
+During Sprint 3, the Smart Lost–Found Matching functionality was improved so that possible matches are generated and persisted by the backend instead of depending on the student opening the application.
+
+The Home screen was also improved to display up to five active lost reports, their current status, and a report-specific Possible Match action when a persisted match exists.
+
+**Justification:**
+
+Persisting possible matches in the backend makes the matching process independent from the mobile application lifecycle. Displaying multiple active reports also gives students a clearer overview of their ongoing lost-item cases and their associated possible matches.
+
+
 ## 2. Eventual Connectivity Strategies
 
 ### 2.1. Kotlin
@@ -43,6 +54,14 @@ Additionally, managing these options through Firestore makes the application eas
 
 ### 2.2. Flutter
 
+Cached Home Data with Firestore Resynchronization
+
+Strategy: Persistent Home Cache with Cache-First Loading and Firestore Refresh.
+
+Rationale: The Home screen depends on remote information such as active lost reports and their possible matches. If connectivity is temporarily unavailable, the application keeps showing the latest successfully loaded information instead of leaving the user without useful data.
+
+Implementation: When Home is opened, cached active reports and possible matches are displayed immediately while the application attempts to retrieve updated information from Firestore. If the request succeeds, the UI and local cache are updated. If connectivity fails, the cached information remains visible and the application indicates that previously loaded information is being shown. Pull-to-refresh can be used to request fresh data once connectivity is available again.
+
 ## 3. Implemented Functionalities and Design Details
 
 ### 3.1. Features
@@ -54,7 +73,6 @@ Additionally, managing these options through Firestore makes the application eas
 |---|---|---|
 | Kotlin | Biometric identity verification | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#biometric-identity-verification) |
 | Kotlin | Smart Lost–Found Matching | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#smart-lostfound-matching) |
-| Kotlin | Report Bottleneck analytics visualization | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#report-bottleneck-analytics-visualization) |
 | Kotlin | Drop-off Instructions screen (S12) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#drop-off-instructions-screen-s12) |
 | Kotlin | Directions to the Lost & Found location through Google Maps (External Service) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#directions-to-the-lost--found-location-through-google-maps-external-service) |
 | Kotlin | Average Match-Search Time analytics visualization (Individual BQ) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#average-match-search-time-analytics-visualization-individual-bq) |
@@ -63,7 +81,6 @@ Additionally, managing these options through Firestore makes the application eas
 | Flutter | Active lost report and possible match display on the Home screen | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Smart Lost–Found Matching | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Possible Match Alert screen (S08) | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
-| Flutter | Report Bottleneck analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Drop-off Instructions screen (S12) | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Directions to the Lost & Found location through Google Maps | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 | Flutter | Report Registration Time analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
@@ -97,12 +114,30 @@ Additionally, managing these options through Firestore makes the application eas
 | App | Implemented feature | Responsible |
 |---|---|---|
 | Kotlin | Android notification when a new possible match is detected | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#1-android-notifications-for-possible-matches) |
+| Flutter | Persistent Home caching with offline fallback and pull-to-refresh | [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio) |
+| Flutter / Analytics | Report bottleneck analysis by lifecycle stage (Type 2 BQ) | [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio) |
+| Flutter | Report Bottleneck analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
 
 
 ### 3.2. Business Questions
 
 **How many possible matches are found for a student's lost-item report?** [Alex – BQ Type 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#2-business-question--possible-match-count-per-lost-report)
 
+#### Business Question: At which stage do reports get stuck the most? (reported, found, ready for pickup, claimed)
+
+Responsible: Emilio Zea
+
+Type: Type 2 – Direct UX Improvement
+
+Rationale: This Business Question was created to identify the stage of the lost-item lifecycle where reports remain without progressing for the longest time. Detecting these bottlenecks helps understand where the recovery process may be slowing down and can guide future improvements to the user experience and report workflow.
+
+Data used: Lost report records stored in Firestore, specifically the report status and the timestamp associated with the last status change.
+
+Computation: A report is considered stuck when it has remained in the same stage for more than 7 days. The analysis groups these stuck reports by lifecycle stage: reported, found, ready_for_pickup, and claimed.
+
+Presentation: The result is visualized in the analytics dashboard using a scorecard with the total number of stuck reports and a bar chart showing how many stuck reports belong to each lifecycle stage.
+
+Expected use: The visualization helps identify which stage accumulates the most delayed reports so that the team can focus future improvements on that part of the recovery process.
 
 ### 3.3. Eventual Connectivity
 
@@ -127,6 +162,6 @@ The implemented connectivity strategies and their justifications are documented 
 | Team Member | App | Strategy | Rationale | Implementation |
 |---|---|---|---|---|
 | [Daniel]() | Kotlin | | | |
-| [Emilio]() | Flutter | | | |
+| Emilio | Flutter | Persistent Home Cache with Cache-First Loading | Improves perceived loading performance and search efficiency by displaying previously loaded active reports and possible matches immediately, reducing unnecessary repeated Firestore reads. It also supports eventual connectivity by keeping useful Home information available during temporary connectivity failures. | The application stores the latest successfully loaded active reports and possible-match information locally. When Home opens, cached data is shown immediately while Firestore is refreshed in the background. This makes report and possible-match retrieval more efficient because recently loaded information can be reused instead of waiting for a full remote query every time. If the request succeeds, both the UI and cache are updated. If connectivity fails, the cached information remains visible with an offline indication. The cache uses a 5-minute freshness period, while older cached data can still be used as an offline fallback. Pull-to-refresh forces a new Firestore request without requiring logout/login. |
 
 ## 4. Ethics Video
