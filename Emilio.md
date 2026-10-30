@@ -413,12 +413,6 @@ Matching feature. When the system identifies a possible match, the student can o
 
 ---
 
-## Feature: Staff access to the Analytics Dashboard
-
-Administrative access feature. Authorized staff users can sign in through the staff flow and access the Analytics Dashboard, where the implemented Business Questions and process metrics are displayed.
-
----
-
 ## Feature: Report Bottleneck Analytics
 
 Type 2 BQ feature. The analytics system identifies how many reports have remained for more than the defined threshold in each stage of the process: `reported`, `found`, `ready_for_pickup` and `claimed`. The result is displayed in the Analytics Dashboard to show where reports are getting stuck.
