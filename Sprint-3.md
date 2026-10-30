@@ -31,6 +31,16 @@ Additionally, managing these options through Firestore makes the application eas
 
 ### 2.1. Kotlin
 
+
+#### Connectivity-Aware Notification Delivery with Automatic Resynchronization
+
+**Strategy:** Network Connectivity Monitoring with Automatic Firestore Resynchronization.
+
+**Rationale:** This strategy allows the application to handle connectivity interruptions and process pending notifications after reconnection, while SharedPreferences prevents duplicate notifications.
+
+**Detailed implementation:** [Alex — Eventual Connectivity](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#4-eventual-connectivity--connectivity-aware-notification-delivery)
+
+
 ### 2.2. Flutter
 
 ## 3. Implemented Functionalities and Design Details
@@ -96,6 +106,8 @@ Additionally, managing these options through Firestore makes the application eas
 
 
 ### 3.3. Eventual Connectivity
+
+The implemented connectivity strategies and their justifications are documented in Section 2.
 
 ### 3.4. Local Storage
 
