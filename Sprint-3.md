@@ -121,23 +121,41 @@ Implementation: When Home is opened, cached active reports and possible matches 
 
 ### 3.2. Business Questions
 
-**How many possible matches are found for a student's lost-item report?** [Alex – BQ Type 2](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#2-business-question--possible-match-count-per-lost-report)
+#### **Business Question:** How many possible matches are found for a student's lost-item report?
 
-#### Business Question: At which stage do reports get stuck the most? (reported, found, ready for pickup, claimed)
+**Responsible:** Alex Pérez
 
-Responsible: Emilio Zea
+**Type:** Type 2 – Direct UX Improvement
 
-Type: Type 2 – Direct UX Improvement
+**Rationale:** This Business Question was created to help students understand whether their lost-item reports have potential matches. Providing this information directly in the application reduces uncertainty and allows students to identify when there are possible items worth reviewing, improving the overall recovery experience.
 
-Rationale: This Business Question was created to identify the stage of the lost-item lifecycle where reports remain without progressing for the longest time. Detecting these bottlenecks helps understand where the recovery process may be slowing down and can guide future improvements to the user experience and report workflow.
+**Data used:** Possible match records stored in Firestore, specifically the `matches` collection. The application uses the report identifier (`reportId`) and the student's identifier (`ownerUid`) to retrieve the matches associated with a specific lost-item report.
 
-Data used: Lost report records stored in Firestore, specifically the report status and the timestamp associated with the last status change.
+**Computation:** The application queries Firestore for possible matches belonging to the authenticated student and the selected lost-item report. The total number of matches is calculated by counting the retrieved records using `matches.size`.
 
-Computation: A report is considered stuck when it has remained in the same stage for more than 7 days. The analysis groups these stuck reports by lifecycle stage: reported, found, ready_for_pickup, and claimed.
+**Presentation:** The result is displayed in the Lost Report Detail screen, showing the total number of possible matches associated with the selected report.
 
-Presentation: The result is visualized in the analytics dashboard using a scorecard with the total number of stuck reports and a bar chart showing how many stuck reports belong to each lifecycle stage.
+**Expected use:** Students can quickly identify whether their lost-item report has potential matches without repeatedly searching through all found items. This helps them focus on relevant results and makes the lost-item recovery process more efficient.
 
-Expected use: The visualization helps identify which stage accumulates the most delayed reports so that the team can focus future improvements on that part of the recovery process.
+---
+
+#### **Business Question:** At which stage do reports get stuck the most? (reported, found, ready for pickup, claimed)
+
+**Responsible:** Emilio Zea
+
+**Type:** Type 2 – Direct UX Improvement
+
+**Rationale:** This Business Question was created to identify the stage of the lost-item lifecycle where reports remain without progressing for the longest time. Detecting these bottlenecks helps understand where the recovery process may be slowing down and can guide future improvements to the user experience and report workflow.
+
+**Data used:** Lost report records stored in Firestore, specifically the report status and the timestamp associated with the last status change.
+
+**Computation:** A report is considered stuck when it has remained in the same stage for more than 7 days. The analysis groups these stuck reports by lifecycle stage: reported, found, ready_for_pickup, and claimed.
+
+**Presentation:** The result is visualized in the analytics dashboard using a scorecard with the total number of stuck reports and a bar chart showing how many stuck reports belong to each lifecycle stage.
+
+**Expected use:** The visualization helps identify which stage accumulates the most delayed reports so that the team can focus future improvements on that part of the recovery process.
+
+---
 
 ### 3.3. Eventual Connectivity
 
