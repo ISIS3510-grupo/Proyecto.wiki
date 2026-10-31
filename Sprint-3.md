@@ -72,6 +72,15 @@ The DAO (Data Access Object) pattern is conventionally intended for direct, low-
 
 **Detailed implementation:** [Alex — Eventual Connectivity](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#4-eventual-connectivity--connectivity-aware-notification-delivery)
 
+#### Offline Registration of Found Items with Automatic Resynchronization
+
+**Strategy:** Local pending queue with network connectivity monitoring and automatic upload when the connection returns.
+
+**Rationale:** Staff and students often find items in places with a weak or no connection, such as basements or crowded buildings. Instead of blocking the report or losing what the user typed, the application saves the found item on the device and sends it automatically when the connection is back, so the report is never lost and the user does not need to repeat it.
+
+**Implementation:** A `ConnectivityObserver` registers a network callback and exposes whether the device has a validated Internet connection. When the user submits a found item and there is no connection, the application saves the data and the photo on the device in a pending store (`SharedPreferences` for the data and private files for the photo) and tells the user that it will be sent later. When the observer detects that the connection returned, the pending items are uploaded one by one to Firebase (photo to Storage, public data and private characteristics to Firestore) and removed from the local store, so an item is never sent twice. The observer also re-checks the connection a few moments after a change, because the network state can be reported late.
+
+**Detailed implementation:** [Camilo — Connectivity-aware registration](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#connectivity-aware-registration-context-aware)
 
 ### 2.2. Flutter
 
