@@ -103,7 +103,7 @@ The DAO (Data Access Object) pattern is conventionally intended for direct, low-
 
 **Implementation:** The application reuses `ConnectivityObserver` to detect changes in the Internet connection. When the connection is lost, `DropOffInstructionsScreen` displays a warning and keeps the information previously saved using `SharedPreferences` available. When the connection returns, the warning disappears and `DropOffInstructionsViewModel` executes `loadOffice()` to retrieve the information from Firebase again and update the office details.
 
-**Detailed implementation:** [Daniel — Eventual Connectivity](https://github.com/ISIS3510-grupo/CampusFind_Kotlin/pull/65)
+**Detailed implementation:** [Daniel — Eventual Connectivity](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#eventual-connectivity--drop-off-instructions)
 
 
 ### 2.2. Flutter
@@ -193,8 +193,8 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 | Flutter | Pick the lost item photo from the phone gallery | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-pick-the-lost-item-photo-from-the-gallery) |
 | Flutter / Backend / Analytics | Feature response times and optimization priority (Type 5 BQ) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-system-features-have-the-longest-response-times-and-should-be-prioritized-for-optimization) |
 | Flutter / Backend / Analytics | Feature response times when an connection eventuality happens while the user is reporting an item | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
-| Kotlin / Backend / Analytics | Uclaimed items by category for student reuse campaigns (Type 4 BQ) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
-| Kotlin | Drop-off office caching with offline access and automatic updates | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
+| Kotlin / Backend / Analytics | Uclaimed items by category for student reuse campaigns (Type 4 BQ) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#business-question-type-4-what-types-of-frequently-found-and-unclaimed-items-at-the-end-of-the-semester-could-be-used-in-reuse-campaigns-carried-out-by-student-organizations) |
+| Kotlin | Drop-off office caching with offline access and automatic updates | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#caching--lost--found-office-information) |
 
 
 ### 3.2. Business Questions
