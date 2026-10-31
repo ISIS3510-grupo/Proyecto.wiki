@@ -157,6 +157,27 @@ Implementation: When Home is opened, cached active reports and possible matches 
 
 ---
 
+
+#### **Business Question:** Which system features have the longest response times and should be prioritized for optimization?
+
+**Responsible:** Jhostin Sánchez
+
+**Type:** Type 5 – Combination of Type 1 (app performance) and Type 3 (feature usage)
+
+**Rationale:** A slow feature that almost nobody uses matters less than a slightly slow one that students open many times a day. This question combines how long each feature takes with how often it is used, so the team can decide which part of the app to optimize first based on the real time students spend waiting.
+
+**Data used:**
+- `featureUsageEvents` (Firestore): one event per use of a feature (`uid`, `feature`, `platform`, `occurredAt`). Since Sprint 3 the Flutter app also sends `durationMs`, the time the student waited for that feature (password and biometric login, loading "My report" on Home, opening the report screens, sending a lost report). The rules only accept integer values between 0 and 10 minutes.
+- `performanceMetrics` (Firestore): times already measured by the team for match search (Kotlin) and report registration (lost and found).
+
+**Computation:** Both collections are exported to BigQuery with the "Stream Firestore to BigQuery" extension. The view `bq_feature_response_times` joins them and, for each feature and platform, computes the number of uses, the average, p50 and p90 response time in seconds, and an estimated total wait (`uses × average time`). The features are ranked by that total wait.
+
+**Presentation:** The "CampusFind · Business Questions" dashboard in Looker Studio has a section for this question with a bar chart of the average response time per feature and a table with uses, average, p90 and total wait, sorted by total wait.
+
+**Expected use:** With the current data, password login in Flutter is the first candidate to optimize (about 10.9 s on average and the largest total wait), followed by loading "My report" on Home and registering a found item. The team can use the ranking to choose what to improve in the next sprint and then check in the same dashboard whether the times went down.
+
+---
+
 ### 3.3. Eventual Connectivity
 
 The implemented connectivity strategies and their justifications are documented in Section 2.
