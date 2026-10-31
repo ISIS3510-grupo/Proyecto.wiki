@@ -174,6 +174,8 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 
 ### 3.2. Business Questions
 
+**Dashboard (Looker Studio, public view):** [CampusFind · Business Questions](https://lookerstudio.google.com/reporting/4b7f1def-1c0e-4e9d-8077-2a9400cd4642)
+
 #### **Business Question:** How many possible matches are found for a student's lost-item report?
 
 **Responsible:** Alex Pérez
