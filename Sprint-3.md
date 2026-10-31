@@ -146,10 +146,8 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 | Kotlin | Admin authentication with role validation against Firestore | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#admin-authentication-with-role-validation-against-firestore) |
 | Kotlin | Photo capture when registering a found item, uploaded to Firebase Storage and saved as photoPath | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#photo-capture-when-registering-a-found-item-sensor) |
 | Kotlin | Connectivity-aware registration: found items are saved on the device when offline and sent when the connection returns, without duplicates | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#connectivity-aware-registration-context-aware) |
-| Kotlin | Average time from reported to found, grouped by category (Type 2 BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#average-time-from-reported-to-found-by-category-type-2-bq) |
 | Kotlin | Smart claim verification: compares the student's answer with the item's private characteristics | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#smart-claim-verification) |
 | Kotlin | Private ownership detail stored separately from the public found item | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#private-ownership-detail-stored-separately) |
-| Kotlin | Ownership verification rate with and without private characteristics (individual BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#how-my-business-question-was-answered-through-the-analytics-pipeline) |
 | Backend / External Service / Kotlin | SMS notification with Twilio, sent by a Cloud Function when a possible match is created (trial account, fixed template) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#sms-notification-with-twilio-external-service) |
 
 
