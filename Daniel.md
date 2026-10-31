@@ -393,61 +393,101 @@ This reduces the dependency on Google Maps and makes it easier to maintain or re
 
 ## Smart Matching Improvements
 
+After the feedback received during the Sprint 2 Viva Voce, improvements were made to Smart Matching so that the application uses the possible matches already stored in Firebase, instead of generating them again every time a student opens a report. Additionally, the matches were organized by score, with a particular focus on categories.
+
+**Implementation**
+
+**1. Using Stored Matches**
+
+In `AppNavigation.kt`, we removed the call to `SmartMatchingViewModel.generateMatches()`.
+
+Instead, we used `PossibleMatchesViewModel` and `PossibleMatchesRepository` to retrieve the matches stored in the Firestore `matches` collection, using the student identifier (`ownerUid`) and the report identifier (`reportId`).
+
+**2. Sorting Matches**
+
+In `PossibleMatchesRepository.kt`, we added `sortedByDescending { it.score }` to sort the matches from the highest score to the lowest.
+
+The first match is used to retrieve the found item's information through `FoundItemDetailViewModel`.
+
+**3. Category and Interface Improvements**
+
+In `FoundItemFactory.kt` and `LostReportRepository.kt`, we used `trim().lowercase()` to store categories in a consistent format.
+
+Additionally, in `ProfileScreen.kt`, we added `verticalScroll()` to allow students to scroll through the screen and view all the matches.
+
+**Justification**
+
+These changes were mainly applied to improve the stored matches between lost and found item reports without generating them again when opening a report. They also help display the highest-scoring results first, maintain a consistent format for categories, and make it easier to check the information in the application.
+
+
 ## Caching — Lost & Found Office Information
+
+**Strategy** -> Network Falling Back to Cache
+
+**Implementation**
+
+We created `OfficeLocationCache.kt` and integrated it with `OfficeLocationRepository` to implement the Caching strategy in the Drop-off Instructions screen.
+
+**1. Local Storage**
+
+`OfficeLocationCache` uses `SharedPreferences` to save office information, such as its name, address, coordinates, and status. Then, the `saveOffice()` function stores the data, while `getOffice()` allows retrieving it.
+
+**2. Firestore Integration**
+
+In `OfficeLocationRepository.kt`, the application first queries the `officeLocations` collection in Firebase. When the query is successful, `saveOffice()` is used to store a local copy of the information.
+
+**3. Offline Fallback**
+
+If the Firestore query fails, the repository uses `getOffice()` to retrieve the previously saved data. If stored information is available, it can be displayed in `DropOffInstructionsScreen`, even when the student does not have an Internet connection.
+
+**Rationale**
+
+This strategy was implemented so that we could access the Lost & Found office information when connectivity problems occur. By storing the data locally, the Kotlin application can display important information for dropping off a found item without depending on Firestore.
 
 ## Eventual Connectivity — Drop-off Instructions
 
-Durante el Sprint 3, implementamos Eventual Connectivity en la pantalla Drop-off Instructions para que los estudiantes puedan seguir consultando la información de la oficina de objetos perdidos cuando se pierde la conexión a Internet.
+**Strategy** -> Network Connectivity Monitoring with Automatic Firestore Refresh.
 
-La aplicación detecta los cambios de conectividad, muestra un aviso cuando el dispositivo está desconectado y permite consultar la información almacenada previamente. Además, cuando regresa Internet, se realiza una nueva consulta a Firebase Firestore para actualizar automáticamente los datos de la oficina.
+**Implementation**
 
-Implementation
+We reused `ConnectivityObserver` and integrated it with the Drop-off Instructions screen.
 
-1. Connectivity Monitoring
+**1. Connectivity Monitoring**
 
-Para detectar los cambios en la conexión a Internet, reutilizamos la clase ConnectivityObserver.kt, que utiliza ConnectivityManager y NetworkCallback de Android.
+`ConnectivityObserver` uses `ConnectivityManager` and `NetworkCallback` to detect changes in the Internet connection. `DropOffInstructionsViewModel` receives these changes and updates the `isConnected` state.
 
-Este componente permite identificar cuándo el dispositivo pierde o recupera una conexión válida a Internet y notifica los cambios al DropOffInstructionsViewModel.
+**2. Offline Behavior**
 
-2. Offline Behavior
+When the connection is lost, `DropOffInstructionsScreen` displays the message *"No internet connection. Showing saved drop-off information."* The screen keeps the office information that was already loaded visible. Additionally, if a new Firestore query fails, `OfficeLocationRepository` can retrieve the data saved in `SharedPreferences`.
 
-En DropOffInstructionsViewModel.kt, utilizamos la variable isConnected para mantener actualizado el estado de la conexión.
+**3. Automatic Reconnection**
 
-Cuando el dispositivo pierde Internet, DropOffInstructionsScreen.kt muestra el siguiente mensaje:
+When the device can connect to the Internet again, `ConnectivityObserver` notifies the ViewModel, which executes `loadOffice()` again to retrieve the office information through `OfficeLocationRepository`. The offline message disappears, and the application tries to update the data automatically without the student having to leave the screen.
 
-"No internet connection. Showing saved drop-off information."
+**Rationale**
 
-Además, gracias al Caching implementado anteriormente, si la consulta a Firestore falla, la aplicación puede recuperar la información de la oficina almacenada en SharedPreferences, siempre que se haya guardado previamente.
-
-3. Automatic Refresh After Reconnection
-
-En DropOffInstructionsViewModel.kt, implementamos un mecanismo para identificar cuándo el dispositivo recupera la conexión después de haber estado desconectado.
-
-Cuando ConnectivityObserver detecta que Internet ha regresado, el ViewModel ejecuta nuevamente la función loadOffice().
-
-Esta función utiliza OfficeLocationRepository para consultar la información actualizada desde Firebase Firestore.
-
-4. User Interface Updates
-
-En DropOffInstructionsScreen.kt, la interfaz responde al estado de conexión que recibe del ViewModel.
-
-Cuando no hay Internet, se muestra el aviso de desconexión. Cuando la conexión regresa, el aviso desaparece y la aplicación intenta actualizar los datos de la oficina sin que el estudiante tenga que salir y volver a ingresar a la pantalla.
-
-Justification
-
-Implementamos esta estrategia para evitar que los problemas de conectividad afecten la consulta de las instrucciones de entrega de objetos encontrados.
-
-De esta manera, los estudiantes pueden seguir consultando la información previamente guardada de la oficina y, cuando recuperan Internet, la aplicación intenta actualizarla automáticamente sin necesidad de realizar una acción adicional.
-
-Testing
-
-Probamos la funcionalidad mediante el emulador de Android.
-
-Primero abrimos Drop-off Instructions con conexión a Internet para cargar la información de la oficina. Después desactivamos la conexión mientras permanecíamos en la pantalla y comprobamos que apareciera el aviso de desconexión y que la información guardada continuara disponible.
-
-Finalmente, activamos nuevamente Internet y verificamos que el aviso desapareciera y que la aplicación volviera a cargar la información de Firestore.
+This allows us to continue checking the drop-off instructions when there are connection problems. Additionally, by detecting when the connection returns, the application can update the office information without the student having to perform any additional action.
 
 
 ## Business Question Type 4: What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
 
+As mentioned on the Sprint 3 page, this is a Type 4 BQ that aims to identify the categories of found items that remain unclaimed at the end of the semester. The objective is to use this information so that student organizations can identify types of items that could be used in future reuse campaigns.
+
+**Data Used**
+
+To answer this question, we use the information about found items stored in the Firebase `foundItems` collection. This data is processed in BigQuery, where the item categories and the items that remain unclaimed during the corresponding semester are identified.
+
+**Implementation**
+
+**1. Data Processing**
+
+In BigQuery, the records of unclaimed items from the semester are grouped by category. Then, the number of items in each category is calculated, and the results are sorted from highest to lowest.
+
+**2. Data Visualization**
+
+A horizontal bar chart called *Unclaimed items by category* is generated, allowing us to compare the categories and the number of unclaimed items. Two indicators are also included: one shows how many categories have unclaimed items, and the other shows the highest number of items recorded in a single category.
+
+**Rationale**
+
+This Business Question allows us to use the information collected by CampusFind for a purpose beyond recovering lost items. By identifying the categories with the most unclaimed items, student organizations could use these results to plan reuse campaigns at the end of the semester, as long as the items are in suitable condition.
 
