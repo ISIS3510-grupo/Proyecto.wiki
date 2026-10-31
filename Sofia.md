@@ -483,7 +483,9 @@ The architecture implements a decoupled, event-driven analytics approach structu
 ## Sprint #3
 
 ### **DAO Design Patter Correction**
-<img width="2000" height="250" alt="data_remoteaccess" src="https://github.com/user-attachments/assets/910571e0-4a46-4db3-ae33-e0e03741a1ac" />
+<img width="2000" height="300" alt="data_remote_source" src="https://github.com/user-attachments/assets/b35be018-7b89-485f-89cb-56ee6ea552b6" />
+
+
 The diagram illustrates the MVVM architectural flow for campus location management and prioritization: the ReportItemScreen interacts with the ItemViewModel, which requests real-time GPS coordinates via LocationService and fetches building data from Cloud Firestore using ItemRemoteDataSource, incorporating an offline fallback to DefaultCampusLocations when network connectivity is unavailable.
 ### Eventual Connectivity Strategy
 **Strategy:** Our eventual connectivity strategy is an Offline-First Fallback and Background Reconciliation Architecture designed to ensure that primary user journeys never fail due to network instability. Instead of treating the network connection as a mandatory precondition, the application operates on the principle that local client operations take precedence. Core domain metadata—such as campus building locations—is designed to be fetched dynamically when online, while seamlessly falling back to pre-bundled local data during disconnections. Similarly, report submissions and metric telemetry are captured and persisted locally in an offline queue, deferring remote synchronization until the client reliably re-establishes internet access.
