@@ -215,11 +215,11 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 
 ---
 
-### **Business Question:**
+### **Business Question:**  How does the application's report synchronization time behave after recovering from an offline state?
 **Responsable:** Sofia Losada 
 
 
-**Type:** Type 1 - How does the application's report synchronization time behave after recovering from an offline state?
+**Type:** Type 1 - Technical Trae off
 
 
 **Rationale:** Campus environments often present network dead zones (basements, elevators, lecture halls). When students report lost or found items offline, those reports are queued locally. The critical operational goal is to measure how quickly and reliably the application flushes this pending backlog once connectivity is restored, ensuring item reports become visible to other students without causing system stalls or degraded user experiences.
