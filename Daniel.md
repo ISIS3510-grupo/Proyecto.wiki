@@ -397,14 +397,6 @@ This reduces the dependency on Google Maps and makes it easier to maintain or re
 
 ## Eventual Connectivity — Drop-off Instructions
 
-## Business Question Type 4: What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
-
-
-
-Feature: Eventual Connectivity — Drop-off Instructions
-
-Feature Description
-
 Durante el Sprint 3, implementamos Eventual Connectivity en la pantalla Drop-off Instructions para que los estudiantes puedan seguir consultando la información de la oficina de objetos perdidos cuando se pierde la conexión a Internet.
 
 La aplicación detecta los cambios de conectividad, muestra un aviso cuando el dispositivo está desconectado y permite consultar la información almacenada previamente. Además, cuando regresa Internet, se realiza una nueva consulta a Firebase Firestore para actualizar automáticamente los datos de la oficina.
@@ -455,7 +447,7 @@ Primero abrimos Drop-off Instructions con conexión a Internet para cargar la in
 
 Finalmente, activamos nuevamente Internet y verificamos que el aviso desapareciera y que la aplicación volviera a cargar la información de Firestore.
 
-Implementation Reference
 
-[Eventual Connectivity — Pull Request #65](https://github.com/ISIS3510-grupo/CampusFind_Kotlin/pull/65)
+## Business Question Type 4: What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
+
 
