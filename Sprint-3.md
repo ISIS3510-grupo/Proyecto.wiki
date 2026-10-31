@@ -252,7 +252,7 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 
 ---
 
-#### **Business Question:** Do ownership verifications succeed more often when the student reported the lost item with private characteristics?
+#### **Business Question:** How does the successful ownership-verification rate differ between reports that include private identifying characteristics and those that do not?
 
 **Responsible:** Camilo Puerto
 
@@ -262,7 +262,7 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 
 **Data used:** Claims (`claims`), the student's answer stored separately (`claimPrivate.ownershipAnswer`), the private characteristics registered by the administrator for the found item (`foundItemPrivate.privateCharacteristics`) and the lost report's private detail (`lostReportPrivate`), whose existence tells whether the report was created with private characteristics.
 
-**Computation:** For each claim, the application compares the student's answer with the registered characteristics of the found item (word overlap; a high overlap is a likely match and counts as a successful verification). Claims are then split into those whose lost report has private characteristics and those whose report does not, and the success rate is calculated for each group, together with the difference in percentage points.
+**Computation:** For each claim, the application compares the student's answer with the registered characteristics of the found item (a verification is successful when at least 60% of the words registered for the item appear in the answer). Claims are then split into those whose lost report has private characteristics and those whose report does not, and the success rate is calculated for each group, together with the difference in percentage points.
 
 **Presentation:** The "Verification rate" screen of the administrator shows two cards, with and without private characteristics, each with the percentage and the number of verified claims over the total, and the difference between both groups.
 
