@@ -399,26 +399,19 @@ After the feedback received during the Sprint 2 Viva Voce, improvements were mad
 
 **1. Using Stored Matches**
 
-In `AppNavigation.kt`, we removed the call to `SmartMatchingViewModel.generateMatches()`.
-
-Instead, we used `PossibleMatchesViewModel` and `PossibleMatchesRepository` to retrieve the matches stored in the Firestore `matches` collection, using the student identifier (`ownerUid`) and the report identifier (`reportId`).
+In `AppNavigation.kt`, we removed the call to `SmartMatchingViewModel.generateMatches()`. Instead, we used `PossibleMatchesViewModel` and `PossibleMatchesRepository` to retrieve the matches stored in the Firestore `matches` collection, using the student identifier (`ownerUid`) and the report identifier (`reportId`).
 
 **2. Sorting Matches**
 
-In `PossibleMatchesRepository.kt`, we added `sortedByDescending { it.score }` to sort the matches from the highest score to the lowest.
-
-The first match is used to retrieve the found item's information through `FoundItemDetailViewModel`.
+In `PossibleMatchesRepository.kt`, we added `sortedByDescending { it.score }` to sort the matches from the highest score to the lowest. The first match is used to retrieve the found item's information through `FoundItemDetailViewModel`.
 
 **3. Category and Interface Improvements**
 
-In `FoundItemFactory.kt` and `LostReportRepository.kt`, we used `trim().lowercase()` to store categories in a consistent format.
-
-Additionally, in `ProfileScreen.kt`, we added `verticalScroll()` to allow students to scroll through the screen and view all the matches.
+In `FoundItemFactory.kt` and `LostReportRepository.kt`, we used `trim().lowercase()` to store categories in a consistent format. Additionally, in `ProfileScreen.kt`, we added `verticalScroll()` to allow students to scroll through the screen and view all the matches.
 
 **Justification**
 
 These changes were mainly applied to improve the stored matches between lost and found item reports without generating them again when opening a report. They also help display the highest-scoring results first, maintain a consistent format for categories, and make it easier to check the information in the application.
-
 
 ## Caching — Lost & Found Office Information
 
@@ -467,7 +460,6 @@ When the device can connect to the Internet again, `ConnectivityObserver` notifi
 **Rationale**
 
 This allows us to continue checking the drop-off instructions when there are connection problems. Additionally, by detecting when the connection returns, the application can update the office information without the student having to perform any additional action.
-
 
 ## Business Question Type 4: What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
 
