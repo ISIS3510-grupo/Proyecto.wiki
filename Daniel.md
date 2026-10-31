@@ -386,3 +386,10 @@ The Adapter Pattern was selected to keep CampusFind independent from the specifi
 
 This reduces the dependency on Google Maps and makes it easier to maintain or replace the map service in the future without changing the main screen logic.
 
+
+***
+
+# Sprint 3
+
+## Feature: Sign in with the Uniandes Microsoft account
+
