@@ -91,7 +91,6 @@ Implementation: When Home is opened, cached active reports and possible matches 
 | Flutter | GPS-based location acquisition for lost-item reporting | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#feature-gps-location-and-location-aware-reporting) |
 | Flutter | Context-aware campus location suggestion | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features) |
 | Flutter | Student authentication with Uniandes email validation | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features) |
-| Flutter | Possible match count per lost report (Type 2 BQ) | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features) |
 | Flutter | Android notification when a new possible match is detected | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features) |
 | Backend / External Service/ Flutter | Email notification infrastructure using Firebase Functions and Resend | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#designs-patterns-used-in-features) |
 | Flutter | Report lost item with optional private verification detail | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-report-lost-item) |
