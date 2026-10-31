@@ -267,3 +267,5 @@ The implemented connectivity strategies and their justifications are documented 
 - **Multithreading, Asynchronous Concurrency, and Context-Aware Reporting (Sofía Losada):** In the Analytics Dashboard, `OfflineSyncStatsService` runs the statistical aggregation over offline-recovery samples (filtering, sorting for median and p95, mean, latency per report, and least-squares trend slope) inside a background isolate (`Isolate.run`), keeping CPU-bound work off the main UI isolate so scrolling stays smooth while leaving Firestore I/O on the main isolate where platform channels run. In location-aware reporting (`ItemViewModel`, `LocationService`, `ItemRemoteDataSource`), chaining `Future` handlers (`.then()` / `.catchError()`) for Firestore building lookup and GPS acquisition (10 s timeout) with a fallback to `defaultUniandesLocations` ensures the building selector still works offline or indoors, while `Completer<void>` bridges callback-based writes with `async`/`await` performance tracking and Firestore `.snapshots()` `Stream` updates notifications in real time.
 
 ## 4. Ethics Video
+
+[Ethics Video – Sprint 3](https://youtu.be/pG1DbsKCIIc)
