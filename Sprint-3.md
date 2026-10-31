@@ -169,8 +169,8 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 | Flutter | Pick the lost item photo from the phone gallery | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-pick-the-lost-item-photo-from-the-gallery) |
 | Flutter / Backend / Analytics | Feature response times and optimization priority (Type 5 BQ) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-system-features-have-the-longest-response-times-and-should-be-prioritized-for-optimization) |
 | Flutter / Backend / Analytics | Feature response times when an connection eventuality happens while the user is reporting an item | [Sofia](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
-| Kotlin / Backend / Analytics | claimed items by category for student reuse campaigns (Type 4 BQ) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
-| Flutter / Backend / Analytics | Drop-off office caching with offline access and automatic updates | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
+| Kotlin / Backend / Analytics | Uclaimed items by category for student reuse campaigns (Type 4 BQ) | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
+| Kotlin | Drop-off office caching with offline access and automatic updates | [Daniel](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#bq-type-1) |
 
 
 ### 3.2. Business Questions
