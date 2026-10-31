@@ -24,6 +24,18 @@ Dynamic lists improve data consistency by allowing students to select predefined
 
 Additionally, managing these options through Firestore makes the application easier to maintain, since categories and locations can be updated without modifying the Android source code.
 
+
+### Smart Matching Improvements — Kotlin
+
+During Sprint 3, based on the Sprint 2 Viva Voce feedback, we improved Smart Matching in the Kotlin application to use possible matches already stored in Firebase Firestore instead of generating them again. We also sorted matches by score and standardized categories.
+
+**Justification:**
+
+These changes prevent unnecessary match generation, display the highest-scoring results first, and improve consistency between lost and found item reports in Kotlin.
+
+**Detailed implementation:** [Daniel — Smart Matching Improvements](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel)
+
+
 ---
 ### Flutter
 
