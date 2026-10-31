@@ -159,6 +159,11 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 | App | Implemented feature | Responsible |
 |---|---|---|
 | Kotlin | Android notification when a new possible match is detected | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#1-android-notifications-for-possible-matches) |
+| Kotlin | Admin "Mark as found" for lost reports, which records when the item was found | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#average-time-from-reported-to-found-by-category-type-2-bq) |
+| Kotlin / Analytics | Average time from reported to found, grouped by category (Type 2 BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#average-time-from-reported-to-found-by-category-type-2-bq) |
+| Kotlin | Student ownership claim submitted after biometric verification, with the private details stored separately | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#smart-claim-verification) |
+| Kotlin / Analytics | Ownership verification rate with and without private characteristics (Type 3 BQ) | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#how-my-business-question-was-answered-through-the-analytics-pipeline) |
+| Kotlin | Offline registration of found items now saved on a background thread | [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#connectivity-aware-registration-context-aware) |
 | Flutter | Persistent Home caching with offline fallback and pull-to-refresh | [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio) |
 | Flutter / Analytics | Report bottleneck analysis by lifecycle stage (Type 2 BQ) | [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio) |
 | Flutter | Report Bottleneck analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
