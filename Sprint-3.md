@@ -27,13 +27,13 @@ Additionally, managing these options through Firestore makes the application eas
 
 #### Smart Matching Improvements — Kotlin
 
-During Sprint 3, based on the Sprint 2 Viva Voce feedback, we improved Smart Matching in the Kotlin application to use possible matches already stored in Firebase Firestore instead of generating them again. We also sorted matches by score and standardized categories.
+During Sprint 3, based on the Sprint 2 Viva Voce feedback, we improved Smart Matching in the Kotlin application to use possible matches already stored in Firebase instead of generating them again. We also sorted matches by score and standardized categories.
 
 **Justification:**
 
 These changes prevent unnecessary match generation, display the highest-scoring results first, and improve consistency between lost and found item reports in Kotlin.
 
-**Detailed implementation:** [Daniel — Smart Matching Improvements](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel)
+**Detailed implementation:** [Daniel — Smart Matching Improvements](https://github.com/ISIS3510-grupo/Proyecto/wiki/Daniel#smart-matching-improvements)
 
 
 ---
