@@ -465,3 +465,24 @@ In Sprint 3, the two individual Business Questions are answered with data that t
 **Type 2:** the `foundAt` date used by `ReportTimeCalculator` is now written by the "Mark as found" action of the administrator. The calculation and the screen are described in "Average time from reported to found, by category (Type 2 BQ)".
 
 **Type 3:** the claims that feed this question are now created by the student through the Kotlin application, after the biometric verification. A verification is successful when at least 60% of the registered words appear in the student's answer. The calculation and the screen are described in "How My Business Question Was Answered Through the Analytics Pipeline".
+
+
+---
+
+### Multithreading: offline save on a background thread
+
+#### Strategy
+
+Kotlin coroutines on `Dispatchers.IO` for the offline save of a found item, with the result returned to the main thread using `withContext(Dispatchers.Main)`.
+
+#### Implementation
+
+When the administrator registers a found item without connection, `FoundItemRepository.saveOffline` launches the work in a `CoroutineScope(SupervisorJob() + Dispatchers.IO)`. The copy of the photo to the private storage of the app and the write of the pending data to `PendingFoundItemStore` (`SharedPreferences`) happen on an IO thread.
+
+When the work finishes, `withContext(Dispatchers.Main)` notifies the screen so it can tell the administrator that the item was saved on the device and will be sent when the connection returns. `SupervisorJob` keeps the failure of one save from cancelling the others.
+
+#### Rationale
+
+Saving offline means copying a photo and writing to `SharedPreferences`, which is disk work. If it ran on the main thread, the screen could freeze while the administrator is still using the form. Running it in the background keeps the interface responsive, and only the confirmation message goes back to the main thread, because it is the only thread that can update the interface.
+
+This work is part of the eventual connectivity strategy: it is the step that keeps the report safe on the device until `ConnectivityObserver` detects the connection and the pending items are uploaded (see "Connectivity-aware registration (Context-aware)").
