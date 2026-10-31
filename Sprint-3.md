@@ -56,7 +56,7 @@ A student who lost an item does not have it in front of them to take a picture w
 ### Design DAO Correction
 
 **Justification:**
-The DAO (Data Access Object) pattern is conventionally intended for direct, low-level persistence mechanisms on local relational databases, such as direct SQLite queries or Room tables. In our cloud-native mobile architecture, data access is virtualized across network boundaries through Firebase Cloud Firestore, making the DAO abstraction a conceptual architectural anti-pattern. We corrected this by transitioning to Clean Architecture standards with an ItemRemoteDataSource, which explicitly decouples remote cloud communication from our ViewModel layer. This component encapsulates dynamic Firestore queries for campus locations and report persistence, gracefully integrating offline fallbacks while strictly preserving single-responsibility and repository-level abstraction principles. [Sofia - Updated Diagram]()
+The DAO (Data Access Object) pattern is conventionally intended for direct, low-level persistence mechanisms on local relational databases, such as direct SQLite queries or Room tables. In our cloud-native mobile architecture, data access is virtualized across network boundaries through Firebase Cloud Firestore, making the DAO abstraction a conceptual architectural anti-pattern. We corrected this by transitioning to Clean Architecture standards with an ItemRemoteDataSource, which explicitly decouples remote cloud communication from our ViewModel layer. This component encapsulates dynamic Firestore queries for campus locations and report persistence, gracefully integrating offline fallbacks while strictly preserving single-responsibility and repository-level abstraction principles. [Sofia - Updated Diagram](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#dao-design-patter-correction)
 
 
 ## 2. Eventual Connectivity Strategies
@@ -94,6 +94,8 @@ The DAO (Data Access Object) pattern is conventionally intended for direct, low-
 **Detailed implementation:** [Jhostin — Connectivity-aware submission (offline queue)](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-connectivity-aware-submission-offline-queue)
 
 ### Offline-First Fallback and Background Reconciliation Architecture
+
+
 Our implementation relies on an Offline-First Fallback and Asynchronous Reconciliation Strategy, where core application workflows never depend on instantaneous network availability. Specifically, when loading campus locations and submitting item reports, the application attempts to fetch dynamic, up-to-date data from Cloud Firestore; however, if the device is offline or connectivity drops, the system seamlessly degrades to bundled local defaults (defaultUniandesLocations) and queues outgoing reports locally. This strategy was necessary and highly pertinent because university students frequently find or lose belongings in campus dead zones—such as underground labs, parking structures, and elevators—where a strict cloud dependency would result in empty forms, failed submissions, or app crashes. By ensuring that location selection and report filing always succeed locally and synchronize eventually once connectivity is restored, the application guarantees continuous availability, preserves user data integrity, and delivers a resilient user experience regardless of network volatility. [Sofia-Detailed Explanation](https://github.com/ISIS3510-grupo/Proyecto/wiki/Sofia#eventual-connectivity-strategy)
 
 
