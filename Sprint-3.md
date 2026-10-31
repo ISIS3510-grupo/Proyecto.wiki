@@ -82,6 +82,18 @@ The DAO (Data Access Object) pattern is conventionally intended for direct, low-
 
 **Detailed implementation:** [Camilo — Connectivity-aware registration](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#connectivity-aware-registration-context-aware)
 
+
+#### Drop-off Instructions with Automatic Connectivity Refresh
+
+**Strategy:** Network Connectivity Monitoring with Automatic Firestore Refresh.
+
+**Rationale:** When a student loses their Internet connection, they can continue checking the drop-off instructions and the Lost & Found office information. Additionally, when the connection returns, the application automatically updates the data without the need to reopen the screen.
+
+**Implementation:** The application reuses `ConnectivityObserver` to detect changes in the Internet connection. When the connection is lost, `DropOffInstructionsScreen` displays a warning and keeps the information previously saved using `SharedPreferences` available. When the connection returns, the warning disappears and `DropOffInstructionsViewModel` executes `loadOffice()` to retrieve the information from Firebase again and update the office details.
+
+**Detailed implementation:** [Daniel — Eventual Connectivity](https://github.com/ISIS3510-grupo/CampusFind_Kotlin/pull/65)
+
+
 ### 2.2. Flutter
 
 #### Cached Home Data with Firestore Resynchronization
