@@ -494,7 +494,7 @@ The diagram illustrates the MVVM architectural flow for campus location manageme
 
 <img width="2000" height="200" alt="connectivitystrategypng" src="https://github.com/user-attachments/assets/b0542a97-986a-43d5-ab14-47a3b4891fb8" />
 
-## BQ Type 1
-<img width="3000" height="326" alt="BQ1" src="https://github.com/user-attachments/assets/05f0d790-bcee-47c7-aeaf-e284c62345f5" />
+### **BQ Type 1**
+<img width="3000" height="226" alt="BQ1" src="https://github.com/user-attachments/assets/05f0d790-bcee-47c7-aeaf-e284c62345f5" />
 The BQ1 pipeline operates through a decoupled, three-stage telemetry and analytical architecture designed to measure network recovery performance without degrading the user interface. In the capture stage, the moment network connectivity is re-established, OfflineSyncTimeTracker initializes a monotonic hardware Stopwatch while PendingReportSync flushes locally queued reports; once Firestore acknowledges the final report, the timer halts and logs an offline_sync record into the performanceMetrics collection via a non-blocking, best-effort write. In the processing stage, the OfflineSyncTimeViewModel queries these raw telemetry snapshots and offloads CPU-intensive statistical calculations—including sample sorting, median derivation, nearest-rank 95th percentile milliseconds per report, and least-squares regression trend slopes—to a secondary Dart isolate using Isolate.run in OfflineSyncStatsService, entirely bypassing the UI thread. Finally, in the presentation stage, the worker isolate transfers an immutable summary payload back to the main thread, enabling OfflineSyncTimePanel within the Staff Analytics Dashboard to render real-time KPI cards and visual trend badges at a smooth 60 frames per second.
 
