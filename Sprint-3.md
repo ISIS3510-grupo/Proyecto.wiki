@@ -234,6 +234,42 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 
 ---
 
+#### **Business Question:** How long does it take for a lost item to be found, by category?
+
+**Responsible:** Camilo Puerto
+
+**Type:** Type 2 – Direct UX Improvement
+
+**Rationale:** Staff need to know which kinds of items take longer to be found, so they can focus the search and set realistic expectations for students. Measuring the time from the report to the moment the item is found, grouped by category, shows where the recovery process is slowest.
+
+**Data used:** Lost report records stored in Firestore (`lostReports`): the category, the `reportedAt` timestamp and the `foundAt` timestamp. `foundAt` is written when an administrator marks a report as found in the app; the same action writes a record in `reportStatusEvents`.
+
+**Computation:** For every report that has a `foundAt` value, the application computes `foundAt` minus `reportedAt`, groups the results by category and calculates the average time in days and the number of reports in each category.
+
+**Presentation:** The "Average time to found" screen of the administrator shows one card per category with the number of reports and the average time in days.
+
+**Expected use:** Staff can see which categories take the longest to be found and prioritize them, and can check whether the times improve over time.
+
+---
+
+#### **Business Question:** Do ownership verifications succeed more often when the student reported the lost item with private characteristics?
+
+**Responsible:** Camilo Puerto
+
+**Type:** Type 3 – Feature usage
+
+**Rationale:** Students can add a private verification detail when they report a lost item. This question measures whether that detail really helps to confirm ownership, which tells the team whether it is worth encouraging students to fill it in.
+
+**Data used:** Claims (`claims`), the student's answer stored separately (`claimPrivate.ownershipAnswer`), the private characteristics registered by the administrator for the found item (`foundItemPrivate.privateCharacteristics`) and the lost report's private detail (`lostReportPrivate`), whose existence tells whether the report was created with private characteristics.
+
+**Computation:** For each claim, the application compares the student's answer with the registered characteristics of the found item (word overlap; a high overlap is a likely match and counts as a successful verification). Claims are then split into those whose lost report has private characteristics and those whose report does not, and the success rate is calculated for each group, together with the difference in percentage points.
+
+**Presentation:** The "Verification rate" screen of the administrator shows two cards, with and without private characteristics, each with the percentage and the number of verified claims over the total, and the difference between both groups.
+
+**Expected use:** If reports with private characteristics are verified clearly more often, the team can make that field more visible or required in the report form.
+
+---
+
 ### **Business Question:**  How does the application's report synchronization time behave after recovering from an offline state?
 **Responsable:** Sofia Losada 
 
@@ -268,7 +304,7 @@ The implemented connectivity strategies and their justifications are documented 
 
 | Team Member | App | Strategy | Rationale | Implementation |
 |---|---|---|---|---|
-| [Camilo]() | Kotlin | | | |
+| [Camilo](https://github.com/ISIS3510-grupo/Proyecto/wiki/Camilo-Puerto#connectivity-aware-registration-context-aware) | Kotlin | Kotlin coroutines on `Dispatchers.IO` for the offline save, with the result returned to the main thread using `withContext(Dispatchers.Main)`. | Saving a found item without connection means copying the photo to private storage and writing the pending data to `SharedPreferences`, which is disk work. Doing it on the main thread could freeze the screen while the user is still filling the form, so it runs in the background and only the confirmation message goes back to the main thread, which is the only one allowed to update the interface. | `FoundItemRepository.saveOffline` launches the work in a `CoroutineScope(SupervisorJob() + Dispatchers.IO)`: the photo copy and the write to the pending store happen on an IO thread. When it finishes, `withContext(Dispatchers.Main)` notifies the screen so it can tell the user that the item was saved and will be sent later. `SupervisorJob` keeps one failed save from cancelling the others. This work is part of the eventual connectivity strategy, since it is the step that keeps the report safe on the device until `ConnectivityObserver` detects the connection and the pending items are uploaded. |
 | [Sofia]() | Flutter |Our multithreading strategy establishes a strict separation between user interface rendering and computationally heavy background processing. In Flutter's single-threaded event loop architecture, long-running mathematical operations can easily drop frames and trigger Application Not Responding (ANR) events. To prevent this, our approach leaves lightweight reactive state management and asynchronous network I/O on the main thread while offloading batch statistical evaluations, trend regressions, and sorting operations to dedicated background worker threads. | The core motivation for this architectural decision is user experience, battery efficiency, and device responsiveness. When staff members inspect analytics or students sync offline reports, processing historical telemetry involves iterating over hundreds of records to determine averages, median values, nearest-rank 95th percentiles, and least-squares regression slopes. Performing these CPU-bound calculations on the UI isolate would block frame drawing and freeze touch events, which violates professional mobile design principles and degrades overall usability.| In practice, this is implemented using Flutter's native concurrency model through Isolate.run within OfflineSyncStatsService. When the OfflineSyncTimeViewModel receives raw metric snapshots from Cloud Firestore, it delegates the raw dataset to a separate background isolate that performs all calculations concurrently on an independent CPU core. Once the statistics are computed, the isolate transfers only the lightweight resulting immutable summary back to the main thread, allowing the ViewModel to update the UI instantly without any stutter or latency.|
 
 ### 3.6. Caching
