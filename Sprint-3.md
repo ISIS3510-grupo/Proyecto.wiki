@@ -287,6 +287,27 @@ Our implementation relies on an Offline-First Fallback and Asynchronous Reconcil
 **Presentation:** The metric is presented directly on the Staff Analytics Dashboard through a specialized offline sync time panel. This panel organizes key performance indicators into clear cards that display the average, median, and 95th percentile durations alongside the average milliseconds spent per report. It also includes an active trend indicator badge that alerts staff to performance shifts, accompanied by resilient UI states that gracefully handle loading indicators, empty data scenarios, and network retries.
 **Expected use:** Staff and engineering teams use this metric to monitor backend ingestion health and assess how well the mobile client tolerates campus connectivity drops. It provides actionable visibility into queue drainage efficiency, helping developers tune batching and retry intervals to avoid battery drain or server throttling. Ultimately, it validates that the offline-first architecture reliably delivers timely item recovery across the entire university community.
 
+---
+
+
+#### **Business Question:** What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
+
+**Responsible:** Daniel Rivera
+
+**Type:** Type 4 – Benefits from Data
+
+**Rationale:** This BQ aims to identify, by category, the found items that were not claimed at the end of the semester. With this information, student organizations, whether from Universidad de los Andes or other institutions, can identify which types of items could be used in reuse campaigns at the end of the semester, giving additional value to the data collected.
+
+**Data used:** To generate this information, we used the found item reports stored in Firebase Firestore, specifically the `foundItems` collection. These records are then processed in BigQuery to analyze the categories and the items that remain unclaimed.
+
+**Computation:** Using BigQuery, the unclaimed item records are filtered and grouped by category. Then, the number of items in each category is calculated, and the results are sorted from highest to lowest to identify the most frequent categories.
+
+**Presentation:** The results are presented in the CampusFind dashboard using Looker Studio, through a horizontal bar chart called *Unclaimed items by category*. This chart shows the item categories and the number of unclaimed items in each one. Additionally, the dashboard includes two scorecards: one showing the number of categories with unclaimed items and another showing the highest number of items in a single category.
+
+**Expected use:** The idea is for the staff to use these results to identify the categories with the highest number of unclaimed items and offer them to student organizations for future reuse campaigns, as long as the items are in suitable condition.
+
+
+
 ### 3.3. Eventual Connectivity
 
 The implemented connectivity strategies and their justifications are documented in Section 2.
