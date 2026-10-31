@@ -53,6 +53,11 @@ During Sprint 3, the lost-item form was updated so students can choose an existi
 
 A student who lost an item does not have it in front of them to take a picture with the camera, so letting them attach a photo they already had on their phone makes the photo field practical in real cases. Resolving `photoPath` with an in-memory URL cache also fixes the issue where active report cards showed a placeholder instead of the uploaded photo.
 
+### Design DAO Correction
+
+**Justification:**
+The DAO (Data Access Object) pattern is conventionally intended for direct, low-level persistence mechanisms on local relational databases, such as direct SQLite queries or Room tables. In our cloud-native mobile architecture, data access is virtualized across network boundaries through Firebase Cloud Firestore, making the DAO abstraction a conceptual architectural anti-pattern. We corrected this by transitioning to Clean Architecture standards with an ItemRemoteDataSource, which explicitly decouples remote cloud communication from our ViewModel layer. This component encapsulates dynamic Firestore queries for campus locations and report persistence, gracefully integrating offline fallbacks while strictly preserving single-responsibility and repository-level abstraction principles. [Sofia - Updated Diagram]()
+
 
 ## 2. Eventual Connectivity Strategies
 
