@@ -208,11 +208,11 @@ A student who lost an item does not have it in front of them to take a picture w
 
 ### * Business Question : * 
 **Type:** Type 1 - How does the application's report synchronization time behave after recovering from an offline state?
-**Rationale:**
-**Data Used:**
-**Computation:**
-**Presentation:**
-**Expected use:**
+**Rationale:** Campus environments often present network dead zones (basements, elevators, lecture halls). When students report lost or found items offline, those reports are queued locally. The critical operational goal is to measure how quickly and reliably the application flushes this pending backlog once connectivity is restored, ensuring item reports become visible to other students without causing system stalls or degraded user experiences.
+**Data Used:** The metric relies on telemetry data tracked by an internal offline sync monitor and recorded in Cloud Firestore under the performance metrics collection. Each record captures the total recovery duration in milliseconds, measured using a monotonic stopwatch that starts the instant reconnection is detected and stops when the final queued report is confirmed by the backend. It also tracks the total number of waiting reports in the queue, the elapsed offline duration before reconnecting, a server timestamp of when the event completed, the user identifier, and the client platform.
+**Computation:** To prevent frame drops or UI freezing, statistical aggregations are processed off the main thread inside a dedicated background worker isolate. The computation calculates the sample count, the average recovery duration, and the median to evaluate central tendency without skew from network outliers. It also computes the 95th percentile using the nearest-rank method to capture tail latency under poor network conditions, the average time required per synchronized report, and a linear regression slope over chronological recoveries to indicate whether network recovery performance is improving or degrading over time.
+**Presentation:** The metric is presented directly on the Staff Analytics Dashboard through a specialized offline sync time panel. This panel organizes key performance indicators into clear cards that display the average, median, and 95th percentile durations alongside the average milliseconds spent per report. It also includes an active trend indicator badge that alerts staff to performance shifts, accompanied by resilient UI states that gracefully handle loading indicators, empty data scenarios, and network retries.
+**Expected use:** Staff and engineering teams use this metric to monitor backend ingestion health and assess how well the mobile client tolerates campus connectivity drops. It provides actionable visibility into queue drainage efficiency, helping developers tune batching and retry intervals to avoid battery drain or server throttling. Ultimately, it validates that the offline-first architecture reliably delivers timely item recovery across the entire university community.
 
 ### 3.3. Eventual Connectivity
 
