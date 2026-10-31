@@ -206,6 +206,14 @@ A student who lost an item does not have it in front of them to take a picture w
 
 ---
 
+### * Business Question : * 
+**Type:** Type 1 - How does the application's report synchronization time behave after recovering from an offline state?
+**Rationale:**
+**Data Used:**
+**Computation:**
+**Presentation:**
+**Expected use:**
+
 ### 3.3. Eventual Connectivity
 
 The implemented connectivity strategies and their justifications are documented in Section 2.
