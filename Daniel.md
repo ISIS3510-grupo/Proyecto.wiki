@@ -391,5 +391,71 @@ This reduces the dependency on Google Maps and makes it easier to maintain or re
 
 # Sprint 3
 
-## Feature: Sign in with the Uniandes Microsoft account
+## Smart Matching Improvements
+
+## Caching — Lost & Found Office Information
+
+## Eventual Connectivity — Drop-off Instructions
+
+## Business Question Type 4: What types of frequently found and unclaimed items at the end of the semester could be used in reuse campaigns carried out by student organizations?
+
+
+
+Feature: Eventual Connectivity — Drop-off Instructions
+
+Feature Description
+
+Durante el Sprint 3, implementamos Eventual Connectivity en la pantalla Drop-off Instructions para que los estudiantes puedan seguir consultando la información de la oficina de objetos perdidos cuando se pierde la conexión a Internet.
+
+La aplicación detecta los cambios de conectividad, muestra un aviso cuando el dispositivo está desconectado y permite consultar la información almacenada previamente. Además, cuando regresa Internet, se realiza una nueva consulta a Firebase Firestore para actualizar automáticamente los datos de la oficina.
+
+Implementation
+
+1. Connectivity Monitoring
+
+Para detectar los cambios en la conexión a Internet, reutilizamos la clase ConnectivityObserver.kt, que utiliza ConnectivityManager y NetworkCallback de Android.
+
+Este componente permite identificar cuándo el dispositivo pierde o recupera una conexión válida a Internet y notifica los cambios al DropOffInstructionsViewModel.
+
+2. Offline Behavior
+
+En DropOffInstructionsViewModel.kt, utilizamos la variable isConnected para mantener actualizado el estado de la conexión.
+
+Cuando el dispositivo pierde Internet, DropOffInstructionsScreen.kt muestra el siguiente mensaje:
+
+"No internet connection. Showing saved drop-off information."
+
+Además, gracias al Caching implementado anteriormente, si la consulta a Firestore falla, la aplicación puede recuperar la información de la oficina almacenada en SharedPreferences, siempre que se haya guardado previamente.
+
+3. Automatic Refresh After Reconnection
+
+En DropOffInstructionsViewModel.kt, implementamos un mecanismo para identificar cuándo el dispositivo recupera la conexión después de haber estado desconectado.
+
+Cuando ConnectivityObserver detecta que Internet ha regresado, el ViewModel ejecuta nuevamente la función loadOffice().
+
+Esta función utiliza OfficeLocationRepository para consultar la información actualizada desde Firebase Firestore.
+
+4. User Interface Updates
+
+En DropOffInstructionsScreen.kt, la interfaz responde al estado de conexión que recibe del ViewModel.
+
+Cuando no hay Internet, se muestra el aviso de desconexión. Cuando la conexión regresa, el aviso desaparece y la aplicación intenta actualizar los datos de la oficina sin que el estudiante tenga que salir y volver a ingresar a la pantalla.
+
+Justification
+
+Implementamos esta estrategia para evitar que los problemas de conectividad afecten la consulta de las instrucciones de entrega de objetos encontrados.
+
+De esta manera, los estudiantes pueden seguir consultando la información previamente guardada de la oficina y, cuando recuperan Internet, la aplicación intenta actualizarla automáticamente sin necesidad de realizar una acción adicional.
+
+Testing
+
+Probamos la funcionalidad mediante el emulador de Android.
+
+Primero abrimos Drop-off Instructions con conexión a Internet para cargar la información de la oficina. Después desactivamos la conexión mientras permanecíamos en la pantalla y comprobamos que apareciera el aviso de desconexión y que la información guardada continuara disponible.
+
+Finalmente, activamos nuevamente Internet y verificamos que el aviso desapareciera y que la aplicación volviera a cargar la información de Firestore.
+
+Implementation Reference
+
+[Eventual Connectivity — Pull Request #65](https://github.com/ISIS3510-grupo/CampusFind_Kotlin/pull/65)
 
