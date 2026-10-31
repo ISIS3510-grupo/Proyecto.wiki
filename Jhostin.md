@@ -313,3 +313,62 @@ featureUsageEvents → Count per feature → Count last 7 days → Count per pla
 
 ### Presentation
 The computed results are shown in the **"Most used features"** panel of the staff Analytics Dashboard in the Flutter app, next to the other BQs. The panel lists the features from most to least used, with the total uses, the uses in the last 7 days and the split by platform, and staff can reload it to see the latest aggregation. This shows which parts of the student app bring value and which ones are ignored, so the team can prioritize, improve or remove features based on real usage.
+
+***
+
+# Sprint 3
+
+## Feature: Sign in with the Uniandes Microsoft account
+
+Authentication and external service feature. Students can sign in with their `@uniandes.edu.co` Microsoft account from the login screen. On Android phones with Microsoft Authenticator installed, Firebase's browser OAuth flow failed to return to the app, so the sign-in uses the native MSAL SDK with broker support (`msal_auth`, configured in `assets/msal_config.json` with the Uniandes tenant ID) through `MicrosoftSignInService` (`lib/features/auth/data/microsoft_sign_in.dart`).
+
+1. `MicrosoftSignInService` clears any cached MSAL account first (`signOut()`) so another student can sign in on the same phone, then runs `acquireToken()` with the `openid`, `profile` and `email` scopes.
+2. The app sends the Microsoft ID token to the `exchangeMicrosoftToken` Cloud Function (`Proyecto/functions/exchange-microsoft-token`).
+3. The function verifies the token signature and audience against Microsoft Entra ID (`login.microsoftonline.com/<tenantId>/v2.0`), checks that the email ends in `@uniandes.edu.co`, creates or updates the Firebase Auth user and `users/{uid}` document (`role: student`), and returns a Firebase custom token.
+4. `FirebaseAuthService.signInWithMicrosoft()` calls `signInWithCustomToken`, checks the student role in Firestore, and forgets the Microsoft session on sign-out.
+
+## Feature: Pick the lost item photo from the gallery
+
+When someone loses an item, they do not have it in front of them to take a photo with the camera, but they often already have a photo of it on their phone. `PhotoPicker` (`lib/features/reports/data/photo_picker.dart`) now exposes `pickFromGallery()` alongside `takePhoto()` (both resized to 1280 px at 85% JPEG quality). `ReportLostItemScreen` offers **"Choose from gallery"** as the main action and **"Take a photo of a similar item, its box or receipt"** for the camera. Both paths feed the same `LostReportRepositoryImpl` flow (`ReportPhotoStorage` upload to `lostReports/{reportId}.jpg` and `StorageImage` rendering from `photoPath` on Home and Match Alert).
+
+## BQ: Which system features have the longest response times and should be prioritized for optimization?
+
+**Business Question Type 5:** Combination of Type 1 (app performance) and Type 3 (feature usage).
+
+- **Data sources:** `featureUsageEvents` (which in Sprint 3 also records `durationMs` in the Flutter app for password login, biometric login, loading "My report" on Home, opening the report screens, and sending a lost report, validated by Firestore rules as an integer between 0 and 600,000 ms) and `performanceMetrics` (`match_search` in Kotlin and `report_registration` for lost and found reports).
+- **Computation:** Both collections are exported to BigQuery with the `firestore-bigquery-export` extension. The SQL view `bq_feature_response_times` joins the events and metrics and computes, per feature and platform, the total uses, average response time, p50 and p90 latency in seconds, and total student wait time (`uses × average_seconds`), ordering features by total wait time.
+- **Presentation:** Visualized in the "CampusFind · Business Questions" Looker Studio dashboard with a bar chart of average response time by feature and a table of uses, average, p90 and total wait time.
+
+## Local Storage
+
+**Strategy:** Offline report queue in `SharedPreferences` (`LocalPendingReportStore`) combined with local photo files in the application support directory and remote upload via `ReportPhotoStorage`.
+
+**Where it was added:** `lib/features/reports/data/pending_report_store.dart` (`LocalPendingReportStore`) and `lib/features/reports/data/report_photo_storage.dart` (`ReportPhotoStorage`).
+
+**Implementation:**
+- When `LostReportRepositoryImpl.submit()` runs without internet connectivity (or when Firestore times out after 10 seconds), it creates a `PendingReport(reportId, draft)` using the `reportId` already generated on the phone and passes it to `LocalPendingReportStore.add()`.
+- `LocalPendingReportStore` serializes the queue of pending reports as a list of JSON strings under the `pending_lost_reports` key in `SharedPreferences`.
+- If the report includes a photo (`draft.imagePath`), `_keepPhoto()` copies the image file from the temporary camera/picker cache into `<ApplicationSupportDirectory>/pending_photos/<reportId>.jpg` (`path_provider`) and replaces `imagePath` with that permanent local path.
+- When connectivity returns, `PendingReportSync` triggers `LostReportRepositoryImpl.syncPending()`, which writes the report document to Firestore with the same `reportId`, uploads the saved local file `<reportId>.jpg` to Firebase Storage (`lostReports/<reportId>.jpg`) through `ReportPhotoStorage.upload()`, updates `photoPath`, and calls `LocalPendingReportStore.remove(reportId)` to delete both the local `.jpg` file and the `SharedPreferences` entry.
+
+**Rationale:**
+A queued lost report has two kinds of data with different storage needs: small structured fields (title, category, description, location, private detail, and `reportId`) and a binary JPEG photo. `SharedPreferences` is lightweight and fast for reading and updating a small list of JSON records without setting up a relational database, while storing binary images inside `SharedPreferences` (for example as base64 strings) would bloat memory and slow down key-value reads. Conversely, leaving the photo in the path returned by `image_picker` is unsafe because the operating system can clean the temporary cache folder while the phone is offline. Copying the photo into `getApplicationSupportDirectory()/pending_photos/` keeps the file safe across app restarts until `ReportPhotoStorage` uploads it, and deleting it in `remove(reportId)` prevents orphaned files from filling the phone's storage.
+
+## Justification of the Strategies Implemented by the Other Flutter Team Members
+
+### Emilio Zea — Caching and Eventual Connectivity on the Home Screen
+
+- **Caching (`HomeCacheRepositoryImpl` — Persistent Home Cache with Cache-First Loading):**
+  Home is the first screen every student sees after signing in and the place they return to whenever they check the status of their lost reports or possible matches. Without caching, every visit to Home queried `lostReports` and `matches` in Firestore even when nothing had changed a few seconds earlier. Emilio's `HomeCacheRepositoryImpl` persists a per-user `HomeCacheSnapshot` (up to five `ActiveReportItem` records, `hasPossibleMatch`, and `cachedAt`) in `SharedPreferences` under `home_active_report_cache_<uid>` with a 5-minute freshness window (`cacheTtl = Duration(minutes: 5)`), plus an in-memory map for instant reads within the same session. When Home opens, `HomeViewModel` displays the cached snapshot immediately and only queries Firestore if the cache is older than 5 minutes or the student pulls to refresh. This choice fits the data shape well: the Home summary is a small, per-user JSON payload read on almost every navigation cycle, so a key-value snapshot with a short TTL cuts repeated Firestore reads and removes the loading spinner on normal navigation without risking stale data for long. Additionally, for report and match photos (`lib/core/widgets/storage_image.dart`), `StorageImage` keeps an in-memory `_urlCache` mapping each Firebase Storage `photoPath` to its resolved download URL so rebuilding cards on Home or Match Alert does not repeat `getDownloadURL()` calls.
+- **Eventual Connectivity (Cache-First Loading with Stale Fallback on Home):**
+  While reporting a lost item is a write operation (which needs an offline queue so the student's input is not lost), Home is a read operation. If a student opens the app in a building with no signal to check whether their report already has a match or what status it is in, blocking the screen with an error would hide information the phone already downloaded earlier. Falling back to the last saved `HomeCacheSnapshot` even after the 5-minute TTL expires and setting `showingOfflineData = true` (with an offline banner and pull-to-refresh to retry when the connection returns) is the right eventual connectivity strategy for a read screen because it preserves read availability without inventing fake state.
+
+### Sofía Losada — Multithreading, Asynchronous Concurrency, and Context-Aware Reporting
+
+- **Multithreading with Dart Isolates (`Isolate.run` in `OfflineSyncStatsService`):**
+  In the Analytics Dashboard, `OfflineSyncStatsService.summarize()` computes statistics over the recorded offline-recovery samples (`durationMs`, `reportCount`, `offlineDurationMs`): it filters invalid entries, sorts latencies to find the median and 95th percentile (nearest-rank), computes the mean and average time per synced report, and runs a least-squares linear regression over the recovery sequence to estimate the trend slope. Sofía runs this computation inside `Isolate.run(() => computeSummary(samples))`. Because Flutter renders the UI on the main isolate at 60–120 fps, running sorting and regression loops over raw telemetry lists on a separate worker isolate keeps the main event loop free so scrolling and animations on the dashboard never stutter, while keeping Firestore network calls on the main isolate where platform channels live.
+- **Asynchronous Concurrency (`Future` with `.then()` / `.catchError()` handlers, `async`/`await`, `Completer`, and `Stream`):**
+  In `ItemViewModel.loadPrioritizedLocations()` and `LocationService.getCurrentLocation()`, Sofía chains `Future` handlers (`.then()` and `.catchError()`) to load the campus buildings from Firestore (`ItemRemoteDataSource.getCampusLocations()`) and the phone's GPS coordinates (with a 10-second `timeLimit`) without blocking the UI thread, falling back to `defaultUniandesLocations` if either Firestore or GPS fails indoors, and then sorting buildings by straight-line distance (`Geolocator.distanceBetween`). In `ItemViewModel.submitItem()`, a `Completer<void>` bridges the callback-based `ItemRemoteDataSource.insertItem(onSuccess, onError)` API into a `Future` that `ReportRegistrationPerformanceTracker.measure()` can `await` end to end. Finally, in `NotificationsScreen`, a Firestore `.snapshots()` `Stream` updates the student's possible-match notifications in real time without manual polling, while `MatchAnalyticsService` logs and deduplicates `notification_sent` and `match_reviewed` events asynchronously.
+- **Eventual Connectivity in Location-Aware Reporting (`ItemViewModel` & `ItemRemoteDataSource`):**
+  When a student opens the report form without a connection or in a basement where Firestore cannot return the `locations` collection, the `.catchError((_) => defaultUniandesLocations)` handler immediately supplies the built-in Uniandes building coordinates so the GPS distance sorting and building selector keep working offline instead of leaving the dropdown empty.
+

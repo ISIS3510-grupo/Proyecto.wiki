@@ -37,6 +37,22 @@ The Home screen was also improved to display up to five active lost reports, the
 
 Persisting possible matches in the backend makes the matching process independent from the mobile application lifecycle. Displaying multiple active reports also gives students a clearer overview of their ongoing lost-item cases and their associated possible matches.
 
+#### Sign in with the Uniandes Microsoft Account (MSAL)
+
+During Sprint 3, we added institutional Single Sign-On with Microsoft (`@uniandes.edu.co`) in the Flutter student app using native MSAL with broker support (`msal_auth`) and the `exchangeMicrosoftToken` Cloud Function, which validates the Microsoft ID token against the Uniandes Entra tenant and returns a Firebase custom token. On sign-out (and before each sign-in), the MSAL account is cleared so another student can sign in on the same phone.
+
+**Justification:**
+
+Firebase's default browser OAuth flow failed to redirect back to the app on Android phones that have Microsoft Authenticator installed, which is common among Uniandes students. Using native MSAL with custom-token exchange lets students sign in with their institutional Microsoft account on real devices while keeping Firebase Auth and Firestore role rules unchanged.
+
+#### Lost-Item Photo from Gallery and Storage Photo Rendering
+
+During Sprint 3, the lost-item form was updated so students can choose an existing photo from the phone gallery (`PhotoPicker.pickFromGallery`) in addition to taking a new photo with the camera, and Home and Match Alert now render report photos from their Firebase Storage `photoPath` through `StorageImage`.
+
+**Justification:**
+
+A student who lost an item does not have it in front of them to take a picture with the camera, so letting them attach a photo they already had on their phone makes the photo field practical in real cases. Resolving `photoPath` with an in-memory URL cache also fixes the issue where active report cards showed a placeholder instead of the uploaded photo.
+
 
 ## 2. Eventual Connectivity Strategies
 
@@ -54,13 +70,23 @@ Persisting possible matches in the backend makes the matching process independen
 
 ### 2.2. Flutter
 
-Cached Home Data with Firestore Resynchronization
+#### Cached Home Data with Firestore Resynchronization
 
-Strategy: Persistent Home Cache with Cache-First Loading and Firestore Refresh.
+**Strategy:** Persistent Home Cache with Cache-First Loading and Firestore Refresh.
 
-Rationale: The Home screen depends on remote information such as active lost reports and their possible matches. If connectivity is temporarily unavailable, the application keeps showing the latest successfully loaded information instead of leaving the user without useful data.
+**Rationale:** The Home screen depends on remote information such as active lost reports and their possible matches. If connectivity is temporarily unavailable, the application keeps showing the latest successfully loaded information instead of leaving the user without useful data.
 
-Implementation: When Home is opened, cached active reports and possible matches are displayed immediately while the application attempts to retrieve updated information from Firestore. If the request succeeds, the UI and local cache are updated. If connectivity fails, the cached information remains visible and the application indicates that previously loaded information is being shown. Pull-to-refresh can be used to request fresh data once connectivity is available again.
+**Implementation:** When Home is opened, cached active reports and possible matches are displayed immediately while the application attempts to retrieve updated information from Firestore. If the request succeeds, the UI and local cache are updated. If connectivity fails, the cached information remains visible and the application indicates that previously loaded information is being shown. Pull-to-refresh can be used to request fresh data once connectivity is available again.
+
+#### Connectivity-Aware Lost-Item Report Submission with Offline Queue
+
+**Strategy:** Local Offline Queue (`PendingReportStore`) with Idempotent Automatic Resynchronization (`PendingReportSync`).
+
+**Rationale:** Students often report a lost item while walking across campus, where Wi-Fi or mobile data can drop inside buildings or basements. Saving the report and its photo on the phone when there is no connection (or when Firestore takes more than 10 seconds) lets the student finish the submission right away without losing what they typed, and keeping the `reportId` generated on the phone guarantees that retries never create duplicate reports.
+
+**Implementation:** Before sending a report, `LostReportRepositoryImpl` checks `ConnectivityService.isOnline` and sets a 10-second timeout on the Firestore write. If the phone is offline or the write times out, the report and a local copy of its photo are stored in `LocalPendingReportStore` (`SharedPreferences` plus `<appSupportDir>/pending_photos/<reportId>.jpg`) and the screen receives `SubmitStatus.queuedOffline`, telling the student that the report was saved on the device and will be sent when the connection returns. `PendingReportSync`, started in `main.dart`, listens to `connectivity.onlineChanges` and `signedInChanges` and calls `syncPending()` with retries at 5, 15, 30 and 60 seconds, writing the report to Firestore and uploading the photo to Firebase Storage with the original `reportId` before deleting the local entry.
+
+**Detailed implementation:** [Jhostin — Connectivity-aware submission (offline queue)](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-connectivity-aware-submission-offline-queue)
 
 ## 3. Implemented Functionalities and Design Details
 
@@ -116,6 +142,9 @@ Implementation: When Home is opened, cached active reports and possible matches 
 | Flutter | Persistent Home caching with offline fallback and pull-to-refresh | [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio) |
 | Flutter / Analytics | Report bottleneck analysis by lifecycle stage (Type 2 BQ) | [Emilio](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio) |
 | Flutter | Report Bottleneck analytics visualization | [Emilio Zea](https://github.com/ISIS3510-grupo/Proyecto/wiki/Emilio#feature-student-sign-in-and-session-access) |
+| Flutter / Backend / External Service | Sign in with the Uniandes Microsoft account (MSAL and Firebase custom token) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-sign-in-with-the-uniandes-microsoft-account) |
+| Flutter | Pick the lost item photo from the phone gallery | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#feature-pick-the-lost-item-photo-from-the-gallery) |
+| Flutter / Backend / Analytics | Feature response times and optimization priority (Type 5 BQ) | [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#bq-which-system-features-have-the-longest-response-times-and-should-be-prioritized-for-optimization) |
 
 
 ### 3.2. Business Questions
@@ -186,7 +215,7 @@ The implemented connectivity strategies and their justifications are documented 
 | Team Member | App | Storage Strategy | Rationale | Implementation |
 |---|---|---|---|---|
 | [Alex](https://github.com/ISIS3510-grupo/Proyecto/wiki/Alex#3-local-storage--persistent-notification-deduplication-using-sharedpreferences) | Kotlin | Persistent Notification Deduplication Using SharedPreferences | Prevents students from receiving the same possible match notification repeatedly. SharedPreferences is suitable because only small amounts of key-value data need to be stored locally. It also avoids unnecessary Firestore operations and works without an internet connection. | The application uses `SharedPreferences` in `NotificationsViewModel` to store previously displayed notification IDs. Each notification is recorded using the key `notified_<notificationId>` with a Boolean value. Before displaying a notification, the application checks whether it has already been recorded. After displaying it, the ID is saved locally, allowing the information to persist across app restarts. |
-| [Jhostin]() | Flutter | | | |
+| [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#local-storage) | Flutter | Offline report queue in SharedPreferences and local photo files in the application support folder | A queued lost report has two kinds of data: small structured fields (`reportId`, title, category, description, location, private detail) and a binary JPEG photo. `SharedPreferences` fits the queue because each pending report is a small JSON record, while copying the photo into `getApplicationSupportDirectory()/pending_photos/` keeps the image safe if the operating system cleans the temporary camera/picker cache before the connection returns, without bloating `SharedPreferences` with base64 image data. | `LocalPendingReportStore` (`pending_report_store.dart`) stores the list of pending reports as JSON strings under `pending_lost_reports` in `SharedPreferences`, keeping the `reportId` generated on the phone so retries never duplicate the report. When a report has a photo, `_keepPhoto` copies it to `<appSupportDir>/pending_photos/<reportId>.jpg` and saves that local path in the draft. On reconnection, `LostReportRepositoryImpl` writes the report to Firestore, uploads the local file to `lostReports/<reportId>.jpg` in Firebase Storage via `ReportPhotoStorage` (`report_photo_storage.dart`), updates `photoPath`, and calls `remove(reportId)` to delete both the local photo file and the `SharedPreferences` entry. |
 
 ### 3.5. Multithreading
 
@@ -201,5 +230,12 @@ The implemented connectivity strategies and their justifications are documented 
 |---|---|---|---|---|
 | [Daniel]() | Kotlin | | | |
 | Emilio | Flutter | Persistent Home Cache with Cache-First Loading | Improves perceived loading performance and search efficiency by displaying previously loaded active reports and possible matches immediately, reducing unnecessary repeated Firestore reads. It also supports eventual connectivity by keeping useful Home information available during temporary connectivity failures. | The application stores the latest successfully loaded active reports and possible-match information locally. When Home opens, cached data is shown immediately while Firestore is refreshed in the background. This makes report and possible-match retrieval more efficient because recently loaded information can be reused instead of waiting for a full remote query every time. If the request succeeds, both the UI and cache are updated. If connectivity fails, the cached information remains visible with an offline indication. The cache uses a 5-minute freshness period, while older cached data can still be used as an offline fallback. Pull-to-refresh forces a new Firestore request without requiring logout/login. |
+
+### 3.7. Cross-Justification of Platform Strategies
+
+#### Flutter — [Jhostin](https://github.com/ISIS3510-grupo/Proyecto/wiki/Jhostin#justification-of-the-strategies-implemented-by-the-other-flutter-team-members)
+
+- **Caching and Eventual Connectivity on Home (Emilio Zea):** Home is the first screen opened after sign-in and is visited repeatedly to check active reports and possible matches. Persisting a per-user `HomeCacheSnapshot` (active reports, `hasPossibleMatch`, and `cachedAt`) in `SharedPreferences` with an in-memory map and a 5-minute TTL (`HomeCacheRepositoryImpl`) avoids repeating Firestore queries on every navigation while keeping the payload small. Because Home is a read screen (unlike report creation, which is a write and uses an offline queue), falling back to the last cached snapshot when offline (`showingOfflineData = true`, with an offline banner and pull-to-refresh) is the right eventual connectivity choice: it keeps previously downloaded report and match status readable without connectivity. For report and match photos, `StorageImage` also caches resolved Firebase Storage download URLs in memory (`_urlCache`) by `photoPath` so rebuilding cards does not repeat `getDownloadURL()` calls.
+- **Multithreading, Asynchronous Concurrency, and Context-Aware Reporting (Sofía Losada):** In the Analytics Dashboard, `OfflineSyncStatsService` runs the statistical aggregation over offline-recovery samples (filtering, sorting for median and p95, mean, latency per report, and least-squares trend slope) inside a background isolate (`Isolate.run`), keeping CPU-bound work off the main UI isolate so scrolling stays smooth while leaving Firestore I/O on the main isolate where platform channels run. In location-aware reporting (`ItemViewModel`, `LocationService`, `ItemRemoteDataSource`), chaining `Future` handlers (`.then()` / `.catchError()`) for Firestore building lookup and GPS acquisition (10 s timeout) with a fallback to `defaultUniandesLocations` ensures the building selector still works offline or indoors, while `Completer<void>` bridges callback-based writes with `async`/`await` performance tracking and Firestore `.snapshots()` `Stream` updates notifications in real time.
 
 ## 4. Ethics Video
