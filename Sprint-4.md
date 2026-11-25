@@ -2,11 +2,37 @@
 
 ### 1.1. Original Value Proposition
 
-[Describe the original value proposition defined in previous sprints.]
+Our solution provides universities with a centralized and traceable way to manage lost and found items while giving students an easier way to report, search for, and recover their belongings.
+
+Unlike the current process, where students may need to repeatedly visit the Lost Items Office without knowing whether their item has arrived, the application allows them to report lost items digitally, check possible matches, receive notifications, and track the status of their report.
+
+For university staff, the platform provides a structured inventory of found items, ownership verification, claim records, and analytics that improve the organization and traceability of the process. Value Proposition Statement A safer and more efficient way for universities to connect lost items with their owners, reducing uncertainty for students and providing staff with a centralized, traceable, and data-driven Lost and Found process.
+
+If we compare our solution with available alternatives on the market (AirTag Networks, CrowFind, iFoundIt), we propose an integrated system exclusively for Los Andes University. We offer the possibility of having a certain traceability of lost items, since to report or claim a lost item is mandatory to log in with uniandes username so it is possible to authenticate user's identity and contact them during or after the process if it is necessary. Also context information as role (student or staff member), building, date, hour and if it has been delivered to a staff member or directly at lost and found office is mandatory in order to report founding a lost item, so it is possible to track the item is after it has being reported. In our solution users are able to report and search, but not discuss. We made this decision based on the current products that look to solve the same problem. We identified that the uncontrolled participation of users will risk the privacy and security of the community since it will be public the user's information. Also our solution will be available for students with Android and Apple devices, it is not only for a specific OS.
 
 ### 1.2. Implemented Features
 
-[Explain how the implemented features deliver the value proposition.]
+The features implemented in CampusFind directly support our original value proposition by making the lost-and-found process more accessible, organized, secure, and traceable for students and university staff.
+
+**Simplifying the reporting and recovery process**
+
+Students can report lost items digitally, provide descriptions and photos, and select campus locations. The application also uses GPS and context-aware location suggestions to make reporting easier. Smart Matching helps connect lost-item reports with potentially matching found items, while notifications inform students when a possible match is available. These features reduce the need to repeatedly visit the Lost and Found office to ask whether an item has been found.
+
+**Improving security and traceability**
+
+CampusFind includes institutional authentication, biometric verification, private ownership information, and claim verification mechanisms. These features help protect sensitive information and support a more secure recovery process. Report statuses, ownership claims, and notifications also provide greater visibility into the process of recovering an item.
+
+**Supporting university staff**
+
+The administrative functionalities allow staff members to register found items, manage lost reports, review claims, and update report statuses. In Sprint 4, the Admin Found Inventory view was added, allowing administrators to consult and search registered found items by name or campus location. This contributes to a more centralized and organized inventory management process.
+
+**Improving availability and data-driven decisions**
+
+The application includes connectivity-aware functionalities, offline reporting strategies, local storage, and caching in selected features. These strategies help maintain access to relevant information and support recovery from temporary connection failures.
+
+Additionally, the implemented Business Questions provide information about report processing times, possible matches, ownership verification, feature usage, and unclaimed items. This information can help the university understand how the lost-and-found process works and identify opportunities for improvement.
+
+Overall, the implemented features demonstrate progress toward the original value proposition by connecting students with their lost belongings and providing university staff with digital tools for managing reports and recovery processes. However, the final evaluation of the value proposition must also consider the remaining limitations and functionalities that have not yet been completed or fully validated.
 
 ### 1.3. Implemented Business Questions and Collected Data
 
@@ -34,7 +60,41 @@
 
 #### 2.2.1. Design — Alex
 
-[Identify performance problems, propose micro-optimization strategies, and explain their expected benefits.]
+**Micro-Optimization:** Search Debouncing (300 ms)
+
+**Affected Feature:** Admin Found Inventory Search
+
+**Affected File:** `AdminFoundInventoryViewModel.kt`
+
+**Performance Point of Failure (PPoF):**
+
+- The search functionality requests a filtering operation whenever the user changes the search text.
+- Previous filtering jobs are canceled, but rapid typing may still trigger unnecessary coroutine scheduling and processing.
+- This behavior could become more noticeable as the number of found items increases.
+
+**Proposed Optimization:**
+
+- Introduce a 300 ms debounce period for search input.
+- Cancel pending searches when the user enters another character.
+- Execute filtering after the user stops typing.
+- Keep the filtering operation on `Dispatchers.Default` to avoid blocking the main thread.
+- Preserve immediate inventory loading and existing search functionality.
+
+**Expected Benefits:**
+
+- Fewer unnecessary filtering operations.
+- Reduced coroutine scheduling overhead during rapid typing.
+- Lower CPU work when processing consecutive search inputs.
+- Search results remain correct and responsive.
+
+**Validation Criteria:**
+
+- Compare filtering execution counts before and after optimization.
+- Measure filtering execution time.
+- Observe CPU activity using Android Studio Profiler.
+- Verify that search results remain correct.
+
+**Note:** Performance improvements must be confirmed through before-and-after measurements.
 
 #### 2.2.2. Implementation — Camilo
 
@@ -170,18 +230,55 @@ The complete explanations of these Business Questions are available in the [Spri
 
 **Responsible:** Alex Pérez
 
-**Type:** Type 4 – Benefits from Data (pending justification)
+**Type:** Type 4 – Benefits from Data
 
-**Rationale:** [Complete]
+**Rationale:**
 
-**Data used:** [Complete]
+CampusFind collects information about found items across Universidad de los Andes. Analyzing this data allows us to identify which campus locations have the highest number of reported found items.
 
-**Computation:** [Complete]
+This Business Question focuses on generating value from aggregated data. The university could use these insights to collaborate with administrative departments, building managers, and student organizations to organize targeted awareness campaigns, improve collection points, and support lost-and-found initiatives.
 
-**Presentation:** [Complete]
+By sharing aggregated statistics rather than personal information, CampusFind could provide useful insights to other university stakeholders while protecting user privacy.
 
-**Expected use:** [Complete]
+**Data used:**
 
+The data comes from the `foundItems` collection in Firebase Firestore, synchronized with Google BigQuery through the Firestore to BigQuery extension.
+
+The main fields are:
+
+- `document_id`: Unique identifier of each found item.
+- `locationName`: Campus location where the item was reported.
+- `operation`: Used to exclude deleted records.
+
+The data is processed using the `campusfind_analytics` dataset in BigQuery.
+
+**Computation:**
+
+A SQL view named `bq_found_items_by_location` was created in BigQuery.
+
+The query normalizes different location names to prevent the same building from appearing multiple times under different names.
+
+For example, `ML`, `Mario Laserna`, and `ML Building` are grouped as `Edificio Mario Laserna (ML)`.
+
+The query also excludes invalid or missing locations and counts the number of distinct found items for each campus location.
+
+The results are obtained directly from the synchronized Firestore data, allowing the analysis to reflect new or updated records without manually modifying the SQL view.
+
+**Presentation:**
+
+The results are displayed in Looker Studio using a horizontal bar chart.
+
+The chart shows campus locations on one axis and the total number of found items on the other. Locations are sorted in descending order, making it easier to identify the buildings with the highest reporting activity.
+
+The visualization is integrated into the CampusFind Business Questions dashboard and connected directly to the BigQuery view.
+
+**Expected use:**
+
+The university could use these results to identify locations where additional lost-and-found resources or awareness campaigns may be useful.
+
+Administrative departments and student organizations could also use the aggregated information to plan collection initiatives and improve communication about recovered belongings.
+
+This Business Question demonstrates how CampusFind can transform operational data into useful information for university stakeholders, creating benefits beyond the application's core functionality.
 ---
 
 ##### Business Question: [Camilo's Business Question]
@@ -280,7 +377,7 @@ The complete explanations of these Business Questions are available in the [Spri
 
 | Functionality | Strategy | Justification |
 |---|---|---|
-| Admin Found Inventory | [Strategy] | [Why it was needed] |
+| Admin Found Inventory | Connectivity monitoring and automatic data refresh after reconnection |  The application monitors internet connectivity using `ConnectivityObserver`. When the device loses its connection, the inventory screen displays an offline message and keeps previously loaded items available in memory. When connectivity is restored, `LaunchedEffect(isConnected)` triggers a new request to Firebase Firestore using `Source.SERVER`, retrieving updated inventory information. This prevents the administrator from having to restart the application to refresh the inventory. If the screen is opened offline without previously loaded data, the inventory cannot be retrieved until connectivity returns. |
 | [Functionality] | [Strategy] | [Justification] |
 | [Functionality] | [Strategy] | [Justification] |
 
@@ -292,22 +389,19 @@ The complete explanations of these Business Questions are available in the [Spri
 | [Functionality] | [Strategy] | [Justification] |
 
 ---
-
 ### 3.4. Local Storage Strategies
 
 #### 3.4.1. Kotlin
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| [Functionality] | [Strategy] | [Why it was needed] |
-| [Functionality] | [Strategy] | [Justification] |
+| Responsible | Functionality | Strategy | Justification |
+|---|---|---|---|
+| Camilo | [Functionality] | [Strategy] | [Justification] |
 
 #### 3.4.2. Flutter
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| [Functionality] | [Strategy] | [Why it was needed] |
-| [Functionality] | [Strategy] | [Justification] |
+| Responsible | Functionality | Strategy | Justification |
+|---|---|---|---|
+| Jhostin | [Functionality] | [Strategy] | [Justification] |
 
 ---
 
@@ -315,17 +409,15 @@ The complete explanations of these Business Questions are available in the [Spri
 
 #### 3.5.1. Kotlin
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| Admin Found Inventory Search | Kotlin Coroutines / Dispatchers.Default | [Justification] |
-| [Functionality] | [Strategy] | [Justification] |
+| Responsible | Functionality | Strategy | Justification |
+|---|---|---|---|
+| Alex | Admin Found Inventory Search | Kotlin Coroutines with `viewModelScope`, `Dispatchers.Default`, and job cancellation. | Filtering inventory items by title or campus location can become computationally expensive as the number of records increases. The application uses `withContext(Dispatchers.Default)` to execute filtering outside the main UI thread, preventing the search operation from blocking user interactions. Previous search jobs are canceled when the query changes, reducing unnecessary processing and preventing outdated results from being displayed. |
 
 #### 3.5.2. Flutter
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| [Functionality] | [Strategy] | [Why it was needed] |
-| [Functionality] | [Strategy] | [Justification] |
+| Responsible | Functionality | Strategy | Justification |
+|---|---|---|---|
+| Sofía | [Functionality] | [Strategy] | [Justification] |
 
 ---
 
@@ -333,24 +425,21 @@ The complete explanations of these Business Questions are available in the [Spri
 
 #### 3.6.1. Kotlin
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| [Functionality] | [Strategy] | [Why it was needed] |
-| [Functionality] | [Strategy] | [Justification] |
+| Responsible | Functionality | Strategy | Justification |
+|---|---|---|---|
+| Daniel | [Functionality] | [Strategy] | [Justification] |
 
 #### 3.6.2. Flutter
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| [Functionality] | [Strategy] | [Why it was needed] |
-| [Functionality] | [Strategy] | [Justification] |
-
+| Responsible | Functionality | Strategy | Justification |
+|---|---|---|---|
+| Emilio | [Functionality] | [Strategy] | [Justification] |
 
 ## 4. New Views — Sprint 4
 
 | Platform | New View | Responsible | Description |
 |---|---|---|---|
-| Kotlin | Admin Found Inventory | Alex | [Description] |
+| Kotlin | Admin Found Inventory | Alex | Administrator view that displays found items stored in Firebase Firestore. It allows searching by item name or campus location, displays loading and connectivity states, and refreshes the inventory when the internet connection is restored. |
 | Kotlin | [View] | Camilo | [Description] |
 | Kotlin | [View] | Daniel | [Description] |
 | Flutter | [View] | Sofía | [Description] |
