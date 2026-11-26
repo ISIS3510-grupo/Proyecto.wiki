@@ -444,7 +444,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 | Kotlin | Admin Found Inventory | Alex | Administrator view that displays found items stored in Firebase Firestore. It allows searching by item name or campus location, displays loading and connectivity states, and refreshes the inventory when the internet connection is restored. |
 | Kotlin | [View] | Camilo | [Description] |
 | Kotlin | [View] | Daniel | [Description] |
-| Flutter | [View] | Sofía | [Description] |
+| Flutter | Search Found Items with Worker Isolate Multithreading | Sofía | The Search Found Items screen provides students with a dedicated interface to explore, search, and filter all items currently found and available across campus before traveling to the physical lost-and-found office.|
 | Flutter | [View] | Jhostin | [Description] |
 | Flutter | [View] | Emilio | [Description] |
 
