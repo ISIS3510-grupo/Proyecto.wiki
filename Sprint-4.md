@@ -189,7 +189,7 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 | Kotlin | Admin Found Inventory Search | Alex |
 | Kotlin | [Feature] | Camilo |
 | Kotlin | [Feature] | Daniel |
-| Flutter | [Search Found Items with Worker Isolate Multithreading] | Sofía |
+| Flutter |Search Found Items with Worker Isolate Multithreading | Sofía |
 | Flutter | [Feature] | Jhostin |
 | Flutter | [Feature] | Emilio |
 
@@ -377,17 +377,17 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 #### 3.3.1. Kotlin
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| Admin Found Inventory | Connectivity monitoring and automatic data refresh after reconnection |  The application monitors internet connectivity using `ConnectivityObserver`. When the device loses its connection, the inventory screen displays an offline message and keeps previously loaded items available in memory. When connectivity is restored, `LaunchedEffect(isConnected)` triggers a new request to Firebase Firestore using `Source.SERVER`, retrieving updated inventory information. This prevents the administrator from having to restart the application to refresh the inventory. If the screen is opened offline without previously loaded data, the inventory cannot be retrieved until connectivity returns. |
-| [Functionality] | [Strategy] | [Justification] |
+| Functionality | Strategy | Justification | Responsable |
+|---|---|---|---|
+| Admin Found Inventory | Connectivity monitoring and automatic data refresh after reconnection |  The application monitors internet connectivity using `ConnectivityObserver`. When the device loses its connection, the inventory screen displays an offline message and keeps previously loaded items available in memory. When connectivity is restored, `LaunchedEffect(isConnected)` triggers a new request to Firebase Firestore using `Source.SERVER`, retrieving updated inventory information. This prevents the administrator from having to restart the application to refresh the inventory. If the screen is opened offline without previously loaded data, the inventory cannot be retrieved until connectivity returns. | Alex|
+| []| [Strategy] | [Justification] |
 | [Functionality] | [Strategy] | [Justification] |
 
 #### 3.3.2. Flutter
 
-| Functionality | Strategy | Justification |
-|---|---|---|
-| [Functionality] | [Strategy] | [Justification] |
+| Functionality | Strategy | Justification |Responsable|
+|---|---|---|---|
+| Smart Campus Location Autocomplete with Eventual Connectivity | Decoupled Local Catalog Fallback (Graceful Degradation) for Offline GPS-Based Prioritization, paired with a Reactive Network Stream Listener. To autocomplete and suggest the closest campus building without requiring an active network connection, the application isolates the location catalog loading process. If offline or if the Firestore fetch is unavailable, an inline indicator ("Offline: using local campus locations") is shown, and a preloaded local dataset of Uniandes campus buildings (defaultUniandesLocations) is used. The on-device GPS service computes relative distances against this local registry and automatically autocompletes the closest building as the default selection. Concurrently, an onlineChanges stream listener watches network state: the moment connection is restored, the ViewModel transparently updates the building list against Firestore, dismisses the offline indicator, and displays visual confirmation ("Connection restored. Campus locations updated.") without clearing the student's selected location. | Decoupled Local Catalog Fallback (Graceful Degradation) for Offline GPS-Based Prioritization, paired with a Reactive Network Stream Listener. To autocomplete and suggest the closest campus building without requiring an active network connection, the application isolates the location catalog loading process. If offline or if the Firestore fetch is unavailable, an inline indicator ("Offline: using local campus locations") is shown, and a preloaded local dataset of Uniandes campus buildings (defaultUniandesLocations) is used. The on-device GPS service computes relative distances against this local registry and automatically autocompletes the closest building as the default selection. Concurrently, an onlineChanges stream listener watches network state: the moment connection is restored, the ViewModel transparently updates the building list against Firestore, dismisses the offline indicator, and displays visual confirmation ("Connection restored. Campus locations updated.") without clearing the student's selected location. | Sofia |
 | [Functionality] | [Strategy] | [Justification] |
 
 ---
