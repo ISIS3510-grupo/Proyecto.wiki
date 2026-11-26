@@ -111,15 +111,16 @@ Overall, the implemented features demonstrate progress toward the original value
 This micro-optimization targets frame rendering efficiency and GPU overdraw in SearchFoundItemsScreen. In the current implementation, a single root ListenableBuilder wraps the entire screen, forcing static UI elements such as the header and search bar to rebuild on every search keystroke or category selection, while redundant Colors.white backgrounds on the TextField, inactive category pills, and item cards paint unnecessary layers over the white Scaffold. To address this, we propose narrowing the ListenableBuilder scope strictly to the category pills and results list, extracting static components as const widgets, using a lightweight ValueListenableBuilder on _searchController solely for the clear icon, removing redundant white fills to eliminate overdraw, and wrapping the ListView.builder in a RepaintBoundary to isolate repaints. Together, these changes are expected to reduce widget rebuild counts per frame, decrease GPU overdraw layers, and keep UI and Raster frame times below the 16.6 ms budget (60 FPS), which will be validated before and after using Flutter DevTools and Android Debug GPU Overdraw.
 <img width="850" height="390" alt="micropsprint4" src="https://github.com/user-attachments/assets/25eab41f-5cd3-4b55-ad3f-ab224069c036" />
 This diagram illustrates the structural changes in the SearchFoundItemsScreen widget tree before and after applying the micro-optimization. On the left (Before), ListenableBuilder sits directly beneath the Scaffold, causing every notification from SearchFoundItemsViewModel to propagate unnecessary rebuilds through the entire subtree—including the header, TextField, category pills, and item cards—while each of those components also paints an opaque white background over the white Scaffold (overdraw). On the right (After), the static const header and the TextField with a transparent background are moved outside the ListenableBuilder, restricting rebuilds strictly to the dynamic category pills and ListView.builder. Finally, placing a RepaintBoundary around the list and removing redundant white card backgrounds isolates repaints to the results area and prevents unnecessary pixel overdraw during typing and scrolling.
-
-| Frame Phase | Problem (Before) | Optimization (After) | Profiling / Validation Tool |
-|---|---|---|---|
-| **UI Thread — Build** | Root `ListenableBuilder` rebuilds the full screen on every keystroke | Narrow
- `ListenableBuilder` scope + extract `const` widgets + `ValueListenableBuilder` for clear icon | Flutter DevTools
-→ **Track Widget Rebuilds** & **UI frame time** |
-| **Raster Thread — Paint / GPU** | Redundant `Colors.white` fills over white `Scaffold` (overdraw) + unisolated
-repaints | Remove redundant white backgrounds + wrap `ListView.builder` in `RepaintBoundary` | Android **Debug
-GPU Overdraw** & DevTools → **Raster frame time** |
+ Capa / Fase del Frame   │ Problema (Before)       │ Optimización (After)     │ Qué herramienta lo valida (Emilio)
+  ─────────────────────────┼─────────────────────────┼──────────────────────────┼────────────────────────────────────
+   UI Thread — Build       │ ListenableBuilder en la │ Acotar ListenableBuilder │ Flutter DevTools → Track Widget
+                           │ raíz reconstruye toda   │ + extraer widgets const  │ Rebuilds y UI frame time
+                           │ la vista en cada tecla  │                          │
+   Raster Thread — Paint / │ Capas Colors.white      │ Quitar fondos blancos    │ Android Debug GPU Overdraw y
+   GPU                     │ sobre Scaffold blanco   │ redundantes +            │ DevTools → Raster frame time
+                           │ (TextField, pills,      │ RepaintBoundary          │
+                           │ cards) + repaints sin   │                          │
+                           │ aislar                  │                          │
 
 
 #### 2.3.2. Implementation — Jhostin
