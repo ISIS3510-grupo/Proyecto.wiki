@@ -189,7 +189,7 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 | Kotlin | Admin Found Inventory Search | Alex |
 | Kotlin | [Feature] | Camilo |
 | Kotlin | [Feature] | Daniel |
-| Flutter | [Feature] | Sofía |
+| Flutter | [Search Found Items with Worker Isolate Multithreading] | Sofía |
 | Flutter | [Feature] | Jhostin |
 | Flutter | [Feature] | Emilio |
 
@@ -419,7 +419,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
-| Sofía | [Functionality] | [Strategy] | [Justification] |
+| Sofía | [Search Found Items with Worker Isolate Multithreading] | [To satisfy the performance quality attribute and preserve a responsive 60/120 fps user experience, this feature implements a worker isolate multithreading tactic the SearchFoundItemsViewModel encapsulates the dataset into an immutable SearchFilterParams object and delegates the operation to a secondary background isolate (computeFilteredFoundItems).] | [Running this search workload in a dedicated thread with its own isolated memory space ensures zero UI frame drops (jank-free) and eliminates typing latency, even when evaluating large lists of found items.] |
 
 ---
 
