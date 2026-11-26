@@ -419,7 +419,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
-| Sofía | [Search Found Items with Worker Isolate Multithreading] | [To satisfy the performance quality attribute and preserve a responsive 60/120 fps user experience, this feature implements a worker isolate multithreading tactic the SearchFoundItemsViewModel encapsulates the dataset into an immutable SearchFilterParams object and delegates the operation to a secondary background isolate (computeFilteredFoundItems).] | [Running this search workload in a dedicated thread with its own isolated memory space ensures zero UI frame drops (jank-free) and eliminates typing latency, even when evaluating large lists of found items.] |
+| Sofía |Search Found Items with Worker Isolate Multithreading] |The feature implements the Worker Isolate tactic (Isolate.run) to offload search and text filtering workloads to a background secondary thread with isolated memory, preventing UI thread blocking and mitigating race conditions through monotonic version control (_filterVersion).| Running this search workload in a dedicated thread with its own isolated memory space ensures zero UI frame drops (jank-free) and eliminates typing latency, even when evaluating large lists of found items. |
 
 ---
 
