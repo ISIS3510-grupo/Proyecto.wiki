@@ -112,14 +112,14 @@ This micro-optimization targets frame rendering efficiency and GPU overdraw in S
 <img width="850" height="390" alt="micropsprint4" src="https://github.com/user-attachments/assets/25eab41f-5cd3-4b55-ad3f-ab224069c036" />
 This diagram illustrates the structural changes in the SearchFoundItemsScreen widget tree before and after applying the micro-optimization. On the left (Before), ListenableBuilder sits directly beneath the Scaffold, causing every notification from SearchFoundItemsViewModel to propagate unnecessary rebuilds through the entire subtree—including the header, TextField, category pills, and item cards—while each of those components also paints an opaque white background over the white Scaffold (overdraw). On the right (After), the static const header and the TextField with a transparent background are moved outside the ListenableBuilder, restricting rebuilds strictly to the dynamic category pills and ListView.builder. Finally, placing a RepaintBoundary around the list and removing redundant white card backgrounds isolates repaints to the results area and prevents unnecessary pixel overdraw during typing and scrolling.
 
- | Frame Phase | Problem (Before) | Optimization (After) | Profiling / Validation Tool |
-    |---|---|---|---|
-    | **UI Thread — Build** | Root `ListenableBuilder` rebuilds the full screen on every keystroke | Narrow
-    `ListenableBuilder` scope + extract `const` widgets + `ValueListenableBuilder` for clear icon | Flutter DevTools
-    → **Track Widget Rebuilds** & **UI frame time** |
-    | **Raster Thread — Paint / GPU** | Redundant `Colors.white` fills over white `Scaffold` (overdraw) + unisolated
-    repaints | Remove redundant white backgrounds + wrap `ListView.builder` in `RepaintBoundary` | Android **Debug
-    GPU Overdraw** & DevTools → **Raster frame time** |
+| Frame Phase | Problem (Before) | Optimization (After) | Profiling / Validation Tool |
+|---|---|---|---|
+| **UI Thread — Build** | Root `ListenableBuilder` rebuilds the full screen on every keystroke | Narrow
+ `ListenableBuilder` scope + extract `const` widgets + `ValueListenableBuilder` for clear icon | Flutter DevTools
+→ **Track Widget Rebuilds** & **UI frame time** |
+| **Raster Thread — Paint / GPU** | Redundant `Colors.white` fills over white `Scaffold` (overdraw) + unisolated
+repaints | Remove redundant white backgrounds + wrap `ListView.builder` in `RepaintBoundary` | Android **Debug
+GPU Overdraw** & DevTools → **Raster frame time** |
 
 
 #### 2.3.2. Implementation — Jhostin
