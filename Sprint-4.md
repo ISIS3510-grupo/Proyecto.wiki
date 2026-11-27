@@ -187,6 +187,7 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 | App | Implemented Feature | Responsible |
 |---|---|---|
 | Kotlin | Admin Found Inventory Search | Alex |
+| Kotlin | Offline Found Items Search | Alex |
 | Kotlin | [Feature] | Camilo |
 | Kotlin | [Feature] | Daniel |
 | Flutter |Search Found Items with Worker Isolate Multithreading | Sofía |
@@ -379,7 +380,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 | Functionality | Strategy | Justification | Responsable |
 |---|---|---|---|
-| Admin Found Inventory | Connectivity monitoring and automatic data refresh after reconnection |  The application monitors internet connectivity using `ConnectivityObserver`. When the device loses its connection, the inventory screen displays an offline message and keeps previously loaded items available in memory. When connectivity is restored, `LaunchedEffect(isConnected)` triggers a new request to Firebase Firestore using `Source.SERVER`, retrieving updated inventory information. This prevents the administrator from having to restart the application to refresh the inventory. If the screen is opened offline without previously loaded data, the inventory cannot be retrieved until connectivity returns. | Alex|
+| Found Items Search and Inventory | Connectivity monitoring and automatic data synchronization when internet access is restored. | The application uses `ConnectivityObserver` to detect connectivity changes. When offline, users can continue accessing previously loaded information, either from memory or local storage, depending on the feature. Once connectivity is restored, the application retrieves updated information from Firebase Firestore, improving availability and ensuring data consistency. | Alex |
 | []| [Strategy] | [Justification] |
 | [Functionality] | [Strategy] | [Justification] |
 
@@ -398,6 +399,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
 | Camilo | [Functionality] | [Strategy] | [Justification] |
+| Alex | Offline Found Items Search | Uses `SharedPreferences` with JSON serialization to persist public found-item information, including title, category, location, description, and date. Data is stored separately for each user and accessed using `Dispatchers.IO`. | Allows students to search, filter, and view previously loaded found items without an internet connection, even after restarting the application. |
 
 #### 3.4.2. Flutter
 
@@ -442,6 +444,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 | Platform | New View | Responsible | Description |
 |---|---|---|---|
 | Kotlin | Admin Found Inventory | Alex | Administrator view that displays found items stored in Firebase Firestore. It allows searching by item name or campus location, displays loading and connectivity states, and refreshes the inventory when the internet connection is restored. |
+| Kotlin | Search Found Items (S03) | Alex | Student view that allows searching and filtering available found items by keyword and category. It supports offline access through Local Storage, automatically refreshes data when connectivity returns, and displays public item details in a popup window. |
 | Kotlin | [View] | Camilo | [Description] |
 | Kotlin | [View] | Daniel | [Description] |
 | Flutter | Search Found Items with Worker Isolate Multithreading | Sofía | The Search Found Items screen provides students with a dedicated interface to explore, search, and filter all items currently found and available across campus before traveling to the physical lost-and-found office.|
