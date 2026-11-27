@@ -195,7 +195,7 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 | Kotlin | Background offline registration of found items | Camilo |
 | Kotlin / Analytics | Unclaimed items by category for reuse campaigns | Daniel |
 | Kotlin | Drop-off office caching with offline access and automatic updates | Daniel |
-| Flutter | Persistent Home caching with offline fallback | Emilio |
+| Flutter | Persistent Home local storage with offline fallback using SharedPreferences | Emilio |
 | Flutter / Analytics | Report bottleneck analysis by lifecycle stage | Emilio |
 | Flutter | Report Bottleneck analytics visualization | Emilio |
 | Flutter | Microsoft MSAL authentication | Jhostin |
@@ -213,7 +213,12 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 | Kotlin | [Feature] | Daniel |
 | Flutter |Search Found Items with Worker Isolate Multithreading | Sofía |
 | Flutter | [Feature] | Jhostin |
-| Flutter | [Feature] | Emilio |
+| Flutter | Found Inventory Detail with in-memory LRU caching | Emilio |
+| Flutter | Integration between Admin Search Records  and Found Inventory Detail | Emilio |
+| Flutter | Connectivity-aware access to found inventory details with temporary cached data | Emilio |
+| Flutter | Claim Review & Physical Handoff, including ownership comparison, claim approval or rejection, physical identity verification, walk-in delivery, and report closure | Emilio |
+| Flutter / Backend | Pending-claim filtering, navigation, and transactional claim and report lifecycle updates through administrative Cloud Functions | Emilio |
+
 
 ---
 
@@ -377,21 +382,35 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 ---
 
-##### Business Question: [Emilio's Business Question]
+##### Business Question: Which campus locations have the highest number of lost item reports?
 
-**Responsible:** Emilio
+**Responsible:** Emilio Zea
 
-**Type:** [Type]
+**Type:** Type 3 – Improving the Application
 
-**Rationale:** [Complete]
+**Rationale:**
 
-**Data used:** [Complete]
+CampusFind collects information about the campus locations associated with lost item reports. Analyzing these records helps the development team identify the locations most frequently reported by students and prioritize improvements to location suggestions, search filters, and location-based functionalities.
 
-**Computation:** [Complete]
+**Data used:**
 
-**Presentation:** [Complete]
+The data source is the `lostReports` collection in Firebase Firestore, synchronized with Google BigQuery through the Firestore to BigQuery extension. The analysis uses the `campusfind_analytics` dataset and the following fields:
 
-**Expected use:** [Complete]
+- `document_id`: Unique identifier of each lost item report.
+- `locationName`: Campus location associated with the report.
+- `operation`: Used to exclude deleted records.
+
+**Computation:**
+
+The analysis groups lost item reports by campus location and counts distinct report IDs. Different names or abbreviations for the same building should be normalized, while missing or invalid locations should be excluded. The results are sorted in descending order by the number of reports.
+
+**Presentation:**
+
+A horizontal bar chart in the CampusFind Looker Studio dashboard is proposed to display campus locations and their corresponding number of lost item reports. The intended data source is the synchronized BigQuery data.
+
+**Expected use:**
+
+The development team can use these results to improve location autocomplete, prioritize frequently reported locations, and refine location-based searches. Unlike the analysis of found items for external stakeholders, this BQ focuses on improving the application itself.
 
 ---
 
@@ -410,6 +429,8 @@ This Business Question demonstrates how CampusFind can transform operational dat
 | Functionality | Strategy | Justification |Responsable|
 |---|---|---|---|
 | Campus Location Autocomplete with Eventual Connectivity | Decoupled Local Catalog Fallback (Graceful Degradation) for Offline GPS-Based Prioritization, paired with a Reactive Network Stream Listener. To autocomplete and suggest the closest campus building without requiring an active network connection, the application isolates the location catalog loading process. If offline or if the Firestore fetch is unavailable, an inline indicator ("Offline: using local campus locations") is shown, and a preloaded local dataset of Uniandes campus buildings (defaultUniandesLocations) is used. The on-device GPS service computes relative distances against this local registry and automatically autocompletes the closest building as the default selection. Concurrently, an onlineChanges stream listener watches network state: the moment connection is restored, the ViewModel transparently updates the building list against Firestore, dismisses the offline indicator, and displays visual confirmation ("Connection restored. Campus locations updated.") without clearing the student's selected location. | Decoupled Local Catalog Fallback (Graceful Degradation) for Offline GPS-Based Prioritization, paired with a Reactive Network Stream Listener. To autocomplete and suggest the closest campus building without requiring an active network connection, the application isolates the location catalog loading process. If offline or if the Firestore fetch is unavailable, an inline indicator ("Offline: using local campus locations") is shown, and a preloaded local dataset of Uniandes campus buildings (defaultUniandesLocations) is used. The on-device GPS service computes relative distances against this local registry and automatically autocompletes the closest building as the default selection. Concurrently, an onlineChanges stream listener watches network state: the moment connection is restored, the ViewModel transparently updates the building list against Firestore, dismisses the offline indicator, and displays visual confirmation ("Connection restored. Campus locations updated.") without clearing the student's selected location. | Sofia |
+| Found Inventory Detail (A05) | In-memory cache fallback and connectivity-aware functionality restrictions. | When offline, the screen displays previously cached non-sensitive item information if the cache entry remains valid. Private ownership details are retrieved separately and are unavailable offline. Actions requiring server validation are disabled, and the administrator can retry when connectivity returns. | Emilio |
+| Claim Review & Physical Handoff (A06) | Online-only validation for sensitive operations and graceful degradation when connectivity is unavailable. | Claim review and physical delivery require current, authorized server data. The ViewModel detects connectivity loss, hides private claim information, disables claim resolution and delivery operations, and displays a retry message. A valid cached item title may still be displayed. Sensitive operations are not queued locally. | Emilio |
 | [Functionality] | [Strategy] | [Justification] |
 
 ---
@@ -427,6 +448,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
 | Jhostin | [Functionality] | [Strategy] | [Justification] |
+| Emilio | Student Home — Active Reports and Possible Matches (Sprint 3) | Persistent key-value storage using SharedPreferences and JSON serialization. The latest report and match information is stored under a user-specific key. | Allows students to access previously loaded reports after restarting the application or losing connectivity. Firestore remains the source of truth, and fresh information replaces the locally stored snapshot. |
 
 ---
 
@@ -458,7 +480,7 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
-| Emilio | [Functionality] | [Strategy] | [Justification] |
+| Emilio | Found Inventory Detail | In-memory LRU (Least Recently Used) cache with TTL and Cache-Aside, using Dart's `LinkedHashMap`. The cache stores up to 10 found items by ID, with a TTL of 5 minutes. Valid hits return item data without repeating the corresponding Firestore read. Misses retrieve fresh information using `Source.server`. Expired entries are removed, and the least recently used entry is evicted when capacity is exceeded. Manual refresh and successful claim or delivery actions invalidate the relevant entry, while authentication changes clear the cache. | Administrators may reopen the same item while managing the inventory. Reusing temporarily stored data reduces redundant reads and retrieval latency. Bounded capacity and expiration control memory usage and data freshness. Private ownership details are retrieved separately and never stored in the LRU cache. No persistent storage is used by this strategy. |
 
 ## 4. New Views — Sprint 4
 
@@ -470,5 +492,8 @@ This Business Question demonstrates how CampusFind can transform operational dat
 | Kotlin | [View] | Daniel | [Description] |
 | Flutter | Search Found Items with Worker Isolate Multithreading | Sofía | The Search Found Items screen provides students with a dedicated interface to explore, search, and filter all items currently found and available across campus before traveling to the physical lost-and-found office.|
 | Flutter | [View] | Jhostin | [Description] |
-| Flutter | [View] | Emilio | [Description] |
+| Flutter | Found Inventory Detail | Emilio | Administrative screen accessible from the Found Inventory tab. It displays the item photograph, title, availability status, location, date, and private ownership details. |
+| Flutter | Claim Review & Physical Handoff | Emilio | Administrative screen accessible from eligible Lost Reports. It allows staff to select claims, compare ownership answers with private item characteristics, approve or reject claims, confirm physical identity, register physical or walk-in deliveries, and close delivered reports. Sensitive operations use authorized transactional Cloud Functions. Successful changes invalidate the corresponding cache entry and allow the other screen to refresh. |
+
+
 
