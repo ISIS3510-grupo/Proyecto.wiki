@@ -39,12 +39,33 @@ Overall, the implemented features demonstrate progress toward the original value
 [Explain how the BQs and collected data support the value proposition.]
 
 ### 1.4. Proposed Revenue Model
+The proposed revenue model for CampusFind is based on an annual institutional subscription, where the university pays for access to the platform while students and university employees can use the application free of charge.
 
-[Explain how the proposed revenue model supports the value proposition.]
+This model supports our value proposition by removing financial barriers for students and encouraging participation in the lost-and-found process. At the same time, the university receives a centralized platform that helps staff manage found items, review ownership claims, track reports, and make data-driven decisions through the analytics dashboard.
+
+An annual subscription would also provide a recurring source of revenue to support infrastructure costs, application maintenance, technical support, and future improvements. The implemented functionalities demonstrate the potential value that universities would receive in exchange for the subscription.
+
+Although the subscription and payment mechanisms have not been implemented, the proposed revenue model remains consistent with the final application and its institutional focus.
 
 ### 1.5. Original Value Proposition vs. Final Implementation
 
-[Compare the initial proposal with the final implementation, identifying what was achieved and what remains pending.]
+The final implementation of CampusFind remains aligned with the original value proposition. The initial proposal focused on reducing uncertainty for students, improving the traceability of lost items, and providing university staff with a centralized and secure management system.
+
+| Original objective | Final implementation |
+|---|---|
+| Simplify lost item reporting | Digital reports with descriptions, photographs, and location information. |
+| Reduce uncertainty for students | Automatic matching, notifications, and report status tracking. |
+| Centralize inventory management | Administrative views for searching and consulting registered items. |
+| Improve security | Institutional authentication, biometric verification, and private ownership information. |
+| Improve traceability | Digital reports, claims, lifecycle statuses, and timestamps. |
+| Support data-driven decisions | Business Questions connected to an analytics pipeline and dashboard. |
+| Improve accessibility and reliability | Flutter and Kotlin applications, eventual connectivity, local storage, caching, and performance optimization strategies. |
+
+The final implementation also incorporates technical improvements that were not explicitly emphasized in the original value proposition, such as caching, multithreading, and offline functionality. These improvements contribute to a more responsive and reliable user experience.
+
+However, further validation in a real university environment is necessary to determine whether CampusFind effectively reduces recovery times, decreases the number of unnecessary visits to the Lost and Found office, and reduces the administrative workload. The commercial implementation of the proposed revenue model also remains pending.
+
+Overall, CampusFind has translated the main objectives of the original proposal into functional software, providing a foundation for a more efficient, secure, traceable, and data-driven lost-and-found process.
 
 
 ## 2. Micro-Optimization Strategies
