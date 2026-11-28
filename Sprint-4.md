@@ -268,7 +268,7 @@ Then, we analyzed the main thread activity. During the recording, the thread spe
 
 We used Live Telemetry again to observe resource usage after implementing the optimization.
 
-<img width="700" height="857" alt="2" src="https://github.com/user-attachments/assets/0373df95-bc58-47bf-95d1-e0abc6f3511e" />
+<img width="700" alt="2" src="https://github.com/user-attachments/assets/0373df95-bc58-47bf-95d1-e0abc6f3511e" />
 
 The results showed low CPU activity with small peaks. Memory usage remained relatively stable at approximately 180 MB during the recorded interval.
 
