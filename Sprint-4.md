@@ -135,7 +135,82 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 
 #### 2.3.2. Implementation — Jhostin
 
-[Describe the implemented optimizations and include relevant code snippets.]
+**Pull Request:** [CampusFind_Flutter #64](https://github.com/ISIS3510-grupo/CampusFind_Flutter/pull/64) · **Issue:** [#68](https://github.com/ISIS3510-grupo/CampusFind_Flutter/issues/68) · **Before:** commit `09ed83d` · **After:** commit `bc97f64`
+
+**File:** `lib/features/reports/presentation/search_found_items_screen.dart`
+
+The design in 2.3.1 was implemented with five changes:
+
+**1. Only the dynamic part listens to the ViewModel.** Before, a single `ListenableBuilder` wrapped the whole screen, so each keystroke or category tap rebuilt the header, the search field, the pills and the list:
+
+```dart
+// Before
+body: SafeArea(
+  child: ListenableBuilder(
+    listenable: _viewModel,
+    builder: (context, _) {
+      return Column(children: [ /* header, TextField, pills, list */ ]);
+```
+
+Now the header and the `TextField` are built once, outside the builder, and only the pills and the results listen:
+
+```dart
+// After
+child: Column(
+  children: [
+    _SearchHeader(onBack: ...),          // built once
+    Padding(child: TextField(...)),      // built once
+    Expanded(
+      child: ListenableBuilder(
+        listenable: _viewModel,
+        builder: (context, _) => Column(children: [
+          _CategoryPills(...),
+          Expanded(child: _buildResults(context)),
+        ]),
+      ),
+    ),
+  ],
+),
+```
+
+**2. The clear icon listens only to the text controller.** It was the only part of the field that depended on the text:
+
+```dart
+suffixIcon: ValueListenableBuilder<TextEditingValue>(
+  valueListenable: _searchController,
+  builder: (context, value, _) => value.text.isEmpty
+      ? const SizedBox.shrink()
+      : IconButton(icon: const Icon(Icons.clear, size: 18), onPressed: ...),
+),
+```
+
+**3. Static parts are extracted as `const` widgets** (`_SearchTitle`, `_MessageState`, `_FoundItemCard`, `_CategoryPills`). Flutter reuses a `const` subtree instead of building it again. Each card is its own widget with a `ValueKey(item.id)`.
+
+**4. The white fills painted over the white `Scaffold` are removed (overdraw).** This applies to the search field (`filled: false`), the inactive pills (`color: null`) and the cards:
+
+```dart
+// Before                                  // After
+decoration: BoxDecoration(                 decoration: BoxDecoration(
+  color: Colors.white,                       borderRadius: BorderRadius.circular(12),
+  borderRadius: BorderRadius.circular(12),   border: Border.all(color: border),
+  border: Border.all(color: border),       ),
+),
+```
+
+The grey thumbnail background is now painted only when the item has no photo. Before, it was always painted under the image.
+
+**5. The results list has its own layer**, so scrolling or replacing the results does not repaint the header and the search field:
+
+```dart
+return RepaintBoundary(
+  child: ListView.builder(
+    itemCount: items.length,
+    itemBuilder: (context, index) => _FoundItemCard(key: ValueKey(items[index].id), ...),
+  ),
+);
+```
+
+The screen was also connected from Home. Before, the "Search found items" card only recorded the event and the Search tab did nothing, so the screen could not be opened, used or profiled.
 
 #### 2.3.3. Justification — Emilio
 
@@ -212,7 +287,8 @@ This diagram illustrates the structural changes in the SearchFoundItemsScreen wi
 | Kotlin | [Feature] | Camilo |
 | Kotlin | [Feature] | Daniel |
 | Flutter |Search Found Items with Worker Isolate Multithreading | Sofía |
-| Flutter | [Feature] | Jhostin |
+| Flutter | Register found item at the office (A02) with an offline SQLite outbox and automatic sync | Jhostin |
+| Flutter | Admin dashboard (A01): today's metrics, pending claims and office activity BQ | Jhostin |
 | Flutter | Found Inventory Detail with in-memory LRU caching | Emilio |
 | Flutter | Integration between Admin Search Records  and Found Inventory Detail | Emilio |
 | Flutter | Connectivity-aware access to found inventory details with temporary cached data | Emilio |
@@ -364,21 +440,42 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 ---
 
-##### Business Question: [Jhostin's Business Question]
+##### Business Question: On which days and at what times do found items arrive at the Lost & Found office, and when do students come to claim them, so the office can plan its staff shifts?
 
 **Responsible:** Jhostin
 
-**Type:** [Type]
+**Type:** Type 4 – Benefits from data
 
-**Rationale:** [Complete]
+**Rationale:**
 
-**Data used:** [Complete]
+The Lost & Found office works with a small team and does not know when the work arrives: items are handed in, and students come to claim them, at very different times during the week. CampusFind already records both events. Grouping them by day and time tells the university administration when to put more staff at the desk and when to schedule other tasks, which is a benefit for the university beyond the app itself. Only counts are used, never names or item details.
 
-**Computation:** [Complete]
+**Data used:**
 
-**Presentation:** [Complete]
+- `foundItems.createdAt`: when each found item was registered, by staff (A02) or by a student.
+- `claims.createdAt`: when each claim was made.
 
-**Expected use:** [Complete]
+Both come from Firebase Firestore. The window is the last 60 days, which is the current part of the semester.
+
+**Computation:**
+
+The admin dashboard (A01) reads both queries in parallel and sends only the timestamps (epoch milliseconds) to a worker isolate (`Isolate.run`). There, `computeOfficeActivity` (`lib/features/admin/domain/office_activity.dart`) builds a 7 × 5 grid of weekday × office time block (7–10, 10–13, 13–16, 16–19 and other) in local time. It counts found items and claims separately and finds the busiest slot, which is the slot with the most found items plus claims. The result is saved in the local SQLite database, so it is still shown offline. Code: [CampusFind_Flutter #64](https://github.com/ISIS3510-grupo/CampusFind_Flutter/pull/64), issue [#67](https://github.com/ISIS3510-grupo/CampusFind_Flutter/issues/67).
+
+**Presentation:**
+
+The "When is the office busiest?" card in A01 shows three things:
+
+- the busiest slot, for example "Fri 13–16 h · 94 found, 14 claims";
+- a heatmap of weekday × time block, where a darker cell means more work;
+- bars per weekday that compare found items with claims.
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-BQ.png" width="300" />
+
+**Expected use:**
+
+- The office can match its shifts to demand. With the current data, Friday from 10 to 16 h is clearly the peak, and Sunday has no activity.
+- Inventory work such as donation reviews can be scheduled in the quiet slots.
+- The office can check whether a change, such as new opening hours, moves the peaks.
 
 ---
 
@@ -431,9 +528,14 @@ The development team can use these results to improve location autocomplete, pri
 | Campus Location Autocomplete with Eventual Connectivity | Decoupled Local Catalog Fallback (Graceful Degradation) for Offline GPS-Based Prioritization, paired with a Reactive Network Stream Listener. To autocomplete and suggest the closest campus building without requiring an active network connection, the application isolates the location catalog loading process. If offline or if the Firestore fetch is unavailable, an inline indicator ("Offline: using local campus locations") is shown, and a preloaded local dataset of Uniandes campus buildings (defaultUniandesLocations) is used. The on-device GPS service computes relative distances against this local registry and automatically autocompletes the closest building as the default selection. Concurrently, an onlineChanges stream listener watches network state: the moment connection is restored, the ViewModel transparently updates the building list against Firestore, dismisses the offline indicator, and displays visual confirmation ("Connection restored. Campus locations updated.") without clearing the student's selected location. | Decoupled Local Catalog Fallback (Graceful Degradation) for Offline GPS-Based Prioritization, paired with a Reactive Network Stream Listener. To autocomplete and suggest the closest campus building without requiring an active network connection, the application isolates the location catalog loading process. If offline or if the Firestore fetch is unavailable, an inline indicator ("Offline: using local campus locations") is shown, and a preloaded local dataset of Uniandes campus buildings (defaultUniandesLocations) is used. The on-device GPS service computes relative distances against this local registry and automatically autocompletes the closest building as the default selection. Concurrently, an onlineChanges stream listener watches network state: the moment connection is restored, the ViewModel transparently updates the building list against Firestore, dismisses the offline indicator, and displays visual confirmation ("Connection restored. Campus locations updated.") without clearing the student's selected location. | Sofia |
 | Found Inventory Detail (A05) | In-memory cache fallback and connectivity-aware functionality restrictions. | When offline, the screen displays previously cached non-sensitive item information if the cache entry remains valid. Private ownership details are retrieved separately and are unavailable offline. Actions requiring server validation are disabled, and the administrator can retry when connectivity returns. | Emilio |
 | Claim Review & Physical Handoff (A06) | Online-only validation for sensitive operations and graceful degradation when connectivity is unavailable. | Claim review and physical delivery require current, authorized server data. The ViewModel detects connectivity loss, hides private claim information, disables claim resolution and delivery operations, and displays a retry message. A valid cached item title may still be displayed. Sensitive operations are not queued locally. | Emilio |
-| [Functionality] | [Strategy] | [Justification] |
+| Register found item (A02) and Admin dashboard (A01) | Local outbox with automatic sync, a local snapshot fallback, and a reactive `onlineChanges` listener. | **A02:** when there is no connection, or Firestore does not answer in 10 s, the item is saved in the SQLite outbox with an id generated on the phone. The form shows "Save on this phone" and how many items are waiting. When the connection returns, the outbox is sent in the order the rules require (photo, then public item, then private detail). Each step first checks whether it was already done, so retries never duplicate an item. **A01:** offline, it shows the last dashboard saved for that admin, with the time it was saved and the items waiting to be sent. "Review" stays disabled, because a claim needs current server data. When the connection returns, A01 sends the outbox and refreshes. | Jhostin |
 
 ---
+
+**Jhostin – evidence (emulator, staff account):** (1) form filled offline; (2) item saved on the phone with "1 item waiting to be sent"; (3) dashboard offline with "Review" disabled; (4) after reconnecting, the item was sent automatically and "New found" went up.
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-offline-form.png" width="200" /> <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-offline-saved.png" width="200" /> <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-offline-dashboard.png" width="200" /> <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-synced.png" width="200" />
+
 ### 3.4. Local Storage Strategies
 
 #### 3.4.1. Kotlin
@@ -447,7 +549,7 @@ The development team can use these results to improve location autocomplete, pri
 
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
-| Jhostin | [Functionality] | [Strategy] | [Justification] |
+| Jhostin | Register found item (A02) and Admin dashboard (A01) | Relational SQLite database (`sqflite`) `campusfind_admin.db` with two tables. `found_item_outbox` holds one row per item waiting to be sent, keyed by the id generated on the phone, with an index on `registered_at`; its photo is copied to `<appSupport>/pending_found_photos/<id>.jpg`. `dashboard_snapshot` holds the last dashboard as JSON, keyed by admin uid. | The outbox is a queue of structured records: it is read in order, counted, updated after each failed attempt (`attempts`, `last_error`) and deleted when it is sent. SQL does each of these in one statement, while `SharedPreferences` would need to load and rewrite a whole JSON list every time. The photo stays on disk instead of inside the database. The snapshot is kept per admin, so another staff member on the same phone never sees someone else's data. |
 | Emilio | Student Home — Active Reports and Possible Matches (Sprint 3) | Persistent key-value storage using SharedPreferences and JSON serialization. The latest report and match information is stored under a user-specific key. | Allows students to access previously loaded reports after restarting the application or losing connectivity. Firestore remains the source of truth, and fresh information replaces the locally stored snapshot. |
 
 ---
@@ -465,6 +567,7 @@ The development team can use these results to improve location autocomplete, pri
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
 | Sofía |Search Found Items with Worker Isolate Multithreading] |The feature implements the Worker Isolate tactic (Isolate.run) to offload search and text filtering workloads to a background secondary thread with isolated memory, preventing UI thread blocking and mitigating race conditions through monotonic version control (_filterVersion).| Running this search workload in a dedicated thread with its own isolated memory space ensures zero UI frame drops (jank-free) and eliminates typing latency, even when evaluating large lists of found items. |
+| Jhostin | Office activity BQ in the Admin dashboard (A01) | Worker isolate (`Isolate.run`) for the grouping, and `Future.wait` for the parallel Firestore reads (counts, pending claims and the 60-day queries). | The BQ goes through every timestamp of 60 days and converts each one to a local weekday and hour. Doing that on the UI thread could drop frames while the dashboard is drawn. Only a list of integers goes to the isolate, which keeps the message cheap to copy, and the UI thread only receives the finished grid. The Firestore reads do not depend on each other, so they run at the same time and the dashboard waits for the slowest read instead of the sum of all of them. |
 
 ---
 
@@ -491,9 +594,11 @@ The development team can use these results to improve location autocomplete, pri
 | Kotlin | [View] | Camilo | [Description] |
 | Kotlin | [View] | Daniel | [Description] |
 | Flutter | Search Found Items with Worker Isolate Multithreading | Sofía | The Search Found Items screen provides students with a dedicated interface to explore, search, and filter all items currently found and available across campus before traveling to the physical lost-and-found office.|
-| Flutter | [View] | Jhostin | [Description] |
+| Flutter | Admin dashboard (A01) | Jhostin | First screen after Staff access, built from the A01 Figma design. It shows today's new found items, matches and pending claims, the quick actions "Register found item" and "Search lost & found records", and the newest pending claims with a "Review" button that opens the claim review screen. It also includes the office activity BQ and the Dashboard / Search / Register / Claims bottom navigation. It works offline with the last saved data. |
+| Flutter | Register found item (A02) | Jhostin | Staff form from the A02 Figma design that mirrors `ReportFoundItemScreen` in Kotlin. It asks for the category, description, found location, the date and time of the record, a photo (camera or gallery), and the private ownership detail used later to verify the owner. Without a connection it saves the item on the phone and sends it later. |
 | Flutter | Found Inventory Detail | Emilio | Administrative screen accessible from the Found Inventory tab. It displays the item photograph, title, availability status, location, date, and private ownership details. |
 | Flutter | Claim Review & Physical Handoff | Emilio | Administrative screen accessible from eligible Lost Reports. It allows staff to select claims, compare ownership answers with private item characteristics, approve or reject claims, confirm physical identity, register physical or walk-in deliveries, and close delivered reports. Sensitive operations use authorized transactional Cloud Functions. Successful changes invalidate the corresponding cache entry and allow the other screen to refresh. |
 
+**Jhostin – A01 Admin dashboard and A02 Register found item (Flutter, real app):**
 
-
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-A01.png" width="280" /> <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-A02.png" width="280" />
