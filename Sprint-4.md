@@ -659,21 +659,55 @@ The results are shown in two places:
 
 ---
 
-##### Business Question: [Daniel's Business Question]
+##### Business Question: What percentage of potential matches link lost and found items reported in different campus locations?
 
 **Responsible:** Daniel
 
-**Type:** [Type]
+**Type:** Type 4 – Benefits from Data
 
-**Rationale:** [Complete]
+**Rationale:** 
+
+CampusFind collects information about lost items, found items, and potential matches between them. Analyzing the locations associated with these matches allows us to identify how often potentially matching items are reported in different campus locations.
+
+The university could use this information to improve lost-and-found search protocols and coordination between buildings and security teams. Only aggregated results are presented, protecting students' personal information.
 
 **Data used:** [Complete]
 
-**Computation:** [Complete]
+The data comes from the matches, lostReports, and foundItems collections in Firebase Firestore, automatically synchronized with Google BigQuery through the Firestore to BigQuery extension.
 
-**Presentation:** [Complete]
+The main fields are:
 
-**Expected use:** [Complete]
+- document_id: Unique identifier of each document.
+- reportId: Identifier of the lost item report associated with a match.
+- foundItemId: Identifier of the found item associated with a match.
+- locationName: Campus location associated with each report.
+- operation: Used to exclude deleted records.
+
+**Computation:** 
+
+A custom SQL query joins the matches_raw_latest, lost_reports_raw_latest, and found_items_raw_latest tables using their corresponding identifiers.
+
+The query normalizes location names by ignoring capitalization and surrounding spaces, excludes records with missing or empty locations, and classifies potential matches into two groups:
+
+Same location.
+
+Different location.
+
+The percentage of each group is calculated by dividing its number of potential matches by the total number of potential matches evaluated and multiplying by 100.
+
+The query uses the existing synchronized data, allowing the results to reflect new or updated records without requiring additional backend functions.
+
+**Presentation:** 
+
+The results are presented through a donut chart in the CampusFind Business Questions dashboard in Looker Studio.
+
+The chart compares the percentage of potential matches associated with the same campus location against those associated with different locations.
+
+**Expected use:** 
+
+- The university can improve search protocols across different campus buildings.
+- Security teams can coordinate lost-and-found activities between campus locations.
+- The university can use these insights to support awareness campaigns and improve the distribution of collection points.
 
 ---
 
