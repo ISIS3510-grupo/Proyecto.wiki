@@ -222,7 +222,7 @@ The results showed several CPU activity peaks and a memory usage reading of appr
 
 **3. Logcat — Filtering Executions**
 
-Using System Trace, we captured 78 frames over a period of 20.52 seconds while performing a search. Some frames took longer to render, although we cannot directly associate this with the filtering operations.
+Using the AdminInventory logs, we counted how many filtering operations started while typing the word "campus". We repeated the test three times, obtaining six filtering executions in each test, one for each character typed.
 
 <img width="650" alt="Filtering Executions — Test 1" src="https://github.com/user-attachments/assets/0d9a73b0-3ba8-4dc6-bce5-8573de86d08a" />
 
@@ -243,8 +243,8 @@ We also measured the duration of each filtering operation using System.nanoTime(
 | Test | Filtering Executions | Average Time|
 |---|---|---|
 | 1 | 6 | 12,42 ms |
-| 1 | 6 | 4,53 ms |
-| 1 | 6 | 4,91 ms |
+| 2 | 6 | 4,53 ms |
+| 3 | 6 | 4,91 ms |
 | **Average** | **6** | **7.29 ms** |
 
 Although each filtering operation was relatively fast, with an average duration of 7.29 ms, the application performed six operations to complete a single search.
@@ -736,7 +736,7 @@ CampusFind stores information about lost items, found items, and possible matche
 
 With this information, university staff could improve their search procedures and encourage coordination between campus security teams. The analysis uses aggregated data without exposing students' personal information.
 
-**Data used:** [Complete]
+**Data used:**
 
 The data comes from the matches, lostReports, and foundItems collections in Firebase Firestore. The main fields are:
 
