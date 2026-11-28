@@ -255,11 +255,13 @@ The optimization is expected to reduce UI and Raster frame processing times by l
 
 Before optimization:
 
-<!-- INSERT SCREENSHOT 3 HERE -->
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/08541843-bba4-4493-bf3d-7c58fa06fe08" />
+
 
 After optimization:
 
-<!-- INSERT SCREENSHOT 4 HERE -->
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/598599c3-57fd-40df-afc6-84a241dc8cd5" />
+
 
 Before the optimization, the root `ListenableBuilder` caused static and dynamic components to rebuild whenever the ViewModel notified its listeners.
 
