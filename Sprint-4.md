@@ -122,7 +122,76 @@ Overall, CampusFind has translated the main objectives of the original proposal 
 
 #### 2.2.2. Implementation — Camilo
 
-[Describe the implemented optimizations and include relevant code snippets.]
+**Pull Request:** [CampusFind_Kotlin #90](https://github.com/ISIS3510-grupo/CampusFind_Kotlin/pull/90) · **Before:** commit `3049a2f` · **After:** commit `c4b7256`
+
+**File:** `viewmodel/AdminFoundInventoryViewModel.kt`
+
+The design in 2.2.1 was implemented with four changes:
+
+**1. A named constant for the debounce time.**
+
+```kotlin
+private const val SEARCH_DEBOUNCE_MS = 300L
+```
+
+**2. The text field updates immediately, the filtering waits.** Before, every character called `filterItems()` right away. Now `searchQuery` is still updated on each keystroke, so the text box stays responsive, but the filtering is requested with `debounce = true`:
+
+```kotlin
+// Before
+fun onSearchQueryChange(query: String) {
+    searchQuery = query
+    filterItems()
+}
+
+// After
+fun onSearchQueryChange(query: String) {
+    searchQuery = query
+    filterItems(debounce = true)
+}
+```
+
+**3. The new job waits 300 ms before filtering.** `filterItems` already canceled the previous job. The `delay` was added inside the new job, so if the user types another character before 300 ms, the job is canceled while it is waiting and the filtering never runs. The filtering itself stays on `Dispatchers.Default`:
+
+```kotlin
+private fun filterItems(debounce: Boolean = false) {
+    searchJob?.cancel()
+
+    val query = searchQuery.trim()
+    val currentItems = allItems
+
+    searchJob = viewModelScope.launch {
+        if (debounce) {
+            delay(SEARCH_DEBOUNCE_MS)
+        }
+
+        val filteredItems = withContext(Dispatchers.Default) {
+            currentItems.filter { item ->
+                query.isBlank() ||
+                        item.title.contains(query, ignoreCase = true) ||
+                        item.locationName.contains(query, ignoreCase = true)
+            }
+        }
+
+        items = filteredItems
+    }
+}
+```
+
+**4. Loading and cleanup are not affected.** `loadItems()` calls `filterItems()` without debounce, so the inventory still appears immediately when it loads, and `onCleared()` cancels the pending job when the screen is destroyed.
+
+**Measurement.** To compare before and after, I added a temporary log with the tag `InventorySearch` that prints how many filterings were scheduled, how many were executed, the duration of each one (`System.nanoTime()`), the number of results and the thread. The test was the same in both versions: type `calculadora` (11 characters) in the search field of the emulator, with 96 items in the inventory.
+
+| Metric | Before (no debounce) | After (300 ms debounce) |
+|---|---|---|
+| Characters typed | 11 | 11 |
+| Filtering executions | 11 | 1 |
+| Total filtering time | 28.56 ms | 2.27 ms |
+| Results found | 2 | 2 |
+| Dispatcher | `Dispatchers.Default` | `Dispatchers.Default` |
+
+Before, each of the 11 characters launched a filtering (the first one took 14.07 ms and the rest between 0.3 and 6.6 ms). After, the 11 requests were scheduled but only one filtering ran, 306 ms after the last character, and it returned the same two results. This reduces the filtering executions by about 91% for this search, and the final result does not change.
+
+The measurement is one run per version on the emulator, using Logcat counters and times. The CPU activity observed with Android Studio Profiler is documented in 2.2.3.
 
 #### 2.2.3. Justification — Daniel
 
@@ -428,7 +497,8 @@ The optimized widget structure is expected to reduce unnecessary CPU and GPU wor
 |---|---|---|
 | Kotlin | Admin Found Inventory Search | Alex |
 | Kotlin | Offline Found Items Search | Alex |
-| Kotlin | [Feature] | Camilo |
+| Kotlin | Save Draft for Admin Register Found Item (A02) with Jetpack DataStore | Camilo |
+| Kotlin | Admin dashboard (A01) with real Firestore metrics and pending claims | Camilo |
 | Kotlin | [Feature] | Daniel |
 | Flutter |Search Found Items with Worker Isolate Multithreading | Sofía |
 | Flutter | Register found item at the office (A02) with an offline SQLite outbox and automatic sync | Jhostin |
@@ -530,21 +600,57 @@ Administrative departments and student organizations could also use the aggregat
 This Business Question demonstrates how CampusFind can transform operational data into useful information for university stakeholders, creating benefits beyond the application's core functionality.
 ---
 
-##### Business Question: [Camilo's Business Question]
+##### Business Question: Which categories of found items are reported most frequently at Universidad de los Andes?
 
 **Responsible:** Camilo
 
-**Type:** [Type]
+**Type:** Type 4 – Benefits from Data
 
-**Rationale:** [Complete]
+**Rationale:**
 
-**Data used:** [Complete]
+Every found item registered in CampusFind has a category (for example electronics, clothing or documents). Counting how many items belong to each category shows what the community loses most often. This is useful beyond the app: the university can focus awareness campaigns, signage in high-incidence places and the layout of the Lost & Found office on the categories that appear the most. Only aggregated counts are used, never names or item details.
 
-**Computation:** [Complete]
+**Data used:**
 
-**Presentation:** [Complete]
+The data comes from the `foundItems` collection in Firebase Firestore, synchronized with Google BigQuery through the Firestore to BigQuery extension, in the `campusfind_analytics` dataset. The view reads `found_items_raw_latest`, which keeps the latest version of each document.
 
-**Expected use:** [Complete]
+The fields used are:
+
+- `data.category`: category of the found item.
+- `operation`: used to exclude deleted records.
+
+**Computation:**
+
+A SQL view named `bq_found_items_by_category` was created in BigQuery. It normalizes the category (lowercase, without extra spaces), assigns `uncategorized` to items without a category, excludes deleted records, and counts the items of each category. It also calculates the percentage that each category represents of the total.
+
+```sql
+CREATE OR REPLACE VIEW campusfind_analytics.bq_found_items_by_category
+AS
+SELECT
+  IFNULL(NULLIF(LOWER(TRIM(JSON_VALUE(data, '$.category'))), ''), 'uncategorized') AS category,
+  COUNT(*) AS items,
+  ROUND(100 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS share_pct
+FROM campusfind_analytics.found_items_raw_latest
+WHERE operation != 'DELETE'
+GROUP BY category;
+```
+
+The SQL file is stored in the repository [Proyecto](https://github.com/ISIS3510-grupo/Proyecto) under `firebase/bigquery/bq_found_items_by_category.sql`. Because the view reads the synchronized data, new items appear without running any job.
+
+**Presentation:**
+
+The results are shown in two places:
+
+- **Looker Studio:** a bar chart in the CampusFind Business Questions dashboard, connected to the BigQuery view.
+- **Kotlin app:** the administrator can open the view "Found items by category" from the Admin dashboard. It counts the items of each category in Firestore with `count()` aggregate queries (`FoundItemCategoryCounter`), so the app does not need to download every document, and it shows the categories and their percentages.
+
+[ADD HERE: screenshot of the Looker Studio chart and screenshot of the app view]
+
+**Expected use:**
+
+- The university can run awareness campaigns about the categories that are lost the most.
+- The office can prepare storage and handling for the most frequent categories.
+- The number of items without a category shows how often the field is left empty, which can be used to improve the registration form.
 
 ---
 
@@ -666,8 +772,7 @@ The development team can use these results to improve location autocomplete, pri
 | Functionality | Strategy | Justification | Responsable |
 |---|---|---|---|
 | Found Items Search and Inventory | Connectivity monitoring and automatic data synchronization when internet access is restored. | The application uses `ConnectivityObserver` to detect connectivity changes. When offline, users can continue accessing previously loaded information, either from memory or local storage, depending on the feature. Once connectivity is restored, the application retrieves updated information from Firebase Firestore, improving availability and ensuring data consistency. | Alex |
-| []| [Strategy] | [Justification] |
-| [Functionality] | [Strategy] | [Justification] |
+| Register found item (A02) and Save Draft | Connectivity monitoring with `ConnectivityObserver`, an offline queue with automatic resend, and a draft kept on the device. | When there is no connection, the form shows the notice "No internet connection. Your draft is kept on this device." and the item is saved in the offline queue (`PendingFoundItemStore`). When `ConnectivityObserver` detects that the connection is back, the queued items are sent to Firebase automatically. The draft is cleared only when the item is sent to Firebase or saved in the offline queue, so the administrator never loses what was typed. | Camilo |
 
 #### 3.3.2. Flutter
 
@@ -690,7 +795,7 @@ The development team can use these results to improve location autocomplete, pri
 
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
-| Camilo | [Functionality] | [Strategy] | [Justification] |
+| Camilo | Save Draft for Register Found Item (A02) | Jetpack DataStore (Preferences). The category, description, location and time of the form are saved automatically 400 ms after the administrator stops typing, using keys prefixed with the administrator's uid. The draft is restored when the form opens again and deleted when the item is registered. | The administrator can close or lose the app in the middle of a registration and continue later without typing again. The uid prefix keeps each administrator's draft separate on a shared device. DataStore works asynchronously, so saving never blocks the main thread, and the 400 ms debounce avoids writing on every keystroke. The photo is not stored in the draft. |
 | Alex | Offline Found Items Search | Uses `SharedPreferences` with JSON serialization to persist public found-item information, including title, category, location, description, and date. Data is stored separately for each user and accessed using `Dispatchers.IO`. | Allows students to search, filter, and view previously loaded found items without an internet connection, even after restarting the application. |
 
 #### 3.4.2. Flutter
@@ -741,7 +846,9 @@ The development team can use these results to improve location autocomplete, pri
 |---|---|---|---|
 | Kotlin | Admin Found Inventory | Alex | Administrator view that displays found items stored in Firebase Firestore. It allows searching by item name or campus location, displays loading and connectivity states, and refreshes the inventory when the internet connection is restored. |
 | Kotlin | Search Found Items (S03) | Alex | Student view that allows searching and filtering available found items by keyword and category. It supports offline access through Local Storage, automatically refreshes data when connectivity returns, and displays public item details in a popup window. |
-| Kotlin | [View] | Camilo | [Description] |
+| Kotlin | Admin Register Found Item (A02) | Camilo | Administrator form to register a found item with category, description, location, time and photo. It saves a draft automatically and restores it when the form is opened again, shows an offline notice when there is no connection, and is scrollable. |
+| Kotlin | Admin dashboard (A01) | Camilo | First screen for the administrator. It shows today's new found items, matches and claims with real values from Firestore, the pending claims, quick actions and the bottom navigation. The screen is scrollable. |
+| Kotlin | Found items by category | Camilo | Administrator view that shows how many found items belong to each category and their percentage, answering the Business Question about the most reported categories. |
 | Kotlin | [View] | Daniel | [Description] |
 | Flutter | Search Found Items with Worker Isolate Multithreading | Sofía | The Search Found Items screen provides students with a dedicated interface to explore, search, and filter all items currently found and available across campus before traveling to the physical lost-and-found office.|
 | Flutter | Administration Search Records (Filter)| Sofia | Provides administrative staff with a centralized, real-time interface to search and inspect campus belongings. It features an interactive toggle between Found Inventory and Lost Reports (strictly filtered to display only reports marked with an available claim, such as found or ready for pickup). Designed with a clean search bar, photo thumbnails, metadata subtitles, and an interactive detail modal sheet, the screen leverages Local Storage (SharedPreferences) for instant cache-first loading and resilient offline availability at the Lost & Found front desk.|
