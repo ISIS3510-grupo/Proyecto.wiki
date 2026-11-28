@@ -252,53 +252,68 @@ The results show that each filtering operation requires processing time. Althoug
 
 ### After Optimization
 
+After implementing Search Debouncing (300 ms), we repeated the same tests to evaluate its impact on the Admin Found Inventory Search feature.
 
 **1. Android Studio Profiler — System Trace**
 
-<img width="700" alt="Frame Rendering — Before Optimization" src="https://github.com/user-attachments/assets/f2f22567-c49b-4aa8-950d-c02a594797aa" />
+<img width="700" alt="1 despues" src="https://github.com/user-attachments/assets/bad81b13-dc98-464c-884b-209c318b5fd3" />
 
-We recorded the application's activity during a search. As the result shows, the recording lasted 20.52 seconds and captured 78 frames. Some frames had high durations, although these results do not directly establish that filtering caused them.
+We recorded the application's activity during a search. The recording lasted 14.2 seconds and captured 52 frames. Some frames still presented high durations.
 
-<img width="700" alt="correcta" src="https://github.com/user-attachments/assets/4aa3d86b-47dc-4833-a893-aabf66011b14" />
+<img width="700" alt="1 2 despues" src="https://github.com/user-attachments/assets/c4e13aae-7d7e-4667-b0c2-88dd655e8e56" />
 
-Then, we analyzed the main thread activity. During the recording, the thread spent 8.51% of the time in the Running state and 73.89% in the Sleeping state.
+Then, we analyzed the main thread activity. During the recording, the thread spent 2.96% of the time in the Running state and 90.95% in the Sleeping state. Compared to the previous recording, the main thread spent a smaller percentage of time running. However, the recordings had different durations.
 
 **2. Live Telemetry — CPU and Memory**
 
-We used Live Telemetry to observe resource usage during the searches.
+We used Live Telemetry again to observe resource usage after implementing the optimization.
 
-<img width="700" alt="CPU and Memory Activity — Before Optimization" src="https://github.com/user-attachments/assets/03744b7f-1707-41e6-93f2-b1eeaa44c2e2" />
+<img width="700" height="857" alt="2" src="https://github.com/user-attachments/assets/0373df95-bc58-47bf-95d1-e0abc6f3511e" />
 
-The results showed several CPU activity peaks and a memory usage reading of approximately 178.7 MB. Memory usage remained relatively stable during the recorded interval.
+The results showed low CPU activity with small peaks. Memory usage remained relatively stable at approximately 180 MB during the recorded interval.
 
 **3. Logcat — Filtering Executions**
 
-To identify how many filtering operations were executed, we examined the AdminInventory logs in Logcat. When typing campus, 6 filtering operations started. We repeated this test three times and obtained the same result.
+We repeated the search test using the word campus. After implementing debouncing, only one filtering operation was executed in each test instead of six.
 
-<img width="650" alt="Filtering Executions — Test 1" src="https://github.com/user-attachments/assets/0d9a73b0-3ba8-4dc6-bce5-8573de86d08a" />
+<img width="650"  alt="3 1" src="https://github.com/user-attachments/assets/8f942cd2-eda8-43eb-91dd-f4f352a84ad0" />
 
-<img width="650" alt="Filtering Executions — Test 2" src="https://github.com/user-attachments/assets/37aca765-c8e1-4a80-9159-2d443bceb599" />
+<img width="650"  alt="3 2" src="https://github.com/user-attachments/assets/9425846e-fa19-4cc5-935b-01561017df1f" />
 
-<img width="650" alt="Filtering Executions — Test 3" src="https://github.com/user-attachments/assets/4cc4ec36-1404-40f6-a7c4-371204f4adc9" />
+<img width="650"  alt="3 3" src="https://github.com/user-attachments/assets/66ff71b2-88c9-4194-ac83-3a1ce30a32a3" />
+
+The results show that intermediate filtering operations were avoided while the user was typing quickly.
 
 **4. Filtering Execution Time**
 
-We also measured the duration of each filtering operation using System.nanoTime() in AdminFoundInventoryViewModel.
+We measured the filtering execution time again using System.nanoTime(). The InventorySearch logs show six scheduled operations but only one executed operation per test.
 
-<img width="650" alt="Filtering Time — Test 1" src="https://github.com/user-attachments/assets/f2131720-0e1a-435a-9921-80f3e5a1962f" />
+<img width="650" alt="4 1" src="https://github.com/user-attachments/assets/a9e2c60e-5fe9-4bf6-97fe-2619b4e0f43b" />
 
-<img width="650" alt="Filtering Time — Test 2" src="https://github.com/user-attachments/assets/678ccc08-f124-4b41-8c86-bebb558b2a54" />
+<img width="650" alt="4 2" src="https://github.com/user-attachments/assets/03de91e7-a585-4029-b1da-9cfec4853cbd" />
 
-<img width="650" alt="Filtering Time — Test 3" src="https://github.com/user-attachments/assets/1e58080c-a87a-4f04-a5d0-b1512b4034ef" />
+<img width="650" alt="4 3" src="https://github.com/user-attachments/assets/87143fb2-530c-412a-b568-5c0d939aa9d0" />
 
-| Test | Filtering Executions | Average Time|
+| Test | Scheduled Operations | Filtering Executions | Execution Time |
+|---|---|---|---|
+| 1 | 6 | 1 | 3.845 ms |
+| 2 | 6 | 1 | 4.365 ms |
+| 3 | 6 | 1 | 6.238 ms |
+| **Average** | **6** | **1** | **4.816 ms** |
+
+The average filtering execution time was 4.816 ms. This measurement does not include the 300 ms debounce delay.
+
+### Performance Comparison
+
+| Metric | Before Optimization | After Optimization |
 |---|---|---|
-| 1 | 6 | 12,42 ms |
-| 1 | 6 | 4,53 ms |
-| 1 | 6 | 4,91 ms |
-| **Average** | **6** | **7.29 ms** |
+| Average Filtering Executions | 6 | 1 |
+| Average Filtering Execution Time | 7.29 ms | 4.816 ms |
+| Main Thread Running | 8.51% | 2.96% |
+| Main Thread Sleeping | 73.89% | 90.95% |
+| Memory Usage | 178.7 MB | Approximately 180 MB |
 
-The results show that each filtering operation requires processing time. Although individual execution times were relatively low, six filtering operations were performed in each test, giving us an average of 7,29 ms
+The number of filtering executions was reduced by 83.33%, from six operations to one per test. The average filtering execution time was also lower in the recorded tests. Memory usage remained relatively stable before and after the optimization.
 
 ### 2.3. Flutter Micro-Optimizations
 
