@@ -722,7 +722,7 @@ The results are shown in two places:
 
 ---
 
-##### Business Question: What percentage of potential matches link lost and found items reported in different campus locations?
+#### Business Question: What percentage of potential matches link lost and found items reported in different campus locations?
 
 **Responsible:** Daniel
 
@@ -730,15 +730,13 @@ The results are shown in two places:
 
 **Rationale:** 
 
-CampusFind collects information about lost items, found items, and potential matches between them. Analyzing the locations associated with these matches allows us to identify how often potentially matching items are reported in different campus locations.
+CampusFind stores information about lost items, found items, and possible matches between them. By comparing their reported locations, we can understand how often potentially matching items are associated with different buildings on campus.
 
-The university could use this information to improve lost-and-found search protocols and coordination between buildings and security teams. Only aggregated results are presented, protecting students' personal information.
+With this information, university staff could improve their search procedures and encourage coordination between campus security teams. The analysis uses aggregated data without exposing students' personal information.
 
 **Data used:** [Complete]
 
-The data comes from the matches, lostReports, and foundItems collections in Firebase Firestore, automatically synchronized with Google BigQuery through the Firestore to BigQuery extension.
-
-The main fields are:
+The data comes from the matches, lostReports, and foundItems collections in Firebase Firestore. The main fields are:
 
 - document_id: Unique identifier of each document.
 - reportId: Identifier of the lost item report associated with a match.
@@ -748,17 +746,12 @@ The main fields are:
 
 **Computation:** 
 
-A custom SQL query joins the matches_raw_latest, lost_reports_raw_latest, and found_items_raw_latest tables using their corresponding identifiers.
+We use a SQL query to join the data from the matches_raw_latest, lost_reports_raw_latest, and found_items_raw_latest tables using their IDs. Once the data is connected, we compare the locations where the items were reported lost and found. To make this comparison, we convert the location names to lowercase and remove spaces at the beginning and end. We exclude records without a location and divide the potential matches into two groups:
 
-The query normalizes location names by ignoring capitalization and surrounding spaces, excludes records with missing or empty locations, and classifies potential matches into two groups:
+- Same location.
+- Different location.
 
-Same location.
-
-Different location.
-
-The percentage of each group is calculated by dividing its number of potential matches by the total number of potential matches evaluated and multiplying by 100.
-
-The query uses the existing synchronized data, allowing the results to reflect new or updated records without requiring additional backend functions.
+The percentage of each group is calculated by dividing its number of potential matches by the total number of potential matches evaluated and multiplying the result by 100. Since the data is already automatically synchronized with BigQuery, we can update the results without making additional changes to the backend.
 
 **Presentation:** 
 
