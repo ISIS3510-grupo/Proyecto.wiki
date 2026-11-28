@@ -346,21 +346,21 @@ This Business Question demonstrates how CampusFind can transform operational dat
 
 ---
 
-##### Business Question: [Sofía's Business Question]
+##### Business Question: What percentage of student search queries yield zero matching items in the found inventory?
 
 **Responsible:** Sofía
 
-**Type:** [Type]
+**Type:** Type3
 
-**Rationale:** [Complete]
+**Rationale:** Most metrics in a lost-and-found system focus exclusively on the "supply" side (items that are found and registered). However, this perspective completely overlooks "unfulfilled demand": students who actively search for their misplaced belongings only to receive zero matching records because the lost items have not yet been delivered to the administrative office. Formulating the BQ "What percentage of student search queries yield zero matching items in the found inventory?" allows the university to measure the service effectiveness gap, revealing whether the inventory held by administration genuinely meets community needs or if there is a substantial leak of lost items remaining unattended across campus faculties.
 
-**Data used:** [Complete]
+**Data used:** Data is captured unobtrusively and asynchronously every time a student performs a query on the student search interface (SearchFoundItemsScreen). Each recorded sample (SearchQuerySample) captures four core attributes: the search query string entered by the user (query, e.g., "calculator", "charger"), the selected category filter chip (category, electronics, clothing, all), the number of matching records returned by the filtering logic (resultCount), and the exact query timestamp (recordedAt). These granular interaction samples are stored in the searchQueryMetrics Firestore collection for downstream aggregation and analytics processing.
 
-**Computation:** [Complete]
+**Computation:** The core mathematical computation calculates the zero-result rate using the formula: (tota queries returning 0 results/total queries evaluated) * 100. In addition, the aggregation logic computes the failure rate broken down by individual category and extracts the top 5 most frequently searched terms that yielded zero matches. From an architectural perspective, this processing is performed through a pure top-level function (computeSearchEffectiveness) executed within a dedicated Worker Isolate (Isolate.run), ensuring that aggregating hundreds of samples never blocks the main UI thread. The consolidated metrics are managed via a Caching (Cache-First) tactic in SearchEffectivenessCache, persisted locally in SharedPreferences with a 10-minute Time-To-Live (TTL. This achieves 0ms UI load latency, minimizes Firestore read costs, and guarantees resilient offline availability during connectivity disruptions.
 
-**Presentation:** [Complete]
+**Presentation:** The analytics are presented to administrative staff via the SearchEffectivenessPanel widget on the AnalyticsDashboardScreen. The panel highlights the primary KPI with a prominent percentage display (e.g., "28.5% zero matches"), accompanied by a linear progress bar indicating the proportion relative to the total search volume. Below, it presents a structured breakdown of zero-result rates by category (enabling staff to pinpoint areas of high dissatisfaction) and a collection of badge chips featuring the most frequently searched missing items. Furthermore, it incorporates a manual refresh button with an inline loading indicator to trigger recomputation and invalidate stale cache entries on demand.
 
-**Expected use:** [Complete]
+**Expected use:** This metric empowers the Universidad de los Andes campus security and logistics teams to make proactive, data-driven operational decisions. For instance, if the dashboard identifies an elevated zero-match rate concentrated around terms like "student ID" or "charger" in tech categories, administration can organize targeted sweep operations across computer labs, libraries, and high-traffic hubs (such as the ML or Mario Laserna buildings). Likewise, recurring high failure rates within specific item categories justify deploying localized drop-off boxes or launching campus awareness campaigns encouraging students to promptly turn in found items to designated collection desks.
 
 ---
 
