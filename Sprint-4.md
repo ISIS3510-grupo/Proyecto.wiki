@@ -126,7 +126,62 @@ Overall, CampusFind has translated the main objectives of the original proposal 
 
 #### 2.2.3. Justification — Daniel
 
-[Include before-and-after performance measurements, profiling logs or screenshots, and an analysis of the results.]
+---------------------------------------------
+**Performance Evaluation**
+
+The selected micro-optimization is Search Debouncing (300 ms), applied to the Admin Found Inventory Search feature in AdminFoundInventoryViewModel.kt.
+
+The goal is to reduce unnecessary filtering operations when the user types quickly. To evaluate performance, we used Android Studio Profiler and Logcat.
+
+#**Before Optimization**#
+
+**1. Android Studio Profiler — System Trace**
+
+<img width="1810" height="961" alt="Frame Rendering — Before Optimization" src="https://github.com/user-attachments/assets/e8a112fe-cdec-49b0-a73a-79bbc3b93eec" />
+
+We recorded the application's activity during a search. As the result shows, the recording lasted 20.52 seconds and captured 78 frames. Some frames had high durations, although these results do not directly establish that filtering caused them.
+
+<img width="1201" height="986" alt="Main Thread Activity — Before Optimization" src="https://github.com/user-attachments/assets/d567a5c0-d0ea-4f42-9ff9-446c312ddd9a" />
+
+Then, we analyzed the main thread activity. During the recording, the thread spent 8.51% of the time in the Running state and 73.89% in the Sleeping state.
+
+**2. Live Telemetry — CPU and Memory**
+
+We used Live Telemetry to observe resource usage during the searches.
+
+<img width="1821" height="1000" alt="CPU and Memory Activity — Before Optimization" src="https://github.com/user-attachments/assets/03744b7f-1707-41e6-93f2-b1eeaa44c2e2" />
+
+The results showed several CPU activity peaks and a memory usage reading of approximately 178.7 MB. Memory usage remained relatively stable during the recorded interval.
+
+**3. Logcat — Filtering Executions**
+
+To identify how many filtering operations were executed, we examined the AdminInventory logs in Logcat. When typing campus, 6 filtering operations started. We repeated this test three times and obtained the same result.
+
+<img width="1247" height="295" alt="Filtering Executions — Before Optimization" src="https://github.com/user-attachments/assets/0d9a73b0-3ba8-4dc6-bce5-8573de86d08a" />
+
+<img width="1232" height="252" alt="22222" src="https://github.com/user-attachments/assets/37aca765-c8e1-4a80-9159-2d443bceb599" />
+
+<img width="1255" height="260" alt="33333" src="https://github.com/user-attachments/assets/4cc4ec36-1404-40f6-a7c4-371204f4adc9" />
+
+**4. Filtering Execution Time**
+
+We also measured the duration of each filtering operation using System.nanoTime() in AdminFoundInventoryViewModel.
+
+<img width="1312" height="397" alt="111, time" src="https://github.com/user-attachments/assets/f2131720-0e1a-435a-9921-80f3e5a1962f" />
+
+<img width="1302" height="397" alt="2, time" src="https://github.com/user-attachments/assets/678ccc08-f124-4b41-8c86-bebb558b2a54" />
+
+<img width="1462" height="387" alt="3, time" src="https://github.com/user-attachments/assets/1e58080c-a87a-4f04-a5d0-b1512b4034ef" />
+
+| Test | Filtering Executions | Average Time|
+|---|---|---|
+| 1 | 6 | 12,42 ms |
+| 1 | 6 | 4,53 ms |
+| 1 | 6 | 4,91 ms |
+
+The results show that each filtering operation requires processing time. Although individual execution times were relatively low, six filtering operations were performed in each test, giving us an average of 7,29 ms
+
+#**Before Optimization**#
 
 ### 2.3. Flutter Micro-Optimizations
 
