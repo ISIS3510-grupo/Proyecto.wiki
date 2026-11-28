@@ -561,7 +561,10 @@ The optimized widget structure is expected to reduce unnecessary CPU and GPU wor
 | Kotlin | Offline Found Items Search | Alex |
 | Kotlin | Save Draft for Admin Register Found Item (A02) with Jetpack DataStore | Camilo |
 | Kotlin | Admin dashboard (A01) with real Firestore metrics and pending claims | Camilo |
-| Kotlin | [Feature] | Daniel |
+| Kotlin | Found Inventory Detail (A05) with in-memory LRU caching| Daniel |
+| Kotlin | Integration between Admin Search Records and Found Inventory Detail | Daniel |
+| Kotlin | Claim Review (A06) | Daniel |
+| Kotlin |  Walk-in Delivery (A09) with ownership and physical identity verification | Daniel |
 | Flutter |Search Found Items with Worker Isolate Multithreading | Sofía |
 | Flutter | Register found item at the office (A02) with an offline SQLite outbox and automatic sync | Jhostin |
 | Flutter | Admin dashboard (A01): today's metrics, pending claims and office activity BQ | Jhostin |
@@ -943,7 +946,10 @@ The development team can use these results to improve location autocomplete, pri
 | Kotlin | Admin Register Found Item (A02) | Camilo | Administrator form to register a found item with category, description, location, time and photo. It saves a draft automatically and restores it when the form is opened again, shows an offline notice when there is no connection, and is scrollable. |
 | Kotlin | Admin dashboard (A01) | Camilo | First screen for the administrator. It shows today's new found items, matches and claims with real values from Firestore, the pending claims, quick actions and the bottom navigation. The screen is scrollable. |
 | Kotlin | Found items by category | Camilo | Administrator view that shows how many found items belong to each category and their percentage, answering the Business Question about the most reported categories. |
-| Kotlin | [View] | Daniel | [Description] |
+| Kotlin | Found Inventory Detail (A05) | Daniel | Administrator view that displays the information of a selected found item, including its category, location, status, photo and private ownership details. It uses in-memory caching to reduce repeated Firestore requests. |
+| Kotlin | Claim Review (A06) | Daniel | Administrator view that allows reviewing student claims, comparing ownership information, approving or rejecting claims, and confirming the physical delivery of an item.|
+| Kotlin | Walk-in Delivery (A09) | Daniel | Administrator view that allows registering the delivery of an item directly at the office after verifying the student's identity and ownership. |
+| Kotlin | Admin Search Records (A03) | Daniel | Updated administrator view that allows searching records and accessing found item details. |
 | Flutter | Search Found Items with Worker Isolate Multithreading | Sofía | The Search Found Items screen provides students with a dedicated interface to explore, search, and filter all items currently found and available across campus before traveling to the physical lost-and-found office.|
 | Flutter | Administration Search Records (Filter)| Sofia | Provides administrative staff with a centralized, real-time interface to search and inspect campus belongings. It features an interactive toggle between Found Inventory and Lost Reports (strictly filtered to display only reports marked with an available claim, such as found or ready for pickup). Designed with a clean search bar, photo thumbnails, metadata subtitles, and an interactive detail modal sheet, the screen leverages Local Storage (SharedPreferences) for instant cache-first loading and resilient offline availability at the Lost & Found front desk.|
 | Flutter | Admin dashboard (A01) | Jhostin | First screen after Staff access, built from the A01 Figma design. It shows today's new found items, matches and pending claims, the quick actions "Register found item" and "Search lost & found records", and the newest pending claims with a "Review" button that opens the claim review screen. It also includes the office activity BQ and the Dashboard / Search / Register / Claims bottom navigation. It works offline with the last saved data. |
