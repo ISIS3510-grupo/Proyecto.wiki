@@ -757,9 +757,7 @@ The percentage of each group is calculated by dividing its number of potential m
 
 **Presentation:** 
 
-The results are presented through a donut chart in the CampusFind Business Questions dashboard in Looker Studio.
-
-The chart compares the percentage of potential matches associated with the same campus location against those associated with different locations.
+The results are presented through a donut chart in the CampusFind Business Questions dashboard in Looker Studio. The chart compares the percentage of potential matches associated with the same campus location against those associated with different locations.
 
 **Expected use:** 
 
