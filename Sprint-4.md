@@ -698,3 +698,9 @@ The development team can use these results to improve location autocomplete, pri
 **Jhostin – A01 Admin dashboard and A02 Register found item (Flutter, real app):**
 
 <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-A01.png" width="280" /> <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-A02.png" width="280" />
+
+---
+
+## 5. Ethics Video
+
+[Ethics Video – Sprint 4](https://youtu.be/rPMv9N9OrP0)
