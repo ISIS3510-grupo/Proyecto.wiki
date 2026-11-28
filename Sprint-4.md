@@ -207,8 +207,7 @@ The goal is to reduce unnecessary filtering operations when the user types quick
 
 <img width="700" alt="Frame Rendering — Before Optimization" src="https://github.com/user-attachments/assets/f2f22567-c49b-4aa8-950d-c02a594797aa" />
 
-We recorded the application's activity during a search. As the result shows, the recording lasted 20.52 seconds and captured 78 frames. Some frames had high durations, although these results do not directly establish that filtering caused them.
-
+Using System Trace, we captured 78 frames over a period of 20.52 seconds while performing a search. Some frames took longer to render, although we cannot directly associate this with the filtering operations.
 <img width="700" alt="correcta" src="https://github.com/user-attachments/assets/4aa3d86b-47dc-4833-a893-aabf66011b14" />
 
 Then, we analyzed the main thread activity. During the recording, the thread spent 8.51% of the time in the Running state and 73.89% in the Sleeping state.
@@ -223,7 +222,7 @@ The results showed several CPU activity peaks and a memory usage reading of appr
 
 **3. Logcat — Filtering Executions**
 
-To identify how many filtering operations were executed, we examined the AdminInventory logs in Logcat. When typing campus, 6 filtering operations started. We repeated this test three times and obtained the same result.
+Using System Trace, we captured 78 frames over a period of 20.52 seconds while performing a search. Some frames took longer to render, although we cannot directly associate this with the filtering operations.
 
 <img width="650" alt="Filtering Executions — Test 1" src="https://github.com/user-attachments/assets/0d9a73b0-3ba8-4dc6-bce5-8573de86d08a" />
 
@@ -248,17 +247,17 @@ We also measured the duration of each filtering operation using System.nanoTime(
 | 1 | 6 | 4,91 ms |
 | **Average** | **6** | **7.29 ms** |
 
-The results show that each filtering operation requires processing time. Although individual execution times were relatively low, six filtering operations were performed in each test, giving us an average of 7,29 ms
+Although each filtering operation was relatively fast, with an average duration of 7.29 ms, the application performed six operations to complete a single search.
 
 ### After Optimization
 
-After implementing Search Debouncing (300 ms), we repeated the same tests to evaluate its impact on the Admin Found Inventory Search feature.
+Once the 300 ms debounce was implemented, we repeated the previous tests to compare the application's performance.
 
 **1. Android Studio Profiler — System Trace**
 
 <img width="700" alt="1 despues" src="https://github.com/user-attachments/assets/bad81b13-dc98-464c-884b-209c318b5fd3" />
 
-We recorded the application's activity during a search. The recording lasted 14.2 seconds and captured 52 frames. Some frames still presented high durations.
+This time, System Trace captured 52 frames over 14.2 seconds. Some frames still took longer to render.
 
 <img width="700" alt="1 2 despues" src="https://github.com/user-attachments/assets/c4e13aae-7d7e-4667-b0c2-88dd655e8e56" />
 
