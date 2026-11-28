@@ -271,11 +271,13 @@ After the optimization, only the category filters and results section listen to 
 
 Before optimization:
 
-<!-- INSERT SCREENSHOT 5 HERE -->
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0818e509-d7de-4b0c-87f4-d38c6da2ed89" />
+
 
 After optimization:
 
-<!-- INSERT SCREENSHOT 6 HERE -->
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0ddef452-89c8-4fe7-8d06-c5cfdd472cb4" />
+
 
 Removing redundant white backgrounds from the search field, inactive category pills, and found item cards reduces unnecessary painting operations over the white Scaffold.
 
