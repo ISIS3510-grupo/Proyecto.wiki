@@ -126,7 +126,6 @@ Overall, CampusFind has translated the main objectives of the original proposal 
 
 #### 2.2.3. Justification — Daniel
 
----------------------------------------------
 **Performance Evaluation**
 
 The selected micro-optimization is Search Debouncing (300 ms), applied to the Admin Found Inventory Search feature in AdminFoundInventoryViewModel.kt.
@@ -141,7 +140,7 @@ The goal is to reduce unnecessary filtering operations when the user types quick
 
 We recorded the application's activity during a search. As the result shows, the recording lasted 20.52 seconds and captured 78 frames. Some frames had high durations, although these results do not directly establish that filtering caused them.
 
-<img width="1201" height="986" alt="Main Thread Activity — Before Optimization" src="https://github.com/user-attachments/assets/a38f9753-f41b-41bc-8d9e-7956fc0fb65e" />
+<img width="1815" height="992" alt="correcta" src="https://github.com/user-attachments/assets/4aa3d86b-47dc-4833-a893-aabf66011b14" />
 
 Then, we analyzed the main thread activity. During the recording, the thread spent 8.51% of the time in the Running state and 73.89% in the Sleeping state.
 
