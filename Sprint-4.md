@@ -926,7 +926,7 @@ The development team can use these results to improve location autocomplete, pri
 
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
-| Daniel | [Functionality] | [Strategy] | [Justification] |
+| Daniel | Found Inventory Detail (A05) - Kotlin | I implemented a Cache-Aside strategy using Android's LruCache to store up to 10 items for 5 minutes. Each item has a Time-to-Live (TTL) of 5 minutes. If an item is not found in the cache or has expired, its information is retrieved from Firestore. When the maximum capacity is exceeded, the least recently used item (LRU) is removed. Additionally, the corresponding cached information is invalidated after a successful claim or delivery, and the entire cache is cleared when the user changes. | An administrator may open the same item multiple times while managing the inventory. Temporarily storing its information reduces unnecessary requests to Firestore. LRU limits memory usage, while TTL helps prevent the use of outdated information. Private ownership details are retrieved separately and are not stored in the cache. |
 
 #### 3.6.2. Flutter
 
