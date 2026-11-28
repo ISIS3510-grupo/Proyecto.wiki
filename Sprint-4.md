@@ -214,7 +214,89 @@ The screen was also connected from Home. Before, the "Search found items" card o
 
 #### 2.3.3. Justification — Emilio
 
-[Include before-and-after performance measurements, profiling logs or screenshots, and an analysis of the results.]
+**Performance Evaluation**
+
+The micro-optimization implemented in `SearchFoundItemsScreen` aims to improve rendering efficiency by reducing unnecessary widget rebuilds, redundant painting operations, and repaint propagation.
+
+The comparison is based on the following versions:
+
+- **Before:** [Commit 09ed83d](https://github.com/ISIS3510-grupo/CampusFind_Flutter/commit/09ed83d)
+- **After:** [Commit bc97f64](https://github.com/ISIS3510-grupo/CampusFind_Flutter/commit/bc97f64)
+
+The evaluation focuses on widget rebuilds, UI frame time, Raster frame time, and GPU overdraw.
+
+**Expected Performance Improvements**
+
+| Metric | Before Optimization | Expected After Optimization |
+|---|---|---|
+| Widget rebuilds | Entire screen subtree | Dynamic components only |
+| UI frame time | Higher processing overhead | Reduced processing overhead |
+| Raster frame time | Redundant painting operations | Fewer redundant painting operations |
+| Frames exceeding 16.67 ms | Greater potential for slow frames | Reduced potential for slow frames |
+| GPU overdraw | Multiple redundant background layers | Fewer background layers |
+| Repaint propagation | Broader screen area | Isolated results list |
+
+**Before and After Comparison**
+
+**1. Flutter DevTools — Frame Rendering Performance**
+
+Before optimization:
+
+<img width="1755" height="896" alt="image" src="https://github.com/user-attachments/assets/0d3d4d19-542a-4297-8309-0dd8e73a1f89" />
+
+
+After optimization:
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/cc72b244-d9b3-4436-a35c-c7aaf95ffd11" />
+
+
+The optimization is expected to reduce UI and Raster frame processing times by limiting unnecessary widget reconstruction and painting operations. At 60 FPS, the target frame budget is approximately 16.67 ms.
+
+**2. Flutter DevTools — Widget Rebuilds**
+
+Before optimization:
+
+<!-- INSERT SCREENSHOT 3 HERE -->
+
+After optimization:
+
+<!-- INSERT SCREENSHOT 4 HERE -->
+
+Before the optimization, the root `ListenableBuilder` caused static and dynamic components to rebuild whenever the ViewModel notified its listeners.
+
+After the optimization, only the category filters and results section listen to the ViewModel. The search clear button uses an independent `ValueListenableBuilder`, reducing unnecessary rebuilds of surrounding components.
+
+**3. Android Debug GPU Overdraw**
+
+Before optimization:
+
+<!-- INSERT SCREENSHOT 5 HERE -->
+
+After optimization:
+
+<!-- INSERT SCREENSHOT 6 HERE -->
+
+Removing redundant white backgrounds from the search field, inactive category pills, and found item cards reduces unnecessary painting operations over the white Scaffold.
+
+Additionally, thumbnail backgrounds are only painted when an item does not have a photograph, avoiding unnecessary overlapping layers.
+
+**Technical Justification**
+
+The implemented micro-optimization addresses two main performance concerns: unnecessary widget reconstruction and redundant rendering operations.
+
+Reducing the scope of the `ListenableBuilder` limits the number of widgets affected by ViewModel notifications. Extracting static components into reusable const widgets also allows Flutter to avoid rebuilding unchanged widget instances where applicable.
+
+The independent `ValueListenableBuilder` provides a more granular approach to updating the search clear button without rebuilding the entire search field in response to text changes.
+
+Furthermore, removing redundant background colors reduces potential GPU overdraw, while the `RepaintBoundary` isolates the results list from surrounding static components. This limits repaint propagation during scrolling and result updates.
+
+These improvements are particularly relevant when users frequently modify their search queries, switch between categories, or scroll through large lists of found items.
+
+**Conclusion**
+
+The implemented micro-optimization addresses the performance problems identified during the design phase without changing the original functionality or visual appearance of the application.
+
+The optimized widget structure is expected to reduce unnecessary CPU and GPU work, contributing to a smoother and more responsive search experience.
+
 
 
 ## 3. Implemented Functionalities and Design Details
@@ -585,7 +667,6 @@ The development team can use these results to improve location autocomplete, pri
 | Responsible | Functionality | Strategy | Justification |
 |---|---|---|---|
 | Emilio | Found Inventory Detail | In-memory LRU (Least Recently Used) cache with TTL and Cache-Aside, using Dart's `LinkedHashMap`. The cache stores up to 10 found items by ID, with a TTL of 5 minutes. Valid hits return item data without repeating the corresponding Firestore read. Misses retrieve fresh information using `Source.server`. Expired entries are removed, and the least recently used entry is evicted when capacity is exceeded. Manual refresh and successful claim or delivery actions invalidate the relevant entry, while authentication changes clear the cache. | Administrators may reopen the same item while managing the inventory. Reusing temporarily stored data reduces redundant reads and retrieval latency. Bounded capacity and expiration control memory usage and data freshness. Private ownership details are retrieved separately and never stored in the LRU cache. No persistent storage is used by this strategy. |
-| Sofia | Search Effectiveness Metric (BQ Type 3) on the Admin. Failure percentage breakdown per item category, and the ranking of the most frequently searched missing items that are not yet in custody, answering the business question regarding the campus community's unfulfilled demand. | Caching (Local client cache with Time-To-Live / TTL expiration and Offline Fallback support). The SearchEffectivenessCache service stores the consolidated aggregated metric in client storage, binding it to a timestamp with a 10-minute validity window (TTL). During this interval, dashboard visits read directly from the local cache without issuing remote Firestore queries, recomputing metrics only when the TTL expires or when the administrator manually taps the refresh button. | Answering this Business Question requires evaluating historical search interaction samples generated across all students (searchQueryMetrics). Triggering massive remote queries and aggregation math every time an administrator views the dashboard would incur significant Firestore read costs and noticeable loading delays. The TTL-based Caching strategy eliminates unnecessary cloud reads, delivers instantaneous panel rendering (0 ms latency), and provides operational resilience by allowing staff to review consolidated business metrics even when the device is completely offline.
 
 ## 4. New Views — Sprint 4
 
