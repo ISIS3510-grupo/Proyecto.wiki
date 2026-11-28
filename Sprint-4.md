@@ -389,7 +389,7 @@ The optimized widget structure is expected to reduce unnecessary CPU and GPU wor
 
 ### 3.2. Business Questions
 
-**Dashboard:** [Looker Studio Dashboard Link]
+**Dashboard:** [CampusFind · Business Questions (Looker Studio)](https://lookerstudio.google.com/reporting/4b7f1def-1c0e-4e9d-8077-2a9400cd4642)
 
 #### 3.2.1. Previously Documented Business Questions — Sprints 2 and 3
 
@@ -559,6 +559,10 @@ The "When is the office busiest?" card in A01 shows three things:
 - bars per weekday that compare found items with claims.
 
 <img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-BQ.png" width="300" />
+
+The same question is also on the team dashboard in [Looker Studio](https://lookerstudio.google.com/reporting/4b7f1def-1c0e-4e9d-8077-2a9400cd4642). The BigQuery view `campusfind_analytics.bq_office_activity` reads `found_items_raw_latest`, which the Firestore → BigQuery extension keeps up to date. It uses the same buckets as the app: Bogotá time, the weekday, the office time block and the last 60 days. The data source refreshes every minute. An item registered in A02 shows up in the heatmap about a minute later, without anyone running a job. Claims are not exported to BigQuery, so this panel shows only found items. The app card shows both.
+
+<img src="https://raw.githubusercontent.com/wiki/ISIS3510-grupo/Proyecto/Sprint4-Jhostin-BQ-Looker.png" width="800" />
 
 **Expected use:**
 
