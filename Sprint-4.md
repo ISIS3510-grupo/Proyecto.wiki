@@ -644,7 +644,12 @@ The results are shown in two places:
 - **Looker Studio:** a bar chart in the CampusFind Business Questions dashboard, connected to the BigQuery view.
 - **Kotlin app:** the administrator can open the view "Found items by category" from the Admin dashboard. It counts the items of each category in Firestore with `count()` aggregate queries (`FoundItemCategoryCounter`), so the app does not need to download every document, and it shows the categories and their percentages.
 
-[ADD HERE: screenshot of the Looker Studio chart and screenshot of the app view]
+<img width="1088" height="479" alt="Captura de pantalla 2026-11-28 a la(s) 2 20 36 a m" src="https://github.com/user-attachments/assets/af21d48c-4a30-4393-be08-6d95958ce7e1" />
+
+<img width="327" height="650" alt="Captura de pantalla 2026-11-28 a la(s) 2 23 06 a m" src="https://github.com/user-attachments/assets/c800ee55-9340-4a84-b626-da080aced180" />
+
+<img width="323" height="652" alt="Captura de pantalla 2026-11-28 a la(s) 2 23 25 a m" src="https://github.com/user-attachments/assets/09ceeccd-3a5f-47cb-ba61-9382a1d95519" />
+
 
 **Expected use:**
 
