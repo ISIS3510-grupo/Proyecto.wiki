@@ -133,15 +133,15 @@ The selected micro-optimization is Search Debouncing (300 ms), applied to the Ad
 
 The goal is to reduce unnecessary filtering operations when the user types quickly. To evaluate performance, we used Android Studio Profiler and Logcat.
 
-#**Before Optimization**#
+### Before Optimization ###
 
 **1. Android Studio Profiler — System Trace**
 
-<img width="1810" height="961" alt="Frame Rendering — Before Optimization" src="https://github.com/user-attachments/assets/e8a112fe-cdec-49b0-a73a-79bbc3b93eec" />
+<img width="1810" height="961" alt="Frame Rendering — Before Optimization" src="https://github.com/user-attachments/assets/f2f22567-c49b-4aa8-950d-c02a594797aa" />
 
 We recorded the application's activity during a search. As the result shows, the recording lasted 20.52 seconds and captured 78 frames. Some frames had high durations, although these results do not directly establish that filtering caused them.
 
-<img width="1201" height="986" alt="Main Thread Activity — Before Optimization" src="https://github.com/user-attachments/assets/d567a5c0-d0ea-4f42-9ff9-446c312ddd9a" />
+<img width="1201" height="986" alt="Main Thread Activity — Before Optimization" src="https://github.com/user-attachments/assets/a38f9753-f41b-41bc-8d9e-7956fc0fb65e" />
 
 Then, we analyzed the main thread activity. During the recording, the thread spent 8.51% of the time in the Running state and 73.89% in the Sleeping state.
 
